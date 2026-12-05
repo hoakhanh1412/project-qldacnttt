@@ -16,7 +16,7 @@
 | 1 | [Phạm Thị Khánh Hòa] | [2451160778] | [66HTTT2] | Nhóm trưởng (PM) | Lập Project Charter, WBS, quản lý tiến độ và điều phối nhóm | 100% | a@student.edu.vn |
 | 2 | [Nguyễn Thắng Đức An] | [2451160740] | [66HTTT2] | Thành viên (BA) | Phân tích yêu cầu, quản lý phạm vi, xây dựng tài liệu đặc tả | 100% | b@student.edu.vn |
 | 3 | [Tạ Minh Hiếu] | [2451160776] | [66HTTT2] | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | c@student.edu.vn |
-| 4 | [Nguyễn Hữu Thái Bảo] | [20210003] | [66HTTT2] | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | c@student.edu.vn |
+| 4 | [Nguyễn Hữu Thái Bảo] | [2251172248] | [66HTTT2] | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | c@student.edu.vn |
 | 5 | [Nguyễn Quang Phố] | [2251172448] | [66HTTT2] | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | c@student.edu.vn |
 ---
 

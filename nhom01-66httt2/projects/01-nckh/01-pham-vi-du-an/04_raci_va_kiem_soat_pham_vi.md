@@ -20,7 +20,7 @@ Thông tin thành viên được ánh xạ trực tiếp từ tệp `danhsachnho
 | 1 | Phạm Thị Khánh Hòa | `2451160778` | **Hòa (PM)** | Nhóm trưởng (Project Manager) | Điều phối chung, lập kế hoạch/WBS, theo dõi tiến độ, phê duyệt thay đổi nội bộ và tổng hợp bàn giao |
 | 2 | Nguyễn Thắng Đức An | `2451160740` | **An (BA)** | Thành viên (Business Analyst) | Phân tích yêu cầu, quản lý và kiểm soát phạm vi, chủ trì quy trình Change Request, xây dựng đặc tả |
 | 3 | Tạ Minh Hiếu | `2451160776` | **Hiếu (Dev/QA)** | Thành viên (Dev/QA) | Tham gia nghiên cứu/xây dựng sản phẩm thử nghiệm, ước lượng, kiểm thử và hỗ trợ quản lý rủi ro |
-| 4 | Nguyễn Hữu Thái Bảo | `20210003` | **Bảo (Dev/QA)** | Thành viên (Dev/QA) | Tham gia nghiên cứu/xây dựng sản phẩm thử nghiệm, kiểm thử và đảm bảo chất lượng đầu ra |
+| 4 | Nguyễn Hữu Thái Bảo | `2251172248` | **Bảo (Dev/QA)** | Thành viên (Dev/QA) | Tham gia nghiên cứu/xây dựng sản phẩm thử nghiệm, kiểm thử và đảm bảo chất lượng đầu ra |
 | 5 | Nguyễn Quang Phố | `2251172448` | **Phố (Dev/QA)** | Thành viên (Dev/QA) | Tham gia nghiên cứu/xây dựng sản phẩm thử nghiệm, kiểm thử, đóng gói tài liệu và demo |
 
 > **Lưu ý đồng bộ:** Khi tệp `danhsachnhom.md` cập nhật lại thông tin còn thiếu (tên đề tài, lớp học phần, email, mã sinh viên nếu có điều chỉnh), bảng nhân sự trên cần được đối chiếu giữ đồng bộ.
