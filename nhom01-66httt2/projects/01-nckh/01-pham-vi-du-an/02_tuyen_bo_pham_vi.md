@@ -7,7 +7,7 @@
 - **Giảng viên hướng dẫn:** TS. Đỗ Oanh Cường
 - **Tên đề tài NCKH:** Hệ thống truy xuất tri thức ứng dụng AI hỗ trợ xử lý sự cố trên dây chuyền sản xuất linh kiện ô tô (Doanh nghiệp ứng dụng nền tảng: Công ty TNHH DENSO Việt Nam)
 - **Nhóm trưởng / Project Manager:** Phạm Thị Khánh Hòa (MSV: 2451160778)
-- **Phiên bản tài liệu:** 1.0
+- **Phiên bản tài liệu:** 1.1
 - **Ngày cập nhật:** 07/12/2026
 
 ---
@@ -159,14 +159,29 @@ Dự án được lập kế hoạch dựa trên các giả định sau:
 
 ## 8. Các bên liên quan chính (Stakeholders)
 
-| STT | Bên liên quan | Vai trò / mối quan tâm |
-| :--: | :--- | :--- |
-| 1 | TS. Đỗ Oanh Cường – Giảng viên hướng dẫn | Định hướng, góp ý và đánh giá kết quả học phần. |
-| 2 | Phạm Thị Khánh Hòa – Project Manager | Điều phối công việc, theo dõi tiến độ, tổng hợp và kiểm soát phạm vi. |
-| 3 | Các thành viên nhóm 01 | Phân tích, xây dựng, kiểm thử và hoàn thiện sản phẩm theo phân công. |
-| 4 | Kỹ thuật viên vận hành dây chuyền (người dùng dự kiến) | Nhu cầu tra cứu nhanh thông tin liên quan đến sự cố. |
-| 5 | Nhân viên bảo trì/kỹ sư kỹ thuật (người dùng dự kiến) | Nhu cầu tham khảo tài liệu, nguyên nhân và hướng xử lý có căn cứ. |
-| 6 | Đại diện doanh nghiệp DENSO Việt Nam (nếu được tiếp cận) | Có thể cung cấp góp ý nghiệp vụ hoặc xác nhận tính phù hợp của bài toán; không mặc định là bên nghiệm thu đồ án. |
+Bảng dưới đây xác định các cá nhân/nhóm có ảnh hưởng trực tiếp đến việc thực hiện, rà soát hoặc sử dụng kết quả dự án. Mức độ ảnh hưởng và quan tâm được đánh giá theo phạm vi đồ án học phần, không đồng nghĩa với quyền phê duyệt triển khai tại doanh nghiệp.
+
+| STT | Bên liên quan | Nhóm / Vai trò | Mức độ ảnh hưởng / Quan tâm | Kỳ vọng và trách nhiệm chính trong dự án |
+| :--: | :--- | :--- | :---: | :--- |
+| 1 | **TS. Đỗ Oanh Cường** | Giảng viên hướng dẫn / bên hướng dẫn và đánh giá học thuật | Cao / Cao | Hướng dẫn phương pháp nghiên cứu và quản lý dự án; góp ý về mục tiêu, phạm vi, cấu trúc tài liệu và tiến độ; nhận xét, đánh giá sản phẩm theo yêu cầu học phần. Việc đánh giá của giảng viên thực hiện theo quy định học phần, không thay thế phê duyệt vận hành của doanh nghiệp. |
+| 2 | **Phạm Thị Khánh Hòa** (MSV: **2451160778**) | Nhóm trưởng / Project Manager; chủ trì điều phối nhóm | Cao / Cao | Lập và theo dõi kế hoạch; phân công công việc; điều phối trao đổi; tổng hợp tiến độ; rà soát sự thống nhất giữa mục tiêu, phạm vi và sản phẩm bàn giao; tiếp nhận yêu cầu thay đổi, tổ chức đánh giá ảnh hưởng và ghi nhận quyết định của nhóm; tổng hợp hồ sơ nộp. |
+| 3 | **Nguyễn Thắng Đức An** (MSV: **2451160740**) | Thành viên / Business Analyst (BA) | Cao / Cao | Phân tích bài toán và nhu cầu nghiệp vụ; xác định nhóm người dùng, yêu cầu và giới hạn hệ thống; tham gia xây dựng, rà soát nội dung In-Scope/Out-of-Scope; kiểm tra tính nhất quán giữa yêu cầu nghiệp vụ và tiêu chí nghiệm thu. |
+| 4 | **Tạ Minh Hiếu** (MSV: **2451160776**) | Thành viên / Dev/QA và Scope Control (Thư ký CCB) | Cao / Cao | Biên soạn hoặc tổng hợp tài liệu đầu vào theo phân công; ghi nhận yêu cầu thay đổi phạm vi (Change Request); cập nhật Change Log; phối hợp đánh giá tác động của thay đổi đến tiến độ, chi phí/nguồn lực, rủi ro và chất lượng; hỗ trợ kiểm thử giải pháp. |
+| 5 | **Nguyễn Hữu Thái Bảo** (MSV: **2251172248**) | Thành viên / Dev/QA và Planning | Cao / Cao | Xây dựng WBS tối thiểu 3 cấp và Từ điển WBS; phối hợp phát triển, chuẩn hóa dữ liệu JSON/CSV hoặc dữ liệu thử nghiệm theo thiết kế; tham gia kiểm thử nguyên mẫu kỹ thuật; cập nhật tiến độ và đầu ra của các gói công việc được giao. |
+| 6 | **Nguyễn Quang Phố** (MSV ghi trong tài liệu nguồn: **2251172448**) | Thành viên / Dev/QA | Cao / Cao | Thiết lập và hoàn thiện ma trận RACI; phối hợp xây dựng, chạy thử và đánh giá các kịch bản kiểm thử/KPI; kiểm tra kết quả, ghi nhận lỗi và bằng chứng; hỗ trợ hoàn thiện tài liệu trình diễn. |
+| 7 | **Kỹ sư bảo trì và kỹ thuật viên vận hành tại Công ty TNHH DENSO Việt Nam** | Người dùng cuối / đối tượng ứng dụng nền tảng dự kiến | Trung bình / Cao | Là nhóm người dùng mục tiêu của prototype; nhu cầu chính là tra cứu nhanh tài liệu và thông tin liên quan đến sự cố robot/dây chuyền. Ý kiến nghiệp vụ chỉ được thu thập khi nhóm có điều kiện tiếp cận hợp pháp; không mặc định các cá nhân này đã tham gia hoặc xác nhận yêu cầu. |
+| 8 | **Đại diện Công ty TNHH DENSO Việt Nam (nếu được doanh nghiệp cho phép tiếp cận)** | Bên liên quan bên ngoài / đại diện nghiệp vụ tiềm năng | Cao / Trung bình | Có thể góp ý về bối cảnh, thuật ngữ, tính phù hợp nghiệp vụ hoặc điều kiện sử dụng dữ liệu. Không mặc định doanh nghiệp tài trợ, cung cấp dữ liệu nội bộ, bảo trợ, nghiệm thu hay cho phép triển khai hệ thống. Mọi hoạt động tiếp cận và sử dụng dữ liệu phải được chấp thuận trước. |
+
+### 8.1. Cách thức trao đổi và quản lý kỳ vọng
+
+- **Giảng viên hướng dẫn:** Nhóm trưởng tổng hợp câu hỏi, tài liệu cần góp ý và báo cáo tiến độ theo lịch học hoặc lịch được thống nhất.
+- **Các thành viên nhóm:** Trao đổi qua kênh làm việc chung; mỗi thành viên cập nhật trạng thái, đường dẫn sản phẩm và khó khăn của phần việc được giao. Thành viên rà soát chéo trước khi nhóm trưởng tổng hợp.
+- **Người dùng dự kiến tại doanh nghiệp:** Chỉ tổ chức phỏng vấn, khảo sát hoặc xin phản hồi khi có sự đồng ý và điều kiện tiếp cận phù hợp. Nếu không tiếp cận được, nhóm sử dụng tình huống giả lập/dữ liệu được phép và ghi rõ giới hạn này trong báo cáo.
+- **Đại diện doanh nghiệp:** Mọi xác nhận về dữ liệu, quy trình nội bộ hoặc triển khai thực tế phải có căn cứ/chấp thuận riêng; không suy diễn từ tên doanh nghiệp trong đề tài.
+
+### 8.2. Lưu ý xác minh thông tin thành viên
+
+Theo thông tin nhóm xác nhận bổ sung: **Nguyễn Hữu Thái Bảo** giữ nguyên MSV **2251172248**; **Nguyễn Quang Phố** có MSV **2251172448**. Hai mã sinh viên đã được cập nhật riêng trong bảng Stakeholders và bảng Xác nhận phạm vi.
 
 ---
 
@@ -188,11 +203,35 @@ Không tự ý mở rộng phạm vi khiến nhóm không thể hoàn thành cá
 
 ## 10. Xác nhận phạm vi
 
-Tài liệu này là cơ sở để nhóm thống nhất công việc, theo dõi tiến độ và đánh giá mức độ hoàn thành dự án. Các nội dung có thể được cập nhật khi có góp ý hoặc yêu cầu thay đổi được thống nhất.
+### 10.1. Nội dung đề nghị xác nhận
 
-| Vai trò | Người xác nhận | Trạng thái |
-| :--- | :--- | :--- |
-| Project Manager | Phạm Thị Khánh Hòa | Chờ xác nhận của nhóm |
-| Thành viên nhóm 01 | Các thành viên nhóm | Chờ xác nhận của nhóm |
-| Giảng viên hướng dẫn | TS. Đỗ Oanh Cường | Theo quy trình hướng dẫn/đánh giá học phần |
+Các bên xác nhận trong phạm vi trách nhiệm của mình rằng:
+
+1. **Mục tiêu dự án:** Xây dựng prototype hệ thống truy xuất tri thức ứng dụng AI hỗ trợ tra cứu và tham khảo hướng xử lý sự cố trên dây chuyền sản xuất linh kiện ô tô.
+2. **Sản phẩm bàn giao:** Các sản phẩm được liệt kê tại Mục 3, bao gồm tài liệu yêu cầu, kho tri thức thử nghiệm, mô-đun truy xuất, mô-đun AI trả lời tham khảo, giao diện prototype, bộ kiểm thử/báo cáo đánh giá và tài liệu hướng dẫn/báo cáo tổng kết.
+3. **Ranh giới phạm vi:** Dự án dừng ở mức nghiên cứu và prototype trong môi trường thử nghiệm; không bao gồm điều khiển thiết bị, vận hành dây chuyền thật hoặc triển khai chính thức tại DENSO Việt Nam nếu chưa có chấp thuận riêng.
+4. **Tiêu chí nghiệm thu:** Đánh giá dựa trên các tiêu chí tại Mục 3 và yêu cầu của học phần; mọi hạn chế, nội dung chưa hoàn thành hoặc giả định phải được ghi nhận minh bạch.
+5. **Kiểm soát thay đổi:** Mọi thay đổi có ảnh hưởng đến mục tiêu, sản phẩm bàn giao, thời gian, nhân lực, dữ liệu hoặc công nghệ phải được ghi nhận và xem xét theo quy trình tại Mục 9 trước khi thực hiện.
+
+### 10.2. Bảng xác nhận và trách nhiệm
+
+| STT | Vai trò xác nhận | Người/đơn vị | Phạm vi xác nhận | Hình thức / trạng thái |
+| :--: | :--- | :--- | :--- | :--- |
+| 1 | Nhóm trưởng / Project Manager | **Phạm Thị Khánh Hòa** – MSV: 2451160778 | Xác nhận đã tổng hợp nội dung; tổ chức rà soát phạm vi, sản phẩm bàn giao, phân công và các thay đổi; chịu trách nhiệm điều phối việc cập nhật tài liệu. | Chờ xác nhận; ghi ngày và xác nhận trên kênh làm việc/biên bản nhóm. |
+| 2 | Thành viên / Business Analyst | **Nguyễn Thắng Đức An** – MSV: 2451160740 | Rà soát mục tiêu, yêu cầu nghiệp vụ, In-Scope, Out-of-Scope và tiêu chí nghiệm thu có phản ánh đúng bài toán hay không. | Chờ xác nhận của thành viên. |
+| 3 | Thành viên / Dev/QA & Scope Control | **Tạ Minh Hiếu** – MSV: 2451160776 | Rà soát tính khả thi của phạm vi, quy trình Change Request/Change Log và ảnh hưởng của thay đổi đến nguồn lực, tiến độ, chất lượng. | Chờ xác nhận của thành viên. |
+| 4 | Thành viên / Dev/QA & Planning | **Nguyễn Hữu Thái Bảo** – MSV: 2251172248 | Rà soát WBS, các gói công việc, đầu ra kỹ thuật/dữ liệu thử nghiệm và tính phù hợp giữa phạm vi với kế hoạch thực hiện. | Chờ xác nhận của thành viên. |
+| 5 | Thành viên / Dev/QA | **Nguyễn Quang Phố** – MSV: 2251172448 | Rà soát ma trận RACI, kịch bản/KPI kiểm thử, bằng chứng đánh giá và khả năng hoàn thành các đầu ra được phân công. | Chờ xác nhận của thành viên. |
+| 6 | Giảng viên hướng dẫn | **TS. Đỗ Oanh Cường** | Hướng dẫn, góp ý và đánh giá tài liệu/sản phẩm theo yêu cầu học phần. Đây không phải chữ ký đại diện doanh nghiệp hoặc xác nhận cho phép triển khai tại DENSO Việt Nam. | Theo lịch và quy trình hướng dẫn/đánh giá học phần. |
+| 7 | Đại diện doanh nghiệp (chỉ khi có sự tham gia và chấp thuận chính thức) | **Công ty TNHH DENSO Việt Nam – người đại diện được ủy quyền (nếu có)** | Chỉ xác nhận những nội dung doanh nghiệp thực sự xem xét và đồng ý, chẳng hạn quyền sử dụng dữ liệu, góp ý nghiệp vụ hoặc điều kiện thử nghiệm. Không yêu cầu chữ ký doanh nghiệp nếu doanh nghiệp không tham gia dự án. | Không áp dụng khi chưa có chấp thuận/đại diện xác nhận. |
+
+### 10.3. Thông tin ghi nhận xác nhận
+
+- **Mã/phiên bản tài liệu:** 02_tuyen_bo_pham_vi.md – Phiên bản 1.1
+- **Ngày nhóm rà soát:** …… / …… / …………
+- **Kết quả rà soát của nhóm:** ☐ Thống nhất phạm vi  ☐ Thống nhất có điều chỉnh  ☐ Chưa thống nhất
+- **Các nội dung cần điều chỉnh (nếu có):** ........................................................................
+- **Đường dẫn biên bản hoặc minh chứng xác nhận của nhóm:** ............................................
+
+**Nguyên tắc:** Các trạng thái “Chờ xác nhận” chỉ được chuyển thành “Đã xác nhận” sau khi từng người thực sự rà soát và đồng ý. Không điền chữ ký, ngày xác nhận hoặc sự chấp thuận của giảng viên/doanh nghiệp thay cho họ. Bản tài liệu này là cơ sở thống nhất nội bộ của nhóm và phục vụ học phần; không phải văn bản phê duyệt triển khai của DENSO Việt Nam.
 
