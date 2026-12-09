@@ -1,4 +1,4 @@
-# Phân Công Trách Nhiệm (RACI) Và Kiểm Soát Phạm Vi Dự Án
+# Phân Công Trách Nhiệm (RACI) Và Kiểm Soát Phạm Vi Dự Án.
 
 - **Nhóm thực hiện:** `nhom01-66httt2`
 - **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin (QLDACNTT)
@@ -117,7 +117,7 @@ flowchart TD
     I --> J["Bước 6: Thực hiện gói công việc cập nhật, nghiệm thu & đóng CR"]
 ```
 
-### 4.4. Chi tiết các bước thực hiện quy trình Change Request
+### 4.4. Chi tiết các bước thực hiện quy trình Change Request  
 
 1. **Bước 1 — Đề xuất thay đổi (Initiate CR):**
    - Bất kỳ thành viên nào (hoặc theo góp ý từ GVHD) phát hiện nhu cầu thay đổi phạm vi đều điền **Phiếu yêu cầu thay đổi (mục 4.5)**, nêu rõ phần thay đổi, lý do và mã WBS liên quan.
@@ -168,3 +168,4 @@ flowchart TD
 | Mã CR | Ngày đề xuất | Người đề xuất | Mô tả tóm tắt thay đổi | Mức độ | Tác động chính | Người phê duyệt | Trạng thái |
 | :---: | :---: | :--- | :--- | :---: | :--- | :--- | :---: |
 | `CR-00` | *(Khởi tạo)* | Nhóm `nhom01-66httt2` | Thiết lập đường cơ sở phạm vi ban đầu (Task 01) | — | Baseline ban đầu | PM (`Phạm Thị Khánh Hòa`) | `Baseline` |
+ 
