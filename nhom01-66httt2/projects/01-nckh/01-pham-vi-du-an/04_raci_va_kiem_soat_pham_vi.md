@@ -168,3 +168,4 @@ flowchart TD
 | Mã CR | Ngày đề xuất | Người đề xuất | Mô tả tóm tắt thay đổi | Mức độ | Tác động chính | Người phê duyệt | Trạng thái |
 | :---: | :---: | :--- | :--- | :---: | :--- | :--- | :---: |
 | `CR-00` | *(Khởi tạo)* | Nhóm `nhom01-66httt2` | Thiết lập đường cơ sở phạm vi ban đầu (Task 01) | — | Baseline ban đầu | PM (`Phạm Thị Khánh Hòa`) | `Baseline` |
+ 
