@@ -38,7 +38,6 @@
 | `WBS-1.2` | `[WBS-1.2] Lập kế hoạch` | `[#id]` | `GĐ1 - 1.0 Quản lý đề tài` | Phạm Thị Khánh Hòa (`@hoakhanh1412`) | `type:docs`, `priority:high` (`High`) | 6 | 2026-11-07 | 2026-11-12 | `Depends on WBS-1.1` | `Done` |
 | `WBS-1.3` | `[WBS-1.3] Theo dõi và kiểm soát` | `[#id]` | `GĐ1 - 1.0 Quản lý đề tài` | Phạm Thị Khánh Hòa (`@hoakhanh1412`) | `type:docs`, `priority:medium` (`Medium`) | 6 | 2026-11-13 | 2026-12-20 | `Depends on WBS-1.2` | `In Progress` |
 | `WBS-1.4` | `[WBS-1.4] Tổng kết` | `[#id]` | `GĐ1 - 1.0 Quản lý đề tài` | Phạm Thị Khánh Hòa (`@hoakhanh1412`) | `type:docs`, `priority:medium` (`Medium`) | 4 | 2026-12-21 | 2026-12-27 | `Depends on WBS-8.5` | `Todo` |
-
 | `WBS-3.3` | `[WBS-3.3] Làm sạch dữ liệu` | `[#id]` | `GĐ2 - 3.0 Thu thập và chuẩn hóa tri thức` | Nguyễn Hữu Thái Bảo (`@<github-bao>`) | `type:dev`, `priority:high` (`High`) | 4 | 2026-11-20 | 2026-11-22 | `Depends on WBS-3.2` | `Done` |
 | `WBS-3.4` | `[WBS-3.4] Thiết kế cấu trúc dữ liệu` | `[#id]` | `GĐ2 - 3.0 Thu thập và chuẩn hóa tri thức` | Nguyễn Hữu Thái Bảo (`@<github-bao>`) | `type:design`, `priority:high` (`High`) | 4 | 2026-11-16 | 2026-11-19 | `Depends on WBS-2.5` | `Done` |
 | `WBS-3.5` | `[WBS-3.5] Chuẩn hóa 44 sự cố` | `[#id]` | `GĐ2 - 3.0 Thu thập và chuẩn hóa tri thức` | Nguyễn Hữu Thái Bảo (`@<github-bao>`) | `type:dev`, `priority:high` (`High`) | 8 | 2026-11-22 | 2026-11-25 | `Depends on WBS-3.3, WBS-3.4` | `Done` |
