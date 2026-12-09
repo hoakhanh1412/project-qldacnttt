@@ -46,4 +46,4 @@
 | `WBS-5.4` | `[WBS-5.4] Kết hợp và xếp hạng kết quả` | `[#id]` | `GĐ2 - 5.0 Xây dựng hệ thống truy xuất tri thức` | Nguyễn Hữu Thái Bảo (`@<github-bao>`) | `type:dev`, `priority:high` (`High`) | 4 | 2026-12-07 | 2026-12-09 | `Depends on WBS-5.2, WBS-5.3` | `In Progress` |
 | `WBS-6.2` | `[WBS-6.2] Xây dựng ô nhập câu hỏi` | `[#id]` | `GĐ2 - 6.0 Xây dựng giao diện người dùng` | Nguyễn Hữu Thái Bảo (`@<github-bao>`) | `type:dev`, `priority:medium` (`Medium`) | 4 | 2026-12-07 | 2026-12-09 | `Depends on WBS-6.1` | `In Progress` |
 | `WBS-7.2` | `[WBS-7.2] Kiểm thử chức năng` | `[#id]` | `GĐ3 - 7.0 Kiểm thử và thực nghiệm` | Nguyễn Hữu Thái Bảo (`@<github-bao>`) | `type:test`, `priority:medium` (`Medium`) | 4 | 2026-12-13 | 2026-12-15 | `Depends on WBS-5.7, WBS-6.5` | `Todo` |
-| `WBS-7.3` | `[WBS-7.3] Đo lường Recall@k` | `[#id]` | `GĐ3 - 7.0 Kiểm thử và thực nghiệm` |
+| `WBS-7.3` | `[WBS-7.3] Đo lường Recall@k` | `[#id]` | `GĐ3 - 7.0 Kiểm thử và thực nghiệm` | Nguyễn Hữu Thái Bảo (`@<github-bao>`) | `type:test`, `priority:high` (`High`) | 2 | 2026-12-15 | 2026-12-17 | `Depends on WBS-5.7, WBS-7.1` | `Todo` |
