@@ -1,4 +1,4 @@
-# Phân Công Trách Nhiệm (RACI) Và Kiểm Soát Phạm Vi Dự Án
+# Phân Công Trách Nhiệm (RACI) Và Kiểm Soát Phạm Vi Dự Án.
 
 - **Nhóm thực hiện:** `nhom01-66httt2`
 - **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin (QLDACNTT)
