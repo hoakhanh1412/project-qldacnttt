@@ -1,6 +1,6 @@
 # TUYÊN BỐ PHẠM VI DỰ ÁN (PROJECT SCOPE STATEMENT)
 
-## 1. Thông tin chung
+## 1. Thông tin chung.
 
 - **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin (66HTTT2)
 - **Nhóm thực hiện:** nhom01-66httt2
