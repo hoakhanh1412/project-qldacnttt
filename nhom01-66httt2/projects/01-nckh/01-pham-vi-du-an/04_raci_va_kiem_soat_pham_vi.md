@@ -117,7 +117,7 @@ flowchart TD
     I --> J["Bước 6: Thực hiện gói công việc cập nhật, nghiệm thu & đóng CR"]
 ```
 
-### 4.4. Chi tiết các bước thực hiện quy trình Change Request
+### 4.4. Chi tiết các bước thực hiện quy trình Change Request 
 
 1. **Bước 1 — Đề xuất thay đổi (Initiate CR):**
    - Bất kỳ thành viên nào (hoặc theo góp ý từ GVHD) phát hiện nhu cầu thay đổi phạm vi đều điền **Phiếu yêu cầu thay đổi (mục 4.5)**, nêu rõ phần thay đổi, lý do và mã WBS liên quan.
