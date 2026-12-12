@@ -13,11 +13,11 @@
 
 | STT | Họ và Tên | Mã Sinh Viên | Lớp Sinh Hoạt | Vai Trò Trong Dự Án | Nhiệm Vụ Phân Công | Tỷ Lệ Đóng Góp (%) | Email |
 | :-: | :--- | :-: | :-: | :--- | :--- | :-: | :--- |
-| 1 | [Phạm Thị Khánh Hòa] | [2451160778] | [66HTTT2] | Nhóm trưởng (PM) | Lập Project Charter, WBS, quản lý tiến độ và điều phối nhóm | 100% | 2451160778@e.tlu.edu.vn|
-| 2 | [Nguyễn Thắng Đức An] | [2451160740] | [66HTTT2] | Thành viên (BA) | Phân tích yêu cầu, quản lý phạm vi, xây dựng tài liệu đặc tả | 100% | 2451160740@e.tlu.edu.vn|
-| 3 | [Tạ Minh Hiếu] | [2451160776] | [66HTTT2] | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | 2451160776@e.tlu.edu.vn|
-| 4 | [Nguyễn Hữu Thái Bảo] | [2251172248] | [66HTTT2] | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | 2251172248@e.tlu.edu.vn|
-| 5 | [Nguyễn Quang Phố] | [2251172448] | [66HTTT2] | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | 2251172448@e.tlu.edu.vn |
+| 1 | Phạm Thị Khánh Hòa | 2451160778 | [66HTTT2] | Nhóm trưởng (PM) | Lập Project Charter, WBS, quản lý tiến độ và điều phối nhóm | 100% | 2451160778@e.tlu.edu.vn|
+| 2 | Nguyễn Thắng Đức An | 2451160740 | [66HTTT2] | Thành viên (BA) | Phân tích yêu cầu, quản lý phạm vi, xây dựng tài liệu đặc tả | 100% | 2451160740@e.tlu.edu.vn|
+| 3 | Tạ Minh Hiếu | 2451160776 | [66HTTT2] | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | 2451160776@e.tlu.edu.vn|
+| 4 | Nguyễn Hữu Thái Bảo | 2251172248 | [66HTTT2] | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | 2251172248@e.tlu.edu.vn|
+| 5 | Nguyễn Quang Phố | 2251172448 | [66HTTT2] | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | 2251172448@e.tlu.edu.vn |
 ---
 
 ## 3. Cấu Trúc Thư Mục Và Danh Mục Bàn Giao (Deliverables)
