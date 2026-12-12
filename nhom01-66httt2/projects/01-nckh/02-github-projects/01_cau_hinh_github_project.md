@@ -1,5 +1,6 @@
 # Cấu Hình GitHub Project, Bộ Nhãn (Labels), Trường Tùy Chỉnh Và Biểu Mẫu Issue Chuẩn
 
+**Link project:** `https://github.com/users/hoakhanh1412/projects/3`
 ## 1. Thông Tin Chung & Liên Kết Hạ Tầng GitHub
 
 - **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin (`66HTTT2`)
