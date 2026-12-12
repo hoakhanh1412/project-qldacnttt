@@ -7,7 +7,7 @@
 - **Tên đề tài NCKH:** Hệ thống truy xuất tri thức ứng dụng AI hỗ trợ xử lý sự cố trên dây chuyền sản xuất linh kiện ô tô (Doanh nghiệp ứng dụng nền tảng: Công ty TNHH DENSO Việt Nam)
 - **Giảng viên hướng dẫn:** TS. Đỗ Oanh Cường
 - **Thành viên phụ trách chính:** Nguyễn Thắng Đức An (MSV: `2451160740` — Vai trò: Business Analyst / BA)
-- **Tài liệu đầu vào đối chiếu:**
+- **Tài liệu đầu vào đối chiếu:** 
   - `01_tong_quan_va_muc_tieu.md` & `02_tuyen_bo_pham_vi.md` (Ràng buộc nhân lực 5 thành viên, công nghệ, an toàn Zero Hallucination, bảo mật NDA và danh sách 9 hạng mục Out-of-Scope)
   - `03_wbs_phan_ra_cong_viec.md` & `04_raci_va_kiem_soat_pham_vi.md` (8 hạng mục WBS Cấp 2, 42 gói công việc WBS Cấp 3 và phân công vai trò `R / A / C / I`)
   - `02_bang_anh_xa_wbs_issues.md` (Kế hoạch triển khai từ `02/11/2026` đến `27/12/2026` — 8 tuần thực hiện, tổng khối lượng cơ sở `202` giờ công cho 42 Issues)
