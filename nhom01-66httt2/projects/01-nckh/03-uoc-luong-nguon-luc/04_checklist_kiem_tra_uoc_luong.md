@@ -200,21 +200,7 @@ Việc cập nhật Estimate, Start Date và Target Date cần dựa trên kết
 | D - GitHub Projects và Git | 3 | 0 | 0 | 3 |
 | **Tổng cộng** | **15** | **1** | **6** | **8** |
 
-### 6.1. Đánh giá chung
 
-Qua quá trình kiểm tra, nhóm đã có cơ sở ban đầu cho việc ước lượng và đánh giá nguồn lực dự án. Các nội dung đã xác định gồm phạm vi WBS, nguồn lực nhân sự, hạ tầng, dữ liệu và dự toán chi phí.
-
-Tuy nhiên, một số nội dung cần tiếp tục hoàn thiện để đáp ứng đầy đủ yêu cầu của bài thực hành, đặc biệt là:
-
-1. Hoàn thiện bảng PERT cho toàn bộ WBS cấp 3.
-2. Bổ sung Basis of Estimates và đánh giá sigma.
-3. Tính Available Hours và Utilization cho từng thành viên.
-4. Hoàn thiện Skill Matrix, Skill Gap và SPOF.
-5. Lập bảng cân bằng nguồn lực trước và sau điều chỉnh.
-6. Đồng bộ Estimate, Start Date và Target Date lên GitHub Projects.
-7. Kiểm tra commit cá nhân của toàn bộ thành viên.
-
-Các trạng thái trong checklist cần được cập nhật khi nhóm có đủ tài liệu và minh chứng thực tế.
 
 ---
 
