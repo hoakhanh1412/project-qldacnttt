@@ -11,7 +11,7 @@
 | Tên dự án | Hệ thống truy xuất tri thức ứng dụng AI hỗ trợ xử lý sự cố trên dây chuyền sản xuất linh kiện ô tô DENSO Việt Nam |
 | Người thực hiện | Nguyễn Quang Phố |
 | Thời gian lập checklist | 14/12/2026 |
-| Thư mục | projects/01-nckh/03-uoc-luong-nguon-luc/ |
+
 
 ### 1.1. Mục đích
 
@@ -237,20 +237,4 @@ Sau khi hoàn thiện, nhóm cần kiểm tra lại GitHub Projects và lịch s
 
 ---
 
-## 8. VỊ TRÍ LƯU TRỮ
 
-Tên file:
-
-`04_checklist_kiem_tra_uoc_luong.md`
-
-Đường dẫn:
-
-`projects/01-nckh/03-uoc-luong-nguon-luc/04_checklist_kiem_tra_uoc_luong.md`
-
-Repository:
-
-`nhom01-66httt2`
-
-Nhánh làm việc:
-
-`nhom01-66httt2`
