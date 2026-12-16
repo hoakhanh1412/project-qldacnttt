@@ -60,7 +60,7 @@ Với mỗi gói công việc WBS Cấp 3 thuộc phạm vi **In-Scope** (đơn 
 
 ## Phần 2: Bảng PERT Chi Tiết Cho 100% WBS Cấp 3 (42/42 Gói Công Việc)
 
-*(Ghi chú mã Issue: Các gói của Hòa, Bảo, Hiếu, Phố và `#12`, `#15` của An lấy theo thực tế trong `02_bang_anh_xa_wbs_issues.md` và `03_phan_cong_va_can_bang_tai.md`; các gói còn lại của An đang ký hiệu `[#id]` theo bảng gốc sẽ được điền số Issue thực tế sau khi rà soát đồng bộ.)*
+*(Ghi chú mã Issue: Đã đối chiếu mã Issue thật cho 40/42 gói từ `02_bang_anh_xa_wbs_issues.md`, `03_phan_cong_va_can_bang_tai.md` và ảnh chụp Project của nhóm; hiện chỉ còn **02 gói của `@Anduc2608` là `WBS-7.6` và `WBS-8.2`** đang chờ bổ sung mã `#id` thực tế.)*
 
 | Mã WBS | Issue | Tên gói công việc | Phụ trách (`R`) | `O` (h) | `M` (h) | `P` (h) | `E` (h) | `sigma` (h) | `V = sigma^2` | Cảnh báo rủi ro | Cơ sở ước lượng (Basis of Estimates) |
 | :--- | :---: | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :---: | :--- |
@@ -68,10 +68,10 @@ Với mỗi gói công việc WBS Cấp 3 thuộc phạm vi **In-Scope** (đơn 
 | `WBS-1.2` | `#5` | Lập kế hoạch | `@hoakhanh1412` | 4.00 | 6.00 | 9.00 | 6.17 | 0.83 | 0.69 | Trung bình | Lập cây WBS 42 gói, ma trận RACI 5 người & cấu hình 8 Milestones trên GitHub |
 | `WBS-1.3` | `#9` | Theo dõi và kiểm soát | `@hoakhanh1412` | 4.00 | 6.00 | 11.00 | 6.50 | 1.17 | 1.36 | Trung bình | 8 buổi họp tuần (0,5h/buổi) + xử lý 3 CR (`CR-001`..`CR-003`) & rà rủi ro định kỳ |
 | `WBS-1.4` | `#11` | Tổng kết | `@hoakhanh1412` | 3.00 | 4.00 | 6.00 | 4.17 | 0.50 | 0.25 | Thấp | Đối soát 7 sản phẩm bàn giao Task 01–03 & kiểm tra đóng 42 Issues trên Project |
-| `WBS-2.1` | `[#id]` | Khảo sát bài toán | `@Anduc2608` | 4.00 | 6.00 | 10.00 | 6.33 | 1.00 | 1.00 | Trung bình | Đọc 5 tài liệu DENSO Robotics mở + trích 4h nghiên cứu ngữ cảnh dòng VS/HS/HM/VP/XR |
+| `WBS-2.1` | `#37` | Khảo sát bài toán | `@Anduc2608` | 4.00 | 6.00 | 10.00 | 6.33 | 1.00 | 1.00 | Trung bình | Đọc 5 tài liệu DENSO Robotics mở + trích 4h nghiên cứu ngữ cảnh dòng VS/HS/HM/VP/XR |
 | `WBS-2.2` | `#12` | Xác định người dùng | `@Anduc2608` | 3.00 | 4.00 | 6.00 | 4.17 | 0.50 | 0.25 | Thấp | Phân tích 3 nhóm người dùng (vận hành, bảo trì, kỹ sư) & giới hạn tình huống giả lập |
-| `WBS-2.3` | `[#id]` | Phân tích yêu cầu chức năng | `@Anduc2608` | 4.00 | 6.00 | 10.00 | 6.33 | 1.00 | 1.00 | Trung bình | Đặc tả 6 nhóm chức năng lõi (nhập tự nhiên, truy xuất, nguồn, cảnh báo, từ chối) |
-| `WBS-2.4` | `[#id]` | Phân tích yêu cầu phi chức năng | `@Anduc2608` | 3.00 | 4.00 | 7.00 | 4.33 | 0.67 | 0.44 | Thấp | Đặc tả 4 ràng buộc: Zero Hallucination, NDA DENSO, responsive, tốc độ phản hồi |
+| `WBS-2.3` | `#13` | Phân tích yêu cầu chức năng | `@Anduc2608` | 4.00 | 6.00 | 10.00 | 6.33 | 1.00 | 1.00 | Trung bình | Đặc tả 6 nhóm chức năng lõi (nhập tự nhiên, truy xuất, nguồn, cảnh báo, từ chối) |
+| `WBS-2.4` | `#14` | Phân tích yêu cầu phi chức năng | `@Anduc2608` | 3.00 | 4.00 | 7.00 | 4.33 | 0.67 | 0.44 | Thấp | Đặc tả 4 ràng buộc: Zero Hallucination, NDA DENSO, responsive, tốc độ phản hồi |
 | `WBS-2.5` | `#15` | Xác định phạm vi dữ liệu | `@Anduc2608` | 4.00 | 6.00 | 11.00 | 6.50 | 1.17 | 1.36 | Trung bình | Phân tách ranh giới 3 phân hệ (Phân hệ 1 cốt lõi, Phân hệ 2 đối chứng, Phân hệ 3 Aftermarket) |
 | `WBS-3.1` | `#7` | Thu thập tài liệu nguồn | `@Maiki3568` | 4.00 | 6.00 | 10.00 | 6.33 | 1.00 | 1.00 | Trung bình | Tổng hợp tài liệu mở DENSO Robotics (13 nhóm thiết bị, RC7/RC7M/RC8/RC8A) + lọc NDA |
 | `WBS-3.2` | `#4` | Trích xuất thông tin sự cố | `@Maiki3568` | 4.00 | 6.00 | 11.00 | 6.50 | 1.17 | 1.36 | Trung bình | Bóc tách 44 mã lỗi, dấu hiệu, nguyên nhân, bước xử lý & lưu ý hiện trường từ manual |
@@ -80,7 +80,7 @@ Với mỗi gói công việc WBS Cấp 3 thuộc phạm vi **In-Scope** (đơn 
 | `WBS-3.5` | `#21` | Chuẩn hóa 44 sự cố | `@thaibao138` | 6.00 | 8.00 | 15.00 | 8.83 | 1.50 | 2.25 | **Cao** | Chuẩn hóa 44 bản ghi JSON/CSV (44 × 16 = 704 trường dữ liệu) & gán từ đồng nghĩa hiện trường |
 | `WBS-3.6` | `#6` | Kiểm tra và duyệt dữ liệu | `@Maiki3568` | 3.00 | 4.00 | 6.00 | 4.17 | 0.50 | 0.25 | Thấp | Chạy script kiểm định Schema 44/44 bản ghi & phê duyệt trạng thái `da_duyet` + `an_toan` |
 | `WBS-4.1` | `#28` | Thiết kế kiến trúc tổng thể | `@hoakhanh1412` | 4.00 | 6.00 | 9.00 | 6.17 | 0.83 | 0.69 | Trung bình | Thiết kế 4 lớp (UI, Hybrid Retrieval, Kho JSON 44 lỗi, Safety Gate) & sơ đồ luồng |
-| `WBS-4.2` | `[#id]` | Thiết kế quy trình truy xuất | `@Anduc2608` | 4.00 | 6.00 | 10.00 | 6.33 | 1.00 | 1.00 | Trung bình | Thiết kế luồng 5 bước truy vấn, kết hợp điểm từ vựng/ngữ nghĩa & nhánh từ chối |
+| `WBS-4.2` | `#16` | Thiết kế quy trình truy xuất | `@Anduc2608` | 4.00 | 6.00 | 10.00 | 6.33 | 1.00 | 1.00 | Trung bình | Thiết kế luồng 5 bước truy vấn, kết hợp điểm từ vựng/ngữ nghĩa & nhánh từ chối |
 | `WBS-4.3` | `#38` | Thiết kế giao diện | `@quangpho09` | 3.00 | 4.00 | 6.00 | 4.17 | 0.50 | 0.25 | Thấp | Thiết kế 4 màn hình/thành phần UI (trang chính, ô nhập, thẻ kết quả, khối cảnh báo) |
 | `WBS-4.4` | `#3` | Thiết kế cơ chế kiểm soát | `@Maiki3568` | 4.00 | 6.00 | 11.00 | 6.50 | 1.17 | 1.36 | Trung bình | Đặc tả Safety Gate $T_1 = 0,85$, lọc `da_duyet`, khóa cứng `an_toan` + 2h thử nghiệm ngưỡng |
 | `WBS-5.1` | `#32` | Xây dựng chức năng nạp dữ liệu | `@Maiki3568` | 3.00 | 4.00 | 6.00 | 4.17 | 0.50 | 0.25 | Thấp | 1 module Python nạp JSON/CSV 44 lỗi, validate 16 trường Schema & lọc `da_duyet` |
