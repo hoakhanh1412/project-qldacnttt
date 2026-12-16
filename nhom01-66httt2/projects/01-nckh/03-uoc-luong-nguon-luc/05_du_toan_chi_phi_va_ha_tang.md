@@ -16,7 +16,7 @@
   - `../01-pham-vi-du-an/04_raci_va_kiem_soat_pham_vi.md` & `05_kiem_soat_thay_doi_pham_vi.md` (RACI, 5 Ranh giới đỏ, Change Log `CR-001` – `CR-003`)
   - `../02-github-projects/02_bang_anh_xa_wbs_issues.md` (Ma trận 42 Issues In-Scope, tổng nỗ lực nền 202 giờ công, thời gian `02/11/2026` – `27/12/2026`)
   - `TASK03_UOC_LUONG_VA_DANH_GIA_NGUON_LUC.md` & Giáo trình Quản lý Dự án CNTT (Quy trình quản lý chi phí, ước lượng Bottom-Up, EVM và quản lý rủi ro)
-- **Ngày lập:** 12/12/2026 — **Phiên bản:** v1.0
+- **Ngày cập nhật:** 16/12/2026 — **Phiên bản:** v1.1 *(đồng bộ nỗ lực PERT `220,33` giờ từ `02_bang_uoc_luong_pert_wbs.md` v2.0)*
 
 ### 1.1. Phạm vi lập dự toán và nguyên tắc kiểm soát phạm vi (Đáp ứng Checklist C03, C04)
 - **Phạm vi bao phủ (In-Scope):** Dự toán bao phủ đầy đủ **03 nhóm nguồn lực phi nhân sự & tài chính** trong Cấu trúc phân rã nguồn lực (**RBS**): Nhóm 2 *(Hạ tầng tính toán & Thiết bị)*, Nhóm 3 *(Phần mềm, Công cụ & Dữ liệu)* và Nhóm 4 *(Ngân sách & Dự phòng)*, đồng thời quy đổi chi phí nhân công theo vai trò cho **100% 42/42 gói công việc WBS Cấp 3** (`WBS 1.0` – `8.0`) trong thời gian thực hiện dự kiến **08 tuần** (`02/11/2026` – `27/12/2026`).
@@ -78,30 +78,30 @@ Theo Mục 6 (*Giả định*) của `02_tuyen_bo_pham_vi.md`, nhóm tận dụn
 ### 4.1. Cơ sở đơn giá nhân công quy đổi giả định theo vai trò
 Để thực hành đầy đủ kỹ thuật lập dự toán dự án CNTT theo yêu cầu Phần 1.1 của Nhiệm vụ 03 và Bài giảng Quản lý Chi phí Dự án, nhóm áp dụng bảng **đơn giá nhân công quy đổi giả định** (mức thực tập sinh / kỹ sư nghiên cứu mới ra trường tại thị trường CNTT Việt Nam). **Lưu ý:** Khoản nhân công này mang tính **quy đổi giả định để tính giá trị dự án (Project Valuation)**, không phải tiền mặt sinh viên phải đóng góp.
 
-| STT | Thành viên | Vai trò dự án | GitHub Username | Số gói WBS (`R`) | Nỗ lực nền Baseline (giờ công) | Đơn giá quy đổi giả định (VNĐ/giờ) | Thành tiền nhân công quy đổi (VNĐ) |
+| STT | Thành viên | Vai trò dự án | GitHub Username | Số gói WBS (`R`) | Nỗ lực kỳ vọng PERT `E` (giờ công) | Đơn giá quy đổi giả định (VNĐ/giờ) | Thành tiền nhân công quy đổi (VNĐ) |
 | :-: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| 1 | Phạm Thị Khánh Hòa | Nhóm trưởng / Project Manager (PM) | `@hoakhanh1412` | 8 | 40 | 120.000 | 4.800.000 |
-| 2 | Nguyễn Thắng Đức An | Business Analyst (BA) | `@Anduc2608` | 8 | 40 | 100.000 | 4.000.000 |
-| 3 | Tạ Minh Hiếu | Dev/QA & Scope Control (Thư ký CCB) | `@Maiki3568` | 8 | 40 | 100.000 | 4.000.000 |
-| 4 | Nguyễn Hữu Thái Bảo | Dev/QA & Planning | `@<github-bao>` | 9 | 41 | 100.000 | 4.100.000 |
-| 5 | Nguyễn Quang Phố | Dev/QA | `@<github-pho>` | 9 | 41 | 100.000 | 4.100.000 |
-| | **TỔNG CỘNG NHÂN CÔNG (42 GÓI WBS)** | | | **42** | **202** | | **21.000.000** |
+| 1 | Phạm Thị Khánh Hòa | Nhóm trưởng / Project Manager (PM) | `@hoakhanh1412` | 8 | 42,18 | 120.000 | 5.061.600 |
+| 2 | Nguyễn Thắng Đức An | Business Analyst (BA) | `@Anduc2608` | 8 | 42,65 | 100.000 | 4.265.000 |
+| 3 | Tạ Minh Hiếu | Dev/QA & Scope Control (Thư ký CCB) | `@Maiki3568` | 8 | 43,67 | 100.000 | 4.367.000 |
+| 4 | Nguyễn Hữu Thái Bảo | Dev/QA & Planning | `@<github-bao>` | 9 | 47,33 | 100.000 | 4.733.000 |
+| 5 | Nguyễn Quang Phố | Dev/QA | `@<github-pho>` | 9 | 44,50 | 100.000 | 4.450.000 |
+| | **TỔNG CỘNG NHÂN CÔNG (42 GÓI WBS)** | | | **42** | **220,33** | | **22.876.600** |
 
-> **Quy tắc đồng bộ với bảng PERT (`02_bang_uoc_luong_pert_wbs.md`):** Bảng trên lấy theo đường cơ sở nỗ lực 202 giờ công từ `02_bang_anh_xa_wbs_issues.md`. Khi tổng giờ công kỳ vọng PERT (`E`) sau cân bằng tải được chốt, chi phí nhân công được cập nhật tự động theo đúng công thức: $\text{Chi phí nhân công} = \sum (\text{Giờ công kỳ vọng } E_i \times \text{Đơn giá vai trò}_i)$.
+> **Quy tắc đồng bộ với bảng PERT (`02_bang_uoc_luong_pert_wbs.md`):** Nỗ lực nền sơ bộ ở Task 02 là `202,00` giờ (`M` trước điều chỉnh = `204,00` giờ); sau khi tính PERT 3 điểm thực tế bỏ gán `±20%`, tổng giờ công kỳ vọng đạt **`220,33` giờ công** theo công thức: $\text{Chi phí nhân công} = \sum (\text{Giờ công kỳ vọng } E_i \times \text{Đơn giá vai trò}_i)$.
 
 ### 4.2. Dự toán chi phí nhân công theo phương pháp Bottom-Up (phân bổ theo 08 Hạng mục WBS Cấp 2)
 
-| Mã WBS Cấp 2 | Hạng mục công việc (Milestone) | Số gói Cấp 3 | Giai đoạn | Tổng nỗ lực nền (giờ) | Phân bổ theo vai trò (giờ) | Dự toán nhân công quy đổi (VNĐ) | Tỷ trọng (%) |
+| Mã WBS Cấp 2 | Hạng mục công việc (Milestone) | Số gói Cấp 3 | Giai đoạn | Tổng nỗ lực PERT `E` (giờ) | Phân bổ theo vai trò (giờ) | Dự toán nhân công quy đổi (VNĐ) | Tỷ trọng (%) |
 | :---: | :--- | :---: | :---: | :---: | :--- | :---: | :---: |
-| `1.0` | Quản lý đề tài (`1.1` – `1.4`) | 4 | GĐ1 (xuyên suốt) | 20 | PM: 20h | 2.400.000 | 11,43% |
-| `2.0` | Khảo sát và phân tích yêu cầu (`2.1` – `2.5`) | 5 | GĐ1 | 26 | BA: 26h | 2.600.000 | 12,38% |
-| `3.0` | Thu thập và chuẩn hóa tri thức (`3.1` – `3.6`) | 6 | GĐ2 | 32 | Dev/QA: 32h (`Hiếu` 16h, `Bảo` 16h) | 3.200.000 | 15,24% |
-| `4.0` | Phân tích và thiết kế hệ thống (`4.1` – `4.4`) | 4 | GĐ2 | 22 | PM: 6h; BA: 6h; Dev/QA: 10h (`Hiếu` 6h, `Phố` 4h) | 2.320.000 | 11,05% |
-| `5.0` | Xây dựng hệ thống truy xuất tri thức (`5.1` – `5.7`) | 7 | GĐ2 | 35 | Dev/QA: 35h (`Bảo` 15h, `Hiếu` 10h, `Phố` 10h) | 3.500.000 | 16,67% |
-| `6.0` | Xây dựng giao diện người dùng (`6.1` – `6.5`) | 5 | GĐ2 | 20 | PM: 4h; Dev/QA: 16h (`Phố` 12h, `Bảo` 4h) | 2.080.000 | 9,90% |
-| `7.0` | Kiểm thử và thực nghiệm (`7.1` – `7.6`) | 6 | GĐ3 | 24 | BA: 4h; Dev/QA: 20h (`Phố` 10h, `Bảo` 6h, `Hiếu` 4h) | 2.400.000 | 11,43% |
-| `8.0` | Hoàn thiện và bàn giao (`8.1` – `8.5`) | 5 | GĐ3 | 23 | PM: 10h; BA: 4h; Dev/QA: 9h (`Phố` 5h, `Hiếu` 4h) | 2.500.000 | 11,90% |
-| | **TỔNG CỘNG (42 GÓI WBS CẤP 3)** | **42** | **3 Giai đoạn** | **202** | **PM: 40h; BA: 40h; Dev/QA: 122h** | **21.000.000** | **100,00%** |
+| `1.0` | Quản lý đề tài (`1.1` – `1.4`) | 4 | GĐ1 (xuyên suốt) | 21,01 | PM: 21,01h | 2.521.200 | 11,02% |
+| `2.0` | Khảo sát và phân tích yêu cầu (`2.1` – `2.5`) | 5 | GĐ1 | 27,66 | BA: 27,66h | 2.766.000 | 12,09% |
+| `3.0` | Thu thập và chuẩn hóa tri thức (`3.1` – `3.6`) | 6 | GĐ2 | 34,49 | Dev/QA: 34,49h (`Hiếu` 17,00h, `Bảo` 17,49h) | 3.449.000 | 15,08% |
+| `4.0` | Phân tích và thiết kế hệ thống (`4.1` – `4.4`) | 4 | GĐ2 | 23,17 | PM: 6,17h; BA: 6,33h; Dev/QA: 10,67h (`Hiếu` 6,50h, `Phố` 4,17h) | 2.440.400 | 10,67% |
+| `5.0` | Xây dựng hệ thống truy xuất tri thức (`5.1` – `5.7`) | 7 | GĐ2 | 41,34 | Dev/QA: 41,34h (`Bảo` 19,17h, `Hiếu` 11,00h, `Phố` 11,17h) | 4.134.000 | 18,07% |
+| `6.0` | Xây dựng giao diện người dùng (`6.1` – `6.5`) | 5 | GĐ2 | 21,33 | PM: 4,17h; Dev/QA: 17,16h (`Phố` 12,99h, `Bảo` 4,17h) | 2.216.400 | 9,69% |
+| `7.0` | Kiểm thử và thực nghiệm (`7.1` – `7.6`) | 6 | GĐ3 | 26,17 | BA: 4,33h; Dev/QA: 21,84h (`Phố` 10,84h, `Bảo` 6,50h, `Hiếu` 4,50h) | 2.617.000 | 11,44% |
+| `8.0` | Hoàn thiện và bàn giao (`8.1` – `8.5`) | 5 | GĐ3 | 25,16 | PM: 10,83h; BA: 4,33h; Dev/QA: 10,00h (`Phố` 5,33h, `Hiếu` 4,67h) | 2.732.600 | 11,94% |
+| | **TỔNG CỘNG (42 GÓI WBS CẤP 3)** | **42** | **3 Giai đoạn** | **220,33** | **PM: 42,18h; BA: 42,65h; Dev/QA: 135,50h** | **22.876.600** | **100,00%** |
 
 ### 4.3. Dự toán chi phí phi nhân sự và chi phí trực tiếp
 
@@ -119,11 +119,11 @@ Theo quy chuẩn Nhiệm vụ 03 (yêu cầu **Quỹ dự phòng rủi ro — Co
 
 | STT | Hạng mục tổng hợp ngân sách | Giá trị quy đổi toàn dự án (VNĐ) | Giá trị thực chi sinh viên tối đa (VNĐ) | Quy đổi nỗ lực dự phòng (giờ công) | Ghi chú quản trị |
 | :-: | :--- | :---: | :---: | :---: | :--- |
-| 1 | Tổng chi phí nhân công quy đổi (42 gói WBS — 202 giờ) | 21.000.000 | 0 | 202,0 giờ | Tính Bottom-Up theo vai trò RACI |
+| 1 | Tổng chi phí nhân công quy đổi (42 gói WBS — 220,33 giờ PERT) | 22.876.600 | 0 | 220,33 giờ | Tính Bottom-Up theo vai trò RACI |
 | 2 | Tổng chi phí phi nhân sự & trực tiếp | 1.000.000 | 500.000 | — | Hạ tầng, công cụ, API dự trù, in ấn |
-| **A** | **Tổng chi phí cơ sở (Base Cost = 1 + 2)** | **22.000.000** | **500.000** | **202,0 giờ** | **Trước dự phòng** |
-| **B** | **Quỹ dự phòng rủi ro (Contingency Reserve — 15% × A)** | **3.300.000** | **75.000** | **30,3 giờ** *(~30 giờ)* | **Tách dòng riêng; chỉ giải ngân/dùng khi có phê duyệt của PM/CCB** |
-| **C** | **TỔNG NGÂN SÁCH DỰ KIẾN (BAC = A + B)** | **25.300.000** | **575.000** | **232,3 giờ** | **Thực chi tối đa ~115.000 VNĐ/sinh viên** |
+| **A** | **Tổng chi phí cơ sở (Base Cost = 1 + 2)** | **23.876.600** | **500.000** | **220,33 giờ** | **Trước dự phòng** |
+| **B** | **Quỹ dự phòng rủi ro (Contingency Reserve — 15% × A)** | **3.581.490** | **75.000** | **33,05 giờ** | **Tách dòng riêng; chỉ giải ngân/dùng khi có phê duyệt của PM/CCB** |
+| **C** | **TỔNG NGÂN SÁCH DỰ KIẾN (BAC = A + B)** | **27.458.090** | **575.000** | **253,38 giờ** | **Thực chi tối đa ~115.000 VNĐ/sinh viên** |
 
 ---
 
@@ -133,7 +133,7 @@ Theo quy chuẩn Nhiệm vụ 03 (yêu cầu **Quỹ dự phòng rủi ro — Co
 | :--- | :---: | :--- | :--- |
 | **1. Tính khả thi về Dữ liệu NCKH** | **Rất cao (Đã kiểm chứng)** | 100% dữ liệu Phân hệ 1 được tổng hợp từ nguồn công khai hợp pháp (DENSO Robotics Knowledge Base & tài liệu mở). Nhóm đã hoàn tất **44 bản ghi lỗi** thuộc 13 nhóm thiết bị (đạt 110% mục tiêu 20–40 lỗi), hợp lệ Schema 16 trường ở trạng thái `da_duyet`, và xây dựng đủ **100 câu Gold Set** (84 nghiệp vụ + 16 câu bẫy). Hoàn toàn không phụ thuộc dữ liệu nội bộ mật của nhà máy DENSO (tuân thủ NDA). | Nếu phát sinh nhu cầu mở rộng kịch bản thử nghiệm mà chưa có dữ liệu nhà máy thực, tiếp tục sử dụng các tình huống giả lập bám sát tài liệu kỹ thuật công khai và ghi rõ giới hạn này trong báo cáo (`02_tuyen_bo_pham_vi.md`). |
 | **2. Tính khả thi về Hạ tầng tính toán & Thiết bị** | **Rất cao** | Quy mô kho tri thức (44 bản ghi JSON/CSV) và bộ kiểm thử (100 truy vấn) yêu cầu tài nguyên tính toán nhẹ; 05 máy tính cá nhân của sinh viên chạy ổn định `Python ≥ 3.10`, `BM25/TF-IDF` và `Semantic Reranking` mà không cần GPU rời đắt tiền. Bản Demo Web đã triển khai trực tuyến thành công tại `https://factory-knowledge-ai-cj2gurs9hod.qoder.website/`. | Nếu mô hình ngữ nghĩa chạy chậm trên máy cá nhân: chuyển bước trích xuất vector/embedding sang **Google Colab / Kaggle (GPU Free)** và lưu sẵn tệp vector cục bộ. Nếu nền tảng host demo gặp sự cố khi bảo vệ: chạy trực tiếp bản dự phòng trên `localhost` (máy cá nhân) hoặc triển khai dự phòng lên **GitHub Pages / Streamlit Community Cloud** (0 VNĐ). |
-| **3. Tính khả thi về Ngân sách & Chi phí API** | **Rất cao** | Toàn bộ công cụ phát triển, quản trị dự án và kho mã nguồn đều là phần mềm mã nguồn mở hoặc gói miễn phí (`0 VNĐ`). Chi phí thực chi tiền mặt chỉ nằm ở in ấn báo cáo/bảo vệ và dự trù nhỏ (tối đa **575.000 VNĐ/nhóm**, tức **~115.000 VNĐ/sinh viên** — hoàn toàn phù hợp khả năng chi trả của sinh viên). | Nếu dịch vụ AI/API bên ngoài thay đổi chính sách hoặc vượt hạn mức miễn phí (Free Tier): khóa cứng chế độ vận hành **100% cục bộ không tốn phí** bằng `BM25/TF-IDF` + mô hình embedding mã nguồn mở nhẹ + trả lời trích xuất trực tiếp bám nguồn từ bản ghi JSON đã duyệt (vẫn bảo đảm 100% Zero Hallucination tại $T_1 = 0,85$). |
+| **3. Tính khả thi về Ngân sách & Chi phí API** | **Rất cao** | Toàn bộ công cụ phát triển, quản trị dự án và kho mã nguồn đều là phần mềm mã nguồn mở hoặc gói miễn phí (`0 VNĐ`). Chi phí thực chi tiền mặt chỉ nằm ở in ấn báo cáo/bảo vệ và dự trù nhỏ (tối đa **575.000 VNĐ/nhóm**, tức **~115.000 VNĐ/sinh viên** — hoàn toàn phù hợp khả năng chi trả của sinh viên), còn tổng nỗ lực kèm dự phòng `253,38` giờ nằm gọn trong `270,00` giờ khả dụng. | Nếu dịch vụ AI/API bên ngoài thay đổi chính sách hoặc vượt hạn mức miễn phí (Free Tier): khóa cứng chế độ vận hành **100% cục bộ không tốn phí** bằng `BM25/TF-IDF` + mô hình embedding mã nguồn mở nhẹ + trả lời trích xuất trực tiếp bám nguồn từ bản ghi JSON đã duyệt (vẫn bảo đảm 100% Zero Hallucination tại $T_1 = 0,85$). |
 
 ---
 
@@ -144,10 +144,10 @@ Vận dụng 04 kiểu tính chi phí (*Estimate Costs, Budget Costs, Actual Cos
 
 | Giai đoạn (Milestone) | Hạng mục WBS bao gồm | Khối lượng kế hoạch (giờ) | Giá trị dự tính `PV` (VNĐ) | Tỷ trọng tích lũy `PV` | Tiêu chí kiểm soát (Ngưỡng cảnh báo EVM) |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| **Giai đoạn 1 (Khởi tạo & Khảo sát)** | `1.0` (20h), `2.0` (26h) | 46 | 5.000.000 | 23,8% | Kiểm tra đủ hồ sơ Task 01 & 02; không lạm giờ do thiếu rõ ràng yêu cầu. |
-| **Giai đoạn 2 (Dữ liệu, Thiết kế, Xây dựng & UI)** | `3.0` (32h), `4.0` (22h), `5.0` (35h), `6.0` (20h) | 109 | 11.100.000 | 76,7% | Trọng tâm kiểm soát vì chiếm > 50% tổng nỗ lực; kiểm tra nghiêm Cổng an toàn $T_1 = 0,85$. |
-| **Giai đoạn 3 (Kiểm thử, Thực nghiệm & Bàn giao)** | `7.0` (24h), `8.0` (23h) | 47 | 4.900.000 | 100,0% | Nghiệm thu 6 KPIs trên 100 câu Gold Set và bàn giao sạch trên `nhom01-66httt2`. |
-| **Tổng Cost Baseline nhân công (`BAC_nhân_công`)** | **42/42 gói WBS** | **202** | **21.000.000** | **100,0%** | Chưa bao gồm `1.000.000` chi phí phi nhân sự và `3.300.000` dự phòng rủi ro (`BAC tổng = 25.300.000`). |
+| **Giai đoạn 1 (Khởi tạo & Khảo sát)** | `1.0` (21,01h), `2.0` (27,66h) | 48,67 | 5.287.200 | 23,11% | Kiểm tra đủ hồ sơ Task 01 & 02; không lạm giờ do thiếu rõ ràng yêu cầu. |
+| **Giai đoạn 2 (Dữ liệu, Thiết kế, Xây dựng & UI)** | `3.0` (34,49h), `4.0` (23,17h), `5.0` (41,34h), `6.0` (21,33h) | 120,33 | 12.239.800 | 76,62% | Trọng tâm kiểm soát vì chiếm > 50% tổng nỗ lực; kiểm tra nghiêm Cổng an toàn $T_1 = 0,85$. |
+| **Giai đoạn 3 (Kiểm thử, Thực nghiệm & Bàn giao)** | `7.0` (26,17h), `8.0` (25,16h) | 51,33 | 5.349.600 | 100,00% | Nghiệm thu 6 KPIs trên 100 câu Gold Set và bàn giao sạch trên `nhom01-66httt2`. |
+| **Tổng Cost Baseline nhân công (`BAC_nhân_công`)** | **42/42 gói WBS** | **220,33** | **22.876.600** | **100,00%** | Chưa bao gồm `1.000.000` chi phí phi nhân sự và `3.581.490` dự phòng rủi ro (`BAC tổng = 27.458.090`). |
 
 **Bộ công thức kiểm soát định kỳ hàng tuần:**
 - Sai lệch chi phí: $CV = EV - AC$ *(nếu $CV < 0$: dự án đang vượt ngân sách/vượt giờ công)*.
@@ -164,7 +164,7 @@ Vận dụng 04 kiểu tính chi phí (*Estimate Costs, Budget Costs, Actual Cos
 | **R-INF-02** | Không đồng bộ phiên bản môi trường `Python ≥ 3.10` và thư viện giữa máy 05 thành viên gây lỗi tích hợp (`WBS-5.7`). | Trung bình (40%) | Trung bình | **Tránh rủi ro** | Chuẩn hóa tệp khai báo thư viện (`requirements.txt`), dùng chung môi trường ảo `venv` và kiểm tra chạy thử trên ít nhất 02 máy trước khi chốt bản tích hợp. | `Phố`, `Hiếu` |
 | **R-DAT-01** | Trộn lẫn dữ liệu Phân hệ 3 (Aftermarket) hoặc đưa bản ghi chưa duyệt (`chua_duyet`) vào kho tri thức làm nhiễu kết quả và mất an toàn. | Thấp (10–20%) | **Rất cao** | **Tránh rủi ro** | Áp dụng khóa cứng 5 Ranh giới đỏ (`05_kiem_soat_thay_doi_pham_vi.md`); module `WBS-5.1` tự động lọc `trang_thai_duyet == "da_duyet"` và kiểm tra JSON Schema 16 trường; mọi đề xuất thêm dữ liệu phải qua CCB. | `Hiếu` (Thư ký CCB), `An` (BA) |
 | **R-DAT-02** | Rò rỉ thông tin mật nội bộ nhà máy (vi phạm NDA) khi đưa dữ liệu lên GitHub Public hoặc dịch vụ AI bên ngoài. | Thấp (10%) | **Rất cao** | **Tránh rủi ro** | Chỉ dùng 100% tài liệu DENSO Robotics công khai; kiểm tra rà soát chéo trước khi `git push` lên kho Public; tuyệt đối không tải tài liệu mật lên API bên thứ ba. | `Hòa` (PM), `An` (BA) |
-| **R-BUD-01** | Phát sinh chi phí bất ngờ (lỗi in ấn, cần thuê thêm tài nguyên thử nghiệm hoặc phát sinh công việc sửa lỗi). | Thấp (20%) | Thấp | **Chấp nhận & Dự phòng** | Sử dụng Quỹ dự phòng rủi ro tách riêng (**15%**: `3.300.000 VNĐ` quy đổi / `75.000 VNĐ` thực chi / `30 giờ` dự phòng) dưới sự phê duyệt của PM (`@hoakhanh1412`). | `Hòa` (PM), `Hiếu` |
+| **R-BUD-01** | Phát sinh chi phí bất ngờ (lỗi in ấn, cần thuê thêm tài nguyên thử nghiệm hoặc phát sinh công việc sửa lỗi). | Thấp (20%) | Thấp | **Chấp nhận & Dự phòng** | Sử dụng Quỹ dự phòng rủi ro tách riêng (**15%**: `3.581.490 VNĐ` quy đổi / `75.000 VNĐ` thực chi / `33,05` giờ dự phòng) dưới sự phê duyệt của PM (`@hoakhanh1412`). | `Hòa` (PM), `Hiếu` |
 
 ---
 
@@ -176,5 +176,5 @@ Tệp `05_du_toan_chi_phi_va_ha_tang.md` cung cấp minh chứng trực tiếp c
 | :---: | :--- | :---: | :--- |
 | **C03** | Không đưa hạng mục thuộc danh sách **Out-of-Scope** vào bảng ước lượng. | `[x]` Đạt | **Mục 1.1** và **Mục 3.2**: loại trừ rõ 09 hạng mục Out-of-Scope và Phân hệ 3 Aftermarket (`0 VNĐ`). |
 | **C04** | Tách bạch và ước lượng đủ nguồn lực nhân sự lẫn phi nhân sự (Hạ tầng/GPU, Phần mềm/API, Dữ liệu, Ngân sách), đơn vị đo thống nhất. | `[x]` Đạt | **Mục 2** (Hạ tầng/Thiết bị), **Mục 3** (Phần mềm, API, Dữ liệu 3 phân hệ), **Mục 4** (Ngân sách nhân công quy đổi & phi nhân sự theo VNĐ và giờ công). |
-| **C08** | Khoản **dự phòng rủi ro (10%–20%)** được tách thành dòng riêng, không giấu đệm tùy tiện. | `[x]` Đạt | **Mục 4.4**: tách riêng dòng **Quỹ dự phòng rủi ro 15%** (`3.300.000 VNĐ` quy đổi / `75.000 VNĐ` thực chi / `30,3 giờ`). |
+| **C08** | Khoản **dự phòng rủi ro (10%–20%)** được tách thành dòng riêng, không giấu đệm tùy tiện. | `[x]` Đạt | **Mục 4.4**: tách riêng dòng **Quỹ dự phòng rủi ro 15%** (`3.581.490 VNĐ` quy đổi / `75.000 VNĐ` thực chi / `33,05 giờ`). |
 | **C12** | Đánh giá tính khả thi của dữ liệu, cấu hình phần cứng/Cloud và chi phí; có phương án dự phòng miễn phí/khả thi nếu vượt hạn mức. | `[x]` Đạt | **Mục 5** (Bảng đánh giá 3 trục khả thi + Fallback Plan miễn phí 0 VNĐ) và **Mục 6.2** (Ma trận rủi ro `R-INF-01` đến `R-BUD-01`). |

@@ -10,7 +10,7 @@
 | Nhóm | nhom01-66httt2 |
 | Tên dự án | Hệ thống truy xuất tri thức ứng dụng AI hỗ trợ xử lý sự cố trên dây chuyền sản xuất linh kiện ô tô DENSO Việt Nam |
 | Người thực hiện | Nguyễn Quang Phố |
-| Thời gian lập checklist | 14/12/2026 |
+| Thời gian cập nhật checklist | 16/12/2026 *(cập nhật sau chuẩn hóa PERT `220,33`h)* |
 
 
 ### 1.1. Mục đích
@@ -39,16 +39,14 @@ Tài liệu này được xây dựng nhằm kiểm tra mức độ hoàn thiệ
 
 | Mã | Tiêu chí kiểm tra | Trạng thái | Minh chứng / Vị trí đối chiếu |
 |---|---|---|---|
-| C01 | 100% WBS cấp 3 thuộc phạm vi In-Scope và Issue tương ứng có dòng ước lượng. | [~] | WBS của dự án gồm 42 gói công việc cấp 3 thuộc 8 nhóm công việc. Cần đối chiếu bảng ánh xạ WBS - Issue và bảng PERT để xác nhận đủ 42 dòng. |
-| C02 | Đã tính đến các công việc ẩn như họp, làm sạch dữ liệu, tích hợp, kiểm thử, sửa lỗi, viết báo cáo và chuẩn bị slide. | [~] | Đã xác định các hoạt động chính trong quá trình phát triển hệ thống. Cần kiểm tra lại bảng PERT để bảo đảm các công việc ẩn đã được phân bổ giờ công cụ thể. |
-| C03 | Không đưa các công việc Out-of-Scope vào phạm vi ước lượng. | [x] | Tài liệu phạm vi dự án và danh sách Out-of-Scope. Các nội dung ngoài phạm vi, bao gồm dữ liệu Aftermarket, đã được loại khỏi phạm vi thực hiện theo CR-002. |
-| C04 | Có phân loại nguồn lực nhân lực và 3 nhóm nguồn lực phi nhân sự: hạ tầng, phần mềm/API/dữ liệu, ngân sách/dự phòng. | [~] | Tài liệu dự toán và hạ tầng của nhóm đã đề cập 5 thành viên, máy tính cá nhân, GPU Colab/Kaggle, công cụ phần mềm, dữ liệu và ngân sách. Cần đối chiếu đầy đủ với tài liệu RBS. |
+| C01 | 100% WBS cấp 3 thuộc phạm vi In-Scope và Issue tương ứng có dòng ước lượng. | [x] | `02_bang_uoc_luong_pert_wbs.md` (Phần 2) và `02_bang_anh_xa_wbs_issues.md`: bao phủ đủ **42/42 gói WBS Cấp 3** (`WBS-1.1`–`8.5`). |
+| C02 | Đã tính đến các công việc ẩn như họp, làm sạch dữ liệu, tích hợp, kiểm thử, sửa lỗi, viết báo cáo và chuẩn bị slide. | [x] | `02_bang_uoc_luong_pert_wbs.md` (Mục 1.3 & Phần 2): phân bổ rõ `WBS-1.3` (họp/CR), `3.1–3.6`/`7.1` (dữ liệu), `5.7` (tích hợp), `7.2–7.6`/`8.1` (test/fix bug), `8.2–8.3` (báo cáo), `8.4` (slide/demo). |
+| C03 | Không đưa các công việc Out-of-Scope vào phạm vi ước lượng. | [x] | `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 1.1) & `05_du_toan_chi_phi_va_ha_tang.md` (Mục 1.1): loại trừ hoàn toàn 09 hạng mục Out-of-Scope & Phân hệ 3 Aftermarket (`CR-002` / `#36`). |
+| C04 | Có phân loại nguồn lực nhân lực và 3 nhóm nguồn lực phi nhân sự: hạ tầng, phần mềm/API/dữ liệu, ngân sách/dự phòng. | [x] | `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 2 & Mục 5) và `05_du_toan_chi_phi_va_ha_tang.md` (Mục 2–4): đủ 4 nhóm RBS với đơn vị thống nhất (`person-hours`, `VNĐ`). |
 
 ### Nhận xét nhóm A
 
-Nhóm đã xác định được phạm vi dự án và có danh sách 42 gói công việc WBS cấp 3. Các nội dung ngoài phạm vi đã được phân biệt với công việc cần thực hiện.
-
-Tuy nhiên, cần tiếp tục đối chiếu từng WBS cấp 3 với Issue tương ứng và bảng ước lượng PERT để bảo đảm không bỏ sót công việc. Những hoạt động hỗ trợ như tích hợp, kiểm thử, sửa lỗi và hoàn thiện báo cáo cũng cần được thể hiện rõ trong kế hoạch.
+Nhóm đã hoàn thiện bao phủ 100% 42 gói WBS Cấp 3 In-Scope (bao gồm cả 6 nhóm công việc ẩn), tách biệt triệt để 09 hạng mục Out-of-Scope và phân loại đầy đủ 4 nhóm nguồn lực RBS.
 
 ---
 
@@ -56,10 +54,10 @@ Tuy nhiên, cần tiếp tục đối chiếu từng WBS cấp 3 với Issue tư
 
 | Mã | Tiêu chí kiểm tra | Trạng thái | Minh chứng / Vị trí đối chiếu |
 |---|---|---|---|
-| C05 | Bảng PERT có đầy đủ O, M, P; bảo đảm O ≤ M ≤ P và tính đúng E, sigma theo công thức. | [ ] | Đối chiếu file `02_bang_uoc_luong_pert_wbs.md`. Chưa có bảng PERT chi tiết đầy đủ để xác nhận toàn bộ các dòng. |
-| C06 | Các gói công việc có sigma lớn được nhận diện và cảnh báo rủi ro. | [ ] | Cần bổ sung cột nhận xét rủi ro trong bảng PERT và xác định những gói có độ bất định cao. |
-| C07 | Mỗi gói công việc có Basis of Estimates làm căn cứ cho việc ước lượng. | [~] | Nhóm đã xác định quy mô công việc và khối lượng dữ liệu của dự án. Cần bổ sung căn cứ cụ thể cho từng gói WBS, chẳng hạn số tài liệu, số bản ghi, số chức năng hoặc số lần kiểm thử. |
-| C08 | Có sử dụng Focus Factor trong khoảng 0.70–0.80 và Contingency Reserve từ 10%–20%. | [~] | Dự toán nhóm đã sử dụng mức dự phòng 15%. Tuy nhiên, cần bổ sung Focus Factor cho từng thành viên và kiểm tra cách tính Available Hours. |
+| C05 | Bảng PERT có đầy đủ O, M, P; bảo đảm O ≤ M ≤ P và tính đúng E, sigma theo công thức. | [x] | `02_bang_uoc_luong_pert_wbs.md` (v2.0, Phần 2 & Phần 3): bỏ hoàn toàn gán đối xứng `±20%`, 42/42 dòng có $0 < O \le M \le P$ lệch phải thực tế; `E_tổng = 220,33h`, $\sum V_i = 34,54$, $\sigma_{\text{tổng}} = \sqrt{34,54} = 5,88$h (đạt chuẩn `P01–P09`). |
+| C06 | Các gói công việc có sigma lớn được nhận diện và cảnh báo rủi ro. | [x] | `02_bang_uoc_luong_pert_wbs.md` (Phần 2 cột Cảnh báo rủi ro & Phần 5): đánh dấu 06 gói rủi ro Cao ($\sigma \ge 1,30$h hoặc $P-O \ge 8$h: `3.5`, `5.3`, `5.4`, `5.5`, `5.7`, `7.1`) kèm biện pháp giảm thiểu. |
+| C07 | Mỗi gói công việc có Basis of Estimates làm căn cứ cho việc ước lượng. | [x] | `02_bang_uoc_luong_pert_wbs.md` (Phần 2 cột `Basis of Estimates`): ghi định lượng cụ thể cho cả 42 dòng (`44` lỗi, `16` trường, `100` câu Gold Set, `8` buổi họp, `15` test case...). |
+| C08 | Có sử dụng Focus Factor trong khoảng 0.70–0.80 và Contingency Reserve từ 10%–20%. | [x] | `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 3: `Focus Factor = 0,75`), `02_` (Phần 3) & `05_` (Mục 4.4): tách dòng riêng **Quỹ dự phòng `15%`** = `33,05`h (`3.581.490 VNĐ`). |
 
 ### 3.1. Công thức cần kiểm tra
 
@@ -95,9 +93,7 @@ Nhóm sử dụng mức dự phòng 15% trong dự toán hiện có. Cần bảo
 
 ### Nhận xét nhóm B
 
-Nhóm đã có định hướng sử dụng phương pháp Bottom-Up kết hợp PERT ba điểm. Dự toán hiện tại cũng đã xác định khoản dự phòng 15%.
-
-Các nội dung cần hoàn thiện là bảng O, M, P, E và sigma cho từng gói WBS cấp 3; căn cứ ước lượng cho từng công việc; đồng thời bổ sung Focus Factor để tính chính xác năng lực thực tế của từng thành viên.
+Nhóm đã hoàn thiện lại toàn bộ bảng PERT (`02_bang_uoc_luong_pert_wbs.md` v2.0) bỏ hoàn toàn ước lượng đối xứng `±20%`, bổ sung phương sai $V_i$, độ lệch chuẩn hợp nhất $\sqrt{\sum V_i} = 5,88$h, khoảng tin cậy `68,26% / 95,45% / 99,73%`, $Z$-score đường găng (`Z = +3,79` với dự phòng 15%) và danh sách 06 gói rủi ro cao.
 
 ---
 
@@ -105,10 +101,10 @@ Các nội dung cần hoàn thiện là bảng O, M, P, E và sigma cho từng g
 
 | Mã | Tiêu chí kiểm tra | Trạng thái | Minh chứng / Vị trí đối chiếu |
 |---|---|---|---|
-| C09 | Available Hours đã trừ thời gian học tập, lịch thi và công việc cá nhân của từng thành viên. | [ ] | Cần bổ sung giờ rảnh mỗi tuần, số tuần thực hiện và Focus Factor trong bảng cơ cấu nguồn lực. |
-| C10 | Sau khi cân bằng, không còn thành viên có Utilization trên 100%; chênh lệch tải được kiểm soát hợp lý. | [ ] | Cần có bảng Utilization trước và sau cân bằng, ghi rõ số giờ điều chuyển và phương pháp Resource Leveling hoặc Resource Smoothing. |
-| C11 | Có Skill Matrix, xác định Skill Gap, SPOF và biện pháp khắc phục. | [ ] | Cần bổ sung bảng đánh giá kỹ năng theo thang điểm 1–5, người hỗ trợ, người dự phòng và kế hoạch đào tạo. |
-| C12 | Dữ liệu, phần cứng, Cloud, phần mềm và ngân sách có phương án đáp ứng khả thi. | [~] | Tài liệu dự toán và hạ tầng đã đề cập 44 bản ghi sự cố thuộc 13 nhóm thiết bị, Gold Set 100 câu hỏi, máy tính cá nhân, Colab/Kaggle và công cụ miễn phí. Cần tiếp tục kiểm tra giới hạn sử dụng, giấy phép dữ liệu và phương án thay thế. |
+| C09 | Available Hours đã trừ thời gian học tập, lịch thi và công việc cá nhân của từng thành viên. | [x] | `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 3.2) & `03_danh_gia_va_can_bang_nguon_luc.md` (Mục 2.1): `9,00h/tuần × 0,75 × 8 tuần = 54,00h/người`, tổng `270,00h` (đã trừ lịch học & thi ĐH Thủy Lợi). |
+| C10 | Sau khi cân bằng, không còn thành viên có Utilization trên 100%; chênh lệch tải được kiểm soát hợp lý. | [x] | `03_danh_gia_va_can_bang_nguon_luc.md` (Mục 5.2 Bảng A & B): loại bỏ 6/6 điểm quá tải cục bộ; toàn dự án 5 thành viên đạt `75,00%–84,87%` (chênh lệch `9,87` điểm % `<= 20%`). |
+| C11 | Có Skill Matrix, xác định Skill Gap, SPOF và biện pháp khắc phục. | [x] | `01_` (Mục 4.2–4.3) & `03_` (Mục 3.1–3.2): bảng Skill Matrix 1–5, 5 Gap / 3 SPOF, trích `12,00` giờ đào tạo vào PERT và phân công `Pair Work` / `Backup`. |
+| C12 | Dữ liệu, phần cứng, Cloud, phần mềm và ngân sách có phương án đáp ứng khả thi. | [x] | `01_` (Mục 5 Bảng 8.3), `03_` (Mục 4) & `05_` (Mục 5): xác nhận nguồn mở hợp pháp DENSO, Laptop + Colab Free, Fallback cục bộ `0 VNĐ`, ngân sách thực chi `<= 575.000 VNĐ/nhóm`. |
 
 ### 4.1. Các nội dung cần đối chiếu
 
@@ -124,9 +120,7 @@ Nhóm có 5 thành viên tham gia dự án:
 | Nguyễn Hữu Thái Bảo | Developer / QA / Planning |
 | Nguyễn Quang Phố | Developer / QA |
 
-Theo bảng phân bổ công việc và dự toán hiện có, tổng khối lượng nhân lực quy đổi là 202 giờ công.
-
-Cần tiếp tục xác định giờ rảnh thực tế của từng thành viên để tính Available Hours và Utilization.
+Theo bảng PERT chuẩn hóa (`02_bang_uoc_luong_pert_wbs.md` v2.0) và dự toán (`05_du_toan_chi_phi_va_ha_tang.md` v1.1), tổng nỗ lực kỳ vọng `E` là **`220,33` giờ công** trên quỹ giờ khả dụng **`270,00` giờ** (`Utilization` toàn dự án `81,60%`; sau cân bằng mọi thành viên đều đạt `75,00%–84,87%`).
 
 **b. Nguồn lực hạ tầng và dữ liệu**
 
@@ -146,19 +140,17 @@ Theo dự toán hiện có:
 
 | Khoản mục | Giá trị dự kiến |
 |---|---:|
-| Chi phí nhân công quy đổi | 21.000.000 VNĐ |
+| Chi phí nhân công quy đổi (`220,33h` PERT) | 22.876.600 VNĐ |
 | Chi phí phi nhân công | 1.000.000 VNĐ |
-| Tổng chi phí cơ sở | 22.000.000 VNĐ |
-| Dự phòng 15% | 3.300.000 VNĐ |
-| Tổng ngân sách dự kiến (BAC) | 25.300.000 VNĐ |
+| Tổng chi phí cơ sở | 23.876.600 VNĐ |
+| Dự phòng 15% (`33,05h`) | 3.581.490 VNĐ |
+| Tổng ngân sách dự kiến (BAC) | 27.458.090 VNĐ |
 
-Đây là giá trị quy đổi phục vụ lập dự toán dự án, không đồng nghĩa với số tiền nhóm thực tế phải chi trả.
+Đây là giá trị quy đổi phục vụ lập dự toán dự án, không đồng nghĩa với số tiền nhóm thực tế phải chi trả (thực chi tiền mặt sinh viên tối đa `575.000 VNĐ/nhóm`).
 
 ### Nhận xét nhóm C
 
-Nhóm đã xác định được các nguồn lực cơ bản để triển khai dự án, bao gồm nhân sự, máy tính cá nhân, môi trường thử nghiệm, dữ liệu và ngân sách.
-
-Tuy nhiên, để kết luận dự án khả thi về mặt năng lực, nhóm cần hoàn thiện bảng thời gian khả dụng, bảng phân bổ tải công việc, Skill Matrix và đánh giá trước/sau cân bằng nguồn lực.
+Nhóm đã chứng minh đầy đủ tính khả thi về năng lực nhân sự (`270,00` giờ khả dụng > `253,38` giờ tổng kế hoạch có dự phòng), cân bằng tải hết 100% điểm quá tải cục bộ, xử lý 3 SPOF bằng `Pair Work` và chuẩn bị phương án dự phòng miễn phí `0 VNĐ` cho hạ tầng/API.
 
 ---
 
@@ -166,9 +158,9 @@ Tuy nhiên, để kết luận dự án khả thi về mặt năng lực, nhóm 
 
 | Mã | Tiêu chí kiểm tra | Trạng thái | Minh chứng / Vị trí đối chiếu |
 |---|---|---|---|
-| C13 | Estimate, Start Date và Target Date trên GitHub Projects khớp với bảng PERT sau khi cân bằng. | [ ] | Cần đối chiếu bảng PERT với các trường dữ liệu trong GitHub Projects và cập nhật những Issue có thay đổi. |
-| C14 | 100% thành viên tự cập nhật phần việc và có ít nhất một commit với nội dung `[task03]`. | [ ] | Cần kiểm tra lịch sử commit của từng tài khoản GitHub thành viên trong repository nhóm. |
-| C15 | Không làm việc trên nhánh main, không sửa tệp gốc và không commit các tệp không liên quan. | [ ] | Kiểm tra nhánh làm việc, lịch sử commit và danh sách tệp thay đổi trong repository. |
+| C13 | Estimate, Start Date và Target Date trên GitHub Projects khớp với bảng PERT sau khi cân bằng. | [~] | Đã có kế hoạch đối chiếu trong `03_` Mục 6; cần cập nhật lại trường `Estimate` các gói thay đổi theo `round(E)` mới trên `https://github.com/users/hoakhanh1412/projects/3` (xem `P10` trong `02_`). |
+| C14 | 100% thành viên tự cập nhật phần việc và có ít nhất một commit với nội dung `[task03]`. | [~] | Các thành viên đã có commit `[task03]`; sau khi chuẩn hóa PERT v2.0, cần đẩy commit `[task03-pert]` xác nhận đồng bộ đầy đủ 5/5 thành viên. |
+| C15 | Không làm việc trên nhánh main, không sửa tệp gốc và không commit các tệp không liên quan. | [x] | Toàn bộ thay đổi thực hiện trên nhánh `nhom01-66httt2`, không chạm `main`, không sửa tệp gốc kho lưu trữ. |
 
 ### 5.1. Quy định Git cần tuân thủ
 
@@ -194,11 +186,11 @@ Việc cập nhật Estimate, Start Date và Target Date cần dựa trên kết
 
 | Nhóm | Tổng tiêu chí | [x] Hoàn thành | [~] Một phần | [ ] Chưa xác nhận |
 |---|---:|---:|---:|---:|
-| A - Phạm vi và độ bao phủ | 4 | 1 | 3 | 0 |
-| B - Phương pháp và độ tin cậy | 4 | 0 | 2 | 2 |
-| C - Capacity và tính khả thi | 4 | 0 | 1 | 3 |
-| D - GitHub Projects và Git | 3 | 0 | 0 | 3 |
-| **Tổng cộng** | **15** | **1** | **6** | **8** |
+| A - Phạm vi và độ bao phủ | 4 | 4 | 0 | 0 |
+| B - Phương pháp và độ tin cậy | 4 | 4 | 0 | 0 |
+| C - Capacity và tính khả thi | 4 | 4 | 0 | 0 |
+| D - GitHub Projects và Git | 3 | 1 | 2 | 0 |
+| **Tổng cộng** | **15** | **13** | **2** | **0** |
 
 
 
