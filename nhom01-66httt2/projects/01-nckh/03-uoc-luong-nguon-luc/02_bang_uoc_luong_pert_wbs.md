@@ -50,8 +50,8 @@ Với mỗi gói công việc WBS Cấp 3 thuộc phạm vi **In-Scope** (đơn 
   1. *Họp định kỳ & quản lý rủi ro/thay đổi:* `WBS-1.3` (`#9`).
   2. *Thu thập, làm sạch & chuẩn hóa dữ liệu:* `WBS-3.1`–`3.6` (`#7`, `#4`, `#19`, `#20`, `#21`, `#6`) và gán nhãn Gold Set `WBS-7.1` (`#44`).
   3. *Tích hợp thành phần:* `WBS-5.7` (`#40`).
-  4. *Kiểm thử, bug fixing & sửa tài liệu:* `WBS-7.2`–`7.6` (`#26`, `#27`, `#45`, `#34`, `[#id]`) và `WBS-8.1` (`#35`).
-  5. *Viết báo cáo nghiên cứu NCKH & tài liệu kỹ thuật:* `WBS-8.2` (`[#id]`), `WBS-8.3` (`#30`).
+  4. *Kiểm thử, bug fixing & sửa tài liệu:* `WBS-7.2`–`7.6` (`#26`, `#27`, `#45`, `#34`, `#17`) và `WBS-8.1` (`#35`).
+  5. *Viết báo cáo nghiên cứu NCKH & tài liệu kỹ thuật:* `WBS-8.2` (`#18`), `WBS-8.3` (`#30`).
   6. *Chuẩn bị slide & kịch bản bảo vệ:* `WBS-8.4` (`#46`).
 - **Tuyệt đối loại trừ 09 hạng mục Out-of-Scope** (không ước lượng, không tính vào bảng dưới; bao gồm Phân hệ 3 Aftermarket đã bác bỏ tại `[CR-01]` Issue `#36`).
 - **Đã trích `12,00` giờ đào tạo/tự nghiên cứu Gap/SPOF** từ `01_co_cau_va_nang_luc_nguon_luc.md` Mục 4.3 vào các gói `WBS-2.1`, `3.1`, `4.4`, `5.3`, `5.6`, `8.3` (phản ánh trực tiếp qua giá trị `M` và biên độ lệch phải `P`).
@@ -60,7 +60,7 @@ Với mỗi gói công việc WBS Cấp 3 thuộc phạm vi **In-Scope** (đơn 
 
 ## Phần 2: Bảng PERT Chi Tiết Cho 100% WBS Cấp 3 (42/42 Gói Công Việc)
 
-*(Ghi chú mã Issue: Đã đối chiếu mã Issue thật cho 40/42 gói từ `02_bang_anh_xa_wbs_issues.md`, `03_phan_cong_va_can_bang_tai.md` và ảnh chụp Project của nhóm; hiện chỉ còn **02 gói của `@Anduc2608` là `WBS-7.6` và `WBS-8.2`** đang chờ bổ sung mã `#id` thực tế.)*
+*(Ghi chú mã Issue: Đã đối chiếu trực tiếp từ kho GitHub `https://github.com/hoakhanh1412/project-qldacnttt/issues` — **42/42 gói công việc WBS Cấp 3** đã có đầy đủ mã `#id` thực tế.)*
 
 | Mã WBS | Issue | Tên gói công việc | Phụ trách (`R`) | `O` (h) | `M` (h) | `P` (h) | `E` (h) | `sigma` (h) | `V = sigma^2` | Cảnh báo rủi ro | Cơ sở ước lượng (Basis of Estimates) |
 | :--- | :---: | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :---: | :--- |
@@ -100,9 +100,9 @@ Với mỗi gói công việc WBS Cấp 3 thuộc phạm vi **In-Scope** (đơn 
 | `WBS-7.3` | `#27` | Đo lường Recall@k | `@thaibao138` | 1.00 | 2.00 | 4.00 | 2.17 | 0.50 | 0.25 | Thấp | Chạy script đo tự động `Recall@1`, `Recall@3`, `Recall@5` trên 84 câu nghiệp vụ |
 | `WBS-7.4` | `#45` | Đo lường MRR | `@quangpho09` | 2.00 | 3.00 | 5.00 | 3.17 | 0.50 | 0.25 | Thấp | Tính `MRR` trên 84 câu & xuất bảng `bang_danh_gia_hieu_nang_truy_xuat_100_cau.csv` |
 | `WBS-7.5` | `#34` | Kiểm thử Safety Gate | `@Maiki3568` | 3.00 | 4.00 | 8.00 | 4.50 | 0.83 | 0.69 | Trung bình | Thử nghiệm 16 câu bẫy + đối chiếu ngưỡng $T_1=0,70$ vs $T_1=0,85$ (2h đối chiếu chéo) |
-| `WBS-7.6` | `[#id]` | Phân tích kết quả | `@Anduc2608` | 3.00 | 4.00 | 7.00 | 4.33 | 0.67 | 0.44 | Thấp | Đối chiếu 6 KPIs với mục tiêu SMART & phân tích 11 câu từ chối mơ hồ |
+| `WBS-7.6` | `#17` | Phân tích kết quả | `@Anduc2608` | 3.00 | 4.00 | 7.00 | 4.33 | 0.67 | 0.44 | Thấp | Đối chiếu 6 KPIs với mục tiêu SMART & phân tích 11 câu từ chối mơ hồ |
 | `WBS-8.1` | `#35` | Sửa lỗi và tối ưu | `@Maiki3568` | 3.00 | 4.00 | 9.00 | 4.67 | 1.00 | 1.00 | Trung bình | Sửa bug phát hiện ở `WBS-7.2` & chạy hồi quy lại toàn bộ 100 câu Gold Set |
-| `WBS-8.2` | `[#id]` | Hoàn thiện tài liệu kỹ thuật | `@Anduc2608` | 3.00 | 4.00 | 7.00 | 4.33 | 0.67 | 0.44 | Thấp | Hoàn thiện tài liệu kiến trúc, Schema 16 trường & hướng dẫn cài đặt `Python venv` |
+| `WBS-8.2` | `#18` | Hoàn thiện tài liệu kỹ thuật | `@Anduc2608` | 3.00 | 4.00 | 7.00 | 4.33 | 0.67 | 0.44 | Thấp | Hoàn thiện tài liệu kiến trúc, Schema 16 trường & hướng dẫn cài đặt `Python venv` |
 | `WBS-8.3` | `#30` | Viết báo cáo nghiên cứu | `@hoakhanh1412` | 5.00 | 6.00 | 10.00 | 6.50 | 0.83 | 0.69 | Trung bình | Biên tập báo cáo NCKH (~30–40 trang, 5 chương) + 1h hướng dẫn template cho nhóm |
 | `WBS-8.4` | `#46` | Chuẩn bị bảo vệ | `@quangpho09` | 4.00 | 5.00 | 8.00 | 5.33 | 0.67 | 0.44 | Thấp | Soạn 15–20 slide bảo vệ + kịch bản demo 2 luồng (truy vấn hợp lệ & từ chối bẫy) |
 | `WBS-8.5` | `#31` | Bàn giao sản phẩm | `@hoakhanh1412` | 3.00 | 4.00 | 7.00 | 4.33 | 0.67 | 0.44 | Thấp | Kiểm tra sạch 100% tệp trong `nhom01-66httt2/`, rà lịch sử commit cá nhân của 5 thành viên |
