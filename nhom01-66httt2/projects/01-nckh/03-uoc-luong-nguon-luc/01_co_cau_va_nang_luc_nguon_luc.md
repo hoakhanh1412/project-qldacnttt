@@ -75,8 +75,8 @@ flowchart TD
 | **Phạm Thị Khánh Hòa** (`2451160778` — `@hoakhanh1412`) | `PM` (Nhóm trưởng) | `9,00` | `0,75` | `8` | **`54,00` giờ** |
 | **Nguyễn Thắng Đức An** (`2451160740` — `@Anduc2608`) | `BA` (Business Analyst) | `9,00` | `0,75` | `8` | **`54,00` giờ** |
 | **Tạ Minh Hiếu** (`2451160776` — `@Maiki3568`) | `Dev/QA` (Scope Control) | `9,00` | `0,75` | `8` | **`54,00` giờ** |
-| **Nguyễn Hữu Thái Bảo** (`2251172248` — `@<github-bao>`) | `Dev/QA` (Planning) | `9,00` | `0,75` | `8` | **`54,00` giờ** |
-| **Nguyễn Quang Phố** (`2251172448` — `@<github-pho>`) | `Dev/QA` | `9,00` | `0,75` | `8` | **`54,00` giờ** |
+| **Nguyễn Hữu Thái Bảo** (`2251172248` — `@thaibao138`) | `Dev/QA` (Planning) | `9,00` | `0,75` | `8` | **`54,00` giờ** |
+| **Nguyễn Quang Phố** (`2251172448` — `@quangpho09`) | `Dev/QA` | `9,00` | `0,75` | `8` | **`54,00` giờ** |
 | **TỔNG CỘNG TOÀN NHÓM** | **5 thành viên** | **45,00** | **0,75** | **8** | **`270,00` giờ** |
 
 *(Kiểm chứng đồng bộ: Kết quả `54,00` giờ/người và `270,00` giờ toàn nhóm khớp 100% với Bảng Mục 2.1 trong `03_danh_gia_va_can_bang_nguon_luc.md`.)*

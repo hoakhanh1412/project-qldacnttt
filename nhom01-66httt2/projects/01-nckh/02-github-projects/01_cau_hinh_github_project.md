@@ -154,7 +154,7 @@ Dưới đây là mẫu tham khảo khi tạo Issue cho gói công việc **WBS 
 ### 1. Mã WBS
 - **Mã WBS:** WBS-5.5
 - **Hạng mục / Giai đoạn (Milestone):** GĐ2 - 5.0 Xây dựng hệ thống truy xuất tri thức
-- **Người chịu trách nhiệm thực hiện (R / Assignee):** @<github-username-quang-pho> - Nguyễn Quang Phố
+- **Người chịu trách nhiệm thực hiện (R / Assignee):** @quangpho09 - Nguyễn Quang Phố
 - **Người kiểm duyệt nghiệm thu (A):** @hoakhanh1412 - Phạm Thị Khánh Hòa
 
 ### 2. Mô tả công việc

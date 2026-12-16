@@ -33,8 +33,8 @@ Với hệ số hiệu suất thực tế $\text{Focus Factor} = 0,75$ (nằm tr
 | 1 | **Phạm Thị Khánh Hòa** (`@hoakhanh1412`) | Nhóm trưởng / PM | 8 | 9,00 giờ | 0,75 | **54,00 giờ** |
 | 2 | **Nguyễn Thắng Đức An** (`@Anduc2608`) | Business Analyst (BA) | 8 | 9,00 giờ | 0,75 | **54,00 giờ** |
 | 3 | **Tạ Minh Hiếu** (`@Maiki3568`) | Dev / QA & Scope Control | 8 | 9,00 giờ | 0,75 | **54,00 giờ** |
-| 4 | **Nguyễn Hữu Thái Bảo** | Dev / QA & Planning | 8 | 9,00 giờ | 0,75 | **54,00 giờ** |
-| 5 | **Nguyễn Quang Phố** | Dev / QA | 8 | 9,00 giờ | 0,75 | **54,00 giờ** |
+| 4 | **Nguyễn Hữu Thái Bảo** (`@thaibao138`) | Dev / QA & Planning | 8 | 9,00 giờ | 0,75 | **54,00 giờ** |
+| 5 | **Nguyễn Quang Phố** (`@quangpho09`) | Dev / QA | 8 | 9,00 giờ | 0,75 | **54,00 giờ** |
 | | **TỔNG CỘNG TOÀN NHÓM** | **5 thành viên** | **8** | **45,00 giờ** | **0,75** | **270,00 giờ** |
 
 ### 2.2. Đối chiếu Nhu cầu (Demand) và Mức độ sử dụng nguồn lực (`Utilization %`) toàn dự án

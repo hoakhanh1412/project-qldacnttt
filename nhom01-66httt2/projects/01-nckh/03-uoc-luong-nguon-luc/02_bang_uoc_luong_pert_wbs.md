@@ -75,36 +75,36 @@ Với mỗi gói công việc WBS Cấp 3 thuộc phạm vi **In-Scope** (đơn 
 | `WBS-2.5` | `#15` | Xác định phạm vi dữ liệu | `@Anduc2608` | 4.00 | 6.00 | 11.00 | 6.50 | 1.17 | 1.36 | Trung bình | Phân tách ranh giới 3 phân hệ (Phân hệ 1 cốt lõi, Phân hệ 2 đối chứng, Phân hệ 3 Aftermarket) |
 | `WBS-3.1` | `#7` | Thu thập tài liệu nguồn | `@Maiki3568` | 4.00 | 6.00 | 10.00 | 6.33 | 1.00 | 1.00 | Trung bình | Tổng hợp tài liệu mở DENSO Robotics (13 nhóm thiết bị, RC7/RC7M/RC8/RC8A) + lọc NDA |
 | `WBS-3.2` | `#4` | Trích xuất thông tin sự cố | `@Maiki3568` | 4.00 | 6.00 | 11.00 | 6.50 | 1.17 | 1.36 | Trung bình | Bóc tách 44 mã lỗi, dấu hiệu, nguyên nhân, bước xử lý & lưu ý hiện trường từ manual |
-| `WBS-3.3` | `#19` | Làm sạch dữ liệu | `Bảo` | 3.00 | 4.00 | 7.00 | 4.33 | 0.67 | 0.44 | Thấp | Khử trùng lặp 44 bản ghi thô, chuẩn hóa thuật ngữ qua 3 bước làm sạch & 2 lần rà lỗi |
-| `WBS-3.4` | `#20` | Thiết kế cấu trúc dữ liệu | `Bảo` | 3.00 | 4.00 | 7.00 | 4.33 | 0.67 | 0.44 | Thấp | Thiết kế JSON Schema 16 trường (`ban-ghi-loi.schema.json`), khóa cứng trường `an_toan` |
-| `WBS-3.5` | `#21` | Chuẩn hóa 44 sự cố | `Bảo` | 6.00 | 8.00 | 15.00 | 8.83 | 1.50 | 2.25 | **Cao** | Chuẩn hóa 44 bản ghi JSON/CSV (44 × 16 = 704 trường dữ liệu) & gán từ đồng nghĩa hiện trường |
+| `WBS-3.3` | `#19` | Làm sạch dữ liệu | `@thaibao138` | 3.00 | 4.00 | 7.00 | 4.33 | 0.67 | 0.44 | Thấp | Khử trùng lặp 44 bản ghi thô, chuẩn hóa thuật ngữ qua 3 bước làm sạch & 2 lần rà lỗi |
+| `WBS-3.4` | `#20` | Thiết kế cấu trúc dữ liệu | `@thaibao138` | 3.00 | 4.00 | 7.00 | 4.33 | 0.67 | 0.44 | Thấp | Thiết kế JSON Schema 16 trường (`ban-ghi-loi.schema.json`), khóa cứng trường `an_toan` |
+| `WBS-3.5` | `#21` | Chuẩn hóa 44 sự cố | `@thaibao138` | 6.00 | 8.00 | 15.00 | 8.83 | 1.50 | 2.25 | **Cao** | Chuẩn hóa 44 bản ghi JSON/CSV (44 × 16 = 704 trường dữ liệu) & gán từ đồng nghĩa hiện trường |
 | `WBS-3.6` | `#6` | Kiểm tra và duyệt dữ liệu | `@Maiki3568` | 3.00 | 4.00 | 6.00 | 4.17 | 0.50 | 0.25 | Thấp | Chạy script kiểm định Schema 44/44 bản ghi & phê duyệt trạng thái `da_duyet` + `an_toan` |
 | `WBS-4.1` | `#28` | Thiết kế kiến trúc tổng thể | `@hoakhanh1412` | 4.00 | 6.00 | 9.00 | 6.17 | 0.83 | 0.69 | Trung bình | Thiết kế 4 lớp (UI, Hybrid Retrieval, Kho JSON 44 lỗi, Safety Gate) & sơ đồ luồng |
 | `WBS-4.2` | `[#id]` | Thiết kế quy trình truy xuất | `@Anduc2608` | 4.00 | 6.00 | 10.00 | 6.33 | 1.00 | 1.00 | Trung bình | Thiết kế luồng 5 bước truy vấn, kết hợp điểm từ vựng/ngữ nghĩa & nhánh từ chối |
-| `WBS-4.3` | `#38` | Thiết kế giao diện | `Phố` | 3.00 | 4.00 | 6.00 | 4.17 | 0.50 | 0.25 | Thấp | Thiết kế 4 màn hình/thành phần UI (trang chính, ô nhập, thẻ kết quả, khối cảnh báo) |
+| `WBS-4.3` | `#38` | Thiết kế giao diện | `@quangpho09` | 3.00 | 4.00 | 6.00 | 4.17 | 0.50 | 0.25 | Thấp | Thiết kế 4 màn hình/thành phần UI (trang chính, ô nhập, thẻ kết quả, khối cảnh báo) |
 | `WBS-4.4` | `#3` | Thiết kế cơ chế kiểm soát | `@Maiki3568` | 4.00 | 6.00 | 11.00 | 6.50 | 1.17 | 1.36 | Trung bình | Đặc tả Safety Gate $T_1 = 0,85$, lọc `da_duyet`, khóa cứng `an_toan` + 2h thử nghiệm ngưỡng |
 | `WBS-5.1` | `#32` | Xây dựng chức năng nạp dữ liệu | `@Maiki3568` | 3.00 | 4.00 | 6.00 | 4.17 | 0.50 | 0.25 | Thấp | 1 module Python nạp JSON/CSV 44 lỗi, validate 16 trường Schema & lọc `da_duyet` |
-| `WBS-5.2` | `#22` | Xây dựng tìm kiếm từ khóa | `Bảo` | 4.00 | 5.00 | 9.00 | 5.50 | 0.83 | 0.69 | Trung bình | 1 module BM25/TF-IDF đánh chỉ mục 44 bản ghi (mã lỗi, `dau_hieu`, `luu_y_tho`) |
-| `WBS-5.3` | `#23` | Xây dựng tìm kiếm ngữ nghĩa | `Bảo` | 5.00 | 7.00 | 15.00 | 8.00 | 1.67 | 2.78 | **Cao** | 1 module Semantic Embedding (chạy thử Colab/CPU + 3h `Pair Work` chia sẻ code mẫu) |
-| `WBS-5.4` | `#24` | Kết hợp và xếp hạng kết quả | `Bảo` | 3.00 | 5.00 | 11.00 | 5.67 | 1.33 | 1.78 | **Cao** | 1 module Hybrid Retrieval & Semantic Reranking, tinh chỉnh trọng số Top-1/Top-3 |
+| `WBS-5.2` | `#22` | Xây dựng tìm kiếm từ khóa | `@thaibao138` | 4.00 | 5.00 | 9.00 | 5.50 | 0.83 | 0.69 | Trung bình | 1 module BM25/TF-IDF đánh chỉ mục 44 bản ghi (mã lỗi, `dau_hieu`, `luu_y_tho`) |
+| `WBS-5.3` | `#23` | Xây dựng tìm kiếm ngữ nghĩa | `@thaibao138` | 5.00 | 7.00 | 15.00 | 8.00 | 1.67 | 2.78 | **Cao** | 1 module Semantic Embedding (chạy thử Colab/CPU + 3h `Pair Work` chia sẻ code mẫu) |
+| `WBS-5.4` | `#24` | Kết hợp và xếp hạng kết quả | `@thaibao138` | 3.00 | 5.00 | 11.00 | 5.67 | 1.33 | 1.78 | **Cao** | 1 module Hybrid Retrieval & Semantic Reranking, tinh chỉnh trọng số Top-1/Top-3 |
 | `WBS-5.5` | `#33` | Xây dựng Safety Gate | `@Maiki3568` | 4.00 | 6.00 | 13.00 | 6.83 | 1.50 | 2.25 | **Cao** | 1 module Safety Gate ngưỡng $T_1 = 0,85$ chống hallucination & chặn truy vấn ngoài phạm vi |
-| `WBS-5.6` | `#39` | Xây dựng chức năng trả lời | `Phố` | 3.00 | 4.00 | 8.00 | 4.50 | 0.83 | 0.69 | Trung bình | 1 module sinh kết quả bám nguồn 100%, đính kèm `nguon.*` & giữ nguyên `an_toan` |
-| `WBS-5.7` | `#40` | Tích hợp các thành phần | `Phố` | 4.00 | 6.00 | 12.00 | 6.67 | 1.33 | 1.78 | **Cao** | Tích hợp end-to-end 6 module Python + UI Web & xử lý đồng bộ thư viện trên 5 máy |
+| `WBS-5.6` | `#39` | Xây dựng chức năng trả lời | `@quangpho09` | 3.00 | 4.00 | 8.00 | 4.50 | 0.83 | 0.69 | Trung bình | 1 module sinh kết quả bám nguồn 100%, đính kèm `nguon.*` & giữ nguyên `an_toan` |
+| `WBS-5.7` | `#40` | Tích hợp các thành phần | `@quangpho09` | 4.00 | 6.00 | 12.00 | 6.67 | 1.33 | 1.78 | **Cao** | Tích hợp end-to-end 6 module Python + UI Web & xử lý đồng bộ thư viện trên 5 máy |
 | `WBS-6.1` | `#29` | Thiết kế trang chính | `@hoakhanh1412` | 3.00 | 4.00 | 6.00 | 4.17 | 0.50 | 0.25 | Thấp | 1 trang chính giới thiệu phạm vi robot DENSO & thông báo lưu ý tham khảo an toàn |
-| `WBS-6.2` | `#25` | Xây dựng ô nhập câu hỏi | `Bảo` | 3.00 | 4.00 | 6.00 | 4.17 | 0.50 | 0.25 | Thấp | 1 thành phần nhập truy vấn tự nhiên + 3 gợi ý câu hỏi mẫu & xử lý phím Enter |
-| `WBS-6.3` | `#41` | Hiển thị kết quả | `Phố` | 3.00 | 4.00 | 7.00 | 4.33 | 0.67 | 0.44 | Thấp | 1 màn hình hiển thị mã lỗi, dấu hiệu, nguyên nhân, các bước xử lý & Top ứng viên |
-| `WBS-6.4` | `#42` | Hiển thị cảnh báo | `Phố` | 3.00 | 4.00 | 7.00 | 4.33 | 0.67 | 0.44 | Thấp | 2 khối UI nổi bật: cảnh báo `an_toan` khóa cứng & thông báo từ chối khi dưới ngưỡng $T_1$ |
-| `WBS-6.5` | `#43` | Tối ưu hiển thị đa thiết bị | `Phố` | 3.00 | 4.00 | 7.00 | 4.33 | 0.67 | 0.44 | Thấp | Kiểm tra & tinh chỉnh CSS responsive trên 3 kích thước màn hình (`375px`, `768px`, `1440px`) |
-| `WBS-7.1` | `#44` | Xây dựng Gold Set | `Phố` | 5.00 | 7.00 | 13.00 | 7.67 | 1.33 | 1.78 | **Cao** | Soạn & gán nhãn 100 câu Gold Set (84 câu nghiệp vụ + 16 câu bẫy Aftermarket/mơ hồ) |
-| `WBS-7.2` | `#26` | Kiểm thử chức năng | `Bảo` | 3.00 | 4.00 | 7.00 | 4.33 | 0.67 | 0.44 | Thấp | Chạy 15 test case chức năng đầu-cuối trên Web Demo & ghi nhận log lỗi |
-| `WBS-7.3` | `#27` | Đo lường Recall@k | `Bảo` | 1.00 | 2.00 | 4.00 | 2.17 | 0.50 | 0.25 | Thấp | Chạy script đo tự động `Recall@1`, `Recall@3`, `Recall@5` trên 84 câu nghiệp vụ |
-| `WBS-7.4` | `#45` | Đo lường MRR | `Phố` | 2.00 | 3.00 | 5.00 | 3.17 | 0.50 | 0.25 | Thấp | Tính `MRR` trên 84 câu & xuất bảng `bang_danh_gia_hieu_nang_truy_xuat_100_cau.csv` |
+| `WBS-6.2` | `#25` | Xây dựng ô nhập câu hỏi | `@thaibao138` | 3.00 | 4.00 | 6.00 | 4.17 | 0.50 | 0.25 | Thấp | 1 thành phần nhập truy vấn tự nhiên + 3 gợi ý câu hỏi mẫu & xử lý phím Enter |
+| `WBS-6.3` | `#41` | Hiển thị kết quả | `@quangpho09` | 3.00 | 4.00 | 7.00 | 4.33 | 0.67 | 0.44 | Thấp | 1 màn hình hiển thị mã lỗi, dấu hiệu, nguyên nhân, các bước xử lý & Top ứng viên |
+| `WBS-6.4` | `#42` | Hiển thị cảnh báo | `@quangpho09` | 3.00 | 4.00 | 7.00 | 4.33 | 0.67 | 0.44 | Thấp | 2 khối UI nổi bật: cảnh báo `an_toan` khóa cứng & thông báo từ chối khi dưới ngưỡng $T_1$ |
+| `WBS-6.5` | `#43` | Tối ưu hiển thị đa thiết bị | `@quangpho09` | 3.00 | 4.00 | 7.00 | 4.33 | 0.67 | 0.44 | Thấp | Kiểm tra & tinh chỉnh CSS responsive trên 3 kích thước màn hình (`375px`, `768px`, `1440px`) |
+| `WBS-7.1` | `#44` | Xây dựng Gold Set | `@quangpho09` | 5.00 | 7.00 | 13.00 | 7.67 | 1.33 | 1.78 | **Cao** | Soạn & gán nhãn 100 câu Gold Set (84 câu nghiệp vụ + 16 câu bẫy Aftermarket/mơ hồ) |
+| `WBS-7.2` | `#26` | Kiểm thử chức năng | `@thaibao138` | 3.00 | 4.00 | 7.00 | 4.33 | 0.67 | 0.44 | Thấp | Chạy 15 test case chức năng đầu-cuối trên Web Demo & ghi nhận log lỗi |
+| `WBS-7.3` | `#27` | Đo lường Recall@k | `@thaibao138` | 1.00 | 2.00 | 4.00 | 2.17 | 0.50 | 0.25 | Thấp | Chạy script đo tự động `Recall@1`, `Recall@3`, `Recall@5` trên 84 câu nghiệp vụ |
+| `WBS-7.4` | `#45` | Đo lường MRR | `@quangpho09` | 2.00 | 3.00 | 5.00 | 3.17 | 0.50 | 0.25 | Thấp | Tính `MRR` trên 84 câu & xuất bảng `bang_danh_gia_hieu_nang_truy_xuat_100_cau.csv` |
 | `WBS-7.5` | `#34` | Kiểm thử Safety Gate | `@Maiki3568` | 3.00 | 4.00 | 8.00 | 4.50 | 0.83 | 0.69 | Trung bình | Thử nghiệm 16 câu bẫy + đối chiếu ngưỡng $T_1=0,70$ vs $T_1=0,85$ (2h đối chiếu chéo) |
 | `WBS-7.6` | `[#id]` | Phân tích kết quả | `@Anduc2608` | 3.00 | 4.00 | 7.00 | 4.33 | 0.67 | 0.44 | Thấp | Đối chiếu 6 KPIs với mục tiêu SMART & phân tích 11 câu từ chối mơ hồ |
 | `WBS-8.1` | `#35` | Sửa lỗi và tối ưu | `@Maiki3568` | 3.00 | 4.00 | 9.00 | 4.67 | 1.00 | 1.00 | Trung bình | Sửa bug phát hiện ở `WBS-7.2` & chạy hồi quy lại toàn bộ 100 câu Gold Set |
 | `WBS-8.2` | `[#id]` | Hoàn thiện tài liệu kỹ thuật | `@Anduc2608` | 3.00 | 4.00 | 7.00 | 4.33 | 0.67 | 0.44 | Thấp | Hoàn thiện tài liệu kiến trúc, Schema 16 trường & hướng dẫn cài đặt `Python venv` |
 | `WBS-8.3` | `#30` | Viết báo cáo nghiên cứu | `@hoakhanh1412` | 5.00 | 6.00 | 10.00 | 6.50 | 0.83 | 0.69 | Trung bình | Biên tập báo cáo NCKH (~30–40 trang, 5 chương) + 1h hướng dẫn template cho nhóm |
-| `WBS-8.4` | `#46` | Chuẩn bị bảo vệ | `Phố` | 4.00 | 5.00 | 8.00 | 5.33 | 0.67 | 0.44 | Thấp | Soạn 15–20 slide bảo vệ + kịch bản demo 2 luồng (truy vấn hợp lệ & từ chối bẫy) |
+| `WBS-8.4` | `#46` | Chuẩn bị bảo vệ | `@quangpho09` | 4.00 | 5.00 | 8.00 | 5.33 | 0.67 | 0.44 | Thấp | Soạn 15–20 slide bảo vệ + kịch bản demo 2 luồng (truy vấn hợp lệ & từ chối bẫy) |
 | `WBS-8.5` | `#31` | Bàn giao sản phẩm | `@hoakhanh1412` | 3.00 | 4.00 | 7.00 | 4.33 | 0.67 | 0.44 | Thấp | Kiểm tra sạch 100% tệp trong `nhom01-66httt2/`, rà lịch sử commit cá nhân của 5 thành viên |
 
 ---

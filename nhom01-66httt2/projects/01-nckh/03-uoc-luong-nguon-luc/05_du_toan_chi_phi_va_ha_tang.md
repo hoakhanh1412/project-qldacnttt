@@ -83,8 +83,8 @@ Theo Mục 6 (*Giả định*) của `02_tuyen_bo_pham_vi.md`, nhóm tận dụn
 | 1 | Phạm Thị Khánh Hòa | Nhóm trưởng / Project Manager (PM) | `@hoakhanh1412` | 8 | 42,18 | 120.000 | 5.061.600 |
 | 2 | Nguyễn Thắng Đức An | Business Analyst (BA) | `@Anduc2608` | 8 | 42,65 | 100.000 | 4.265.000 |
 | 3 | Tạ Minh Hiếu | Dev/QA & Scope Control (Thư ký CCB) | `@Maiki3568` | 8 | 43,67 | 100.000 | 4.367.000 |
-| 4 | Nguyễn Hữu Thái Bảo | Dev/QA & Planning | `@<github-bao>` | 9 | 47,33 | 100.000 | 4.733.000 |
-| 5 | Nguyễn Quang Phố | Dev/QA | `@<github-pho>` | 9 | 44,50 | 100.000 | 4.450.000 |
+| 4 | Nguyễn Hữu Thái Bảo | Dev/QA & Planning | `@thaibao138` | 9 | 47,33 | 100.000 | 4.733.000 |
+| 5 | Nguyễn Quang Phố | Dev/QA | `@quangpho09` | 9 | 44,50 | 100.000 | 4.450.000 |
 | | **TỔNG CỘNG NHÂN CÔNG (42 GÓI WBS)** | | | **42** | **220,33** | | **22.876.600** |
 
 > **Quy tắc đồng bộ với bảng PERT (`02_bang_uoc_luong_pert_wbs.md`):** Nỗ lực nền sơ bộ ở Task 02 là `202,00` giờ (`M` trước điều chỉnh = `204,00` giờ); sau khi tính PERT 3 điểm thực tế bỏ gán `±20%`, tổng giờ công kỳ vọng đạt **`220,33` giờ công** theo công thức: $\text{Chi phí nhân công} = \sum (\text{Giờ công kỳ vọng } E_i \times \text{Đơn giá vai trò}_i)$.
