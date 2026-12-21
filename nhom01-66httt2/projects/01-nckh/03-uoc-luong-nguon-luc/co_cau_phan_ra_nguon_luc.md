@@ -13,11 +13,11 @@
   - Web Demo trực tuyến: `https://factory-knowledge-ai-cj2gurs9hod.qoder.website/`
 - **Tài liệu Task 03 đồng bộ:**
   - `01_co_cau_va_nang_luc_nguon_luc.md`
-  - `02_bang_uoc_luong_pert_wbs.md` (v2.0 — **`220,33` giờ công PERT**, `42/42` mã Issue thật)
-  - `03_danh_gia_va_can_bang_nguon_luc.md` (`Available Hours = 270,00` giờ công)
+  - `02_bang_uoc_luong_pert_wbs.md` (v3.0 — **`294,65` giờ công PERT**, `42/42` mã Issue thật)
+  - `03_danh_gia_va_can_bang_nguon_luc.md` (`Available Hours = 360,00` giờ công)
   - `04_checklist_kiem_tra_uoc_luong.md`
-  - `05_du_toan_chi_phi_va_ha_tang.md` (v1.1 — **`BAC = 27.458.090 VNĐ`**)
-- **Ngày lập:** 19/12/2026 — **Phiên bản:** v1.0
+  - `05_du_toan_chi_phi_va_ha_tang.md` (v1.2 — **`BAC = 36.315.160 VNĐ`**)
+- **Ngày cập nhật:** 21/12/2026 — **Phiên bản:** v1.1
 
 ---
 
@@ -33,8 +33,8 @@ flowchart TD
     RBS --> N3["3. Phần mềm, API và Dữ liệu<br/>(Software, APIs & Dataset)"]
     RBS --> N4["4. Ngân sách và Dự phòng<br/>(Budget & Contingency)"]
 
-    N1 --> N1A["5 thành viên (PM, BA, 3 Dev/QA)<br/>Kỹ năng 1–5 | 9,00h/tuần/người"]
-    N1 --> N1B["Focus Factor: 0,75 (0,70–0,80)<br/>Available Hours: 270,00 giờ"]
+    N1 --> N1A["5 thành viên (PM, BA, 3 Dev/QA)<br/>Kỹ năng 1–5 | 12,00h/tuần/người"]
+    N1 --> N1B["Focus Factor: 0,75 (0,70–0,80)<br/>Available Hours: 360,00 giờ"]
 
     N2 --> N2A["5 Laptop cá nhân (CPU, RAM, GPU/VRAM)<br/>2–3 thiết bị di động test UI"]
     N2 --> N2B["Cloud thử nghiệm: Google Colab Free<br/>Dự phòng: Kaggle Free | Không thuê VPS"]
@@ -44,8 +44,8 @@ flowchart TD
     N3 --> N3B["API LLM Free Tier (tùy chọn so sánh)<br/>Ghi rõ RPM/TPM/RPD & fallback cục bộ"]
     N3 --> N3C["Dataset: 44 lỗi (<5 MB) + 100 Gold Set (<2 MB)<br/>Nguồn công khai hợp pháp, tuân thủ NDA"]
 
-    N4 --> N4A["Nhân công quy đổi: 22.876.600 VNĐ<br/>Phi nhân sự: 1.000.000 VNĐ"]
-    N4 --> N4B["Contingency Reserve 15%: 3.581.490 VNĐ<br/>BAC: 27.458.090 VNĐ (Thực chi ≤ 575.000 VNĐ)"]
+    N4 --> N4A["Nhân công quy đổi: 30.578.400 VNĐ<br/>Phi nhân sự: 1.000.000 VNĐ"]
+    N4 --> N4B["Contingency Reserve 15%: 4.736.760 VNĐ<br/>BAC: 36.315.160 VNĐ (Thực chi ≤ 575.000 VNĐ)"]
 ```
 
 ---
@@ -55,18 +55,18 @@ flowchart TD
 ### 3.1. Danh sách nhân sự, vai trò, quỹ giờ rảnh và `Focus Factor`
 
 - **Thời gian thực hiện kế hoạch:** `08` tuần (`02/11/2026` – `27/12/2026`).
-- **Quỹ giờ rảnh/tuần:** `9,00` giờ/tuần/thành viên (**đã trừ** lịch học chính khóa, lịch thi giữa kỳ/cuối kỳ và lịch bận cá nhân tại Trường Đại học Thủy Lợi).
+- **Quỹ giờ rảnh/tuần:** `12,00` giờ/tuần/thành viên (~`1,7` giờ/ngày, **đã trừ** lịch học chính khóa, lịch thi giữa kỳ/cuối kỳ và lịch bận cá nhân tại Trường Đại học Thủy Lợi).
 - **Hệ số tập trung (`Focus Factor`):** **`0,75`** (nằm giữa dải chuẩn **`0,70 – 0,80`**, khấu trừ `25%` cho họp nhanh, chuyển ngữ cảnh và xử lý sự cố môi trường).
 - **Công thức:** $\text{Available Hours} = \text{Giờ rảnh/tuần} \times \text{Focus Factor} \times \text{Số tuần}$.
 
 | STT | Họ và Tên (MSV — GitHub) | Vai trò dự án | Số gói WBS (`R`) | Giờ rảnh/tuần *(đã trừ học/thi)* | Focus Factor | Số tuần | Available Hours | Nỗ lực PERT `E` (giờ) | `Utilization` (trước → sau cân bằng) |
 | :-: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 1 | **Phạm Thị Khánh Hòa** (`2451160778` — `@hoakhanh1412`) | **PM** (Nhóm trưởng) | `8` | `9,00` | `0,75` | `8` | **`54,00` giờ** | `42,18` | `78,11%` → **`82,13%`** |
-| 2 | **Nguyễn Thắng Đức An** (`2451160740` — `@Anduc2608`) | **BA** (Business Analyst) | `8` | `9,00` | `0,75` | `8` | **`54,00` giờ** | `42,65` | `78,98%` → **`81,46%`** |
-| 3 | **Tạ Minh Hiếu** (`2451160776` — `@Maiki3568`) | **Dev/QA** (Scope Control / CCB) | `8` | `9,00` | `0,75` | `8` | **`54,00` giờ** | `43,67` | `80,87%` → **`84,87%`** |
-| 4 | **Nguyễn Hữu Thái Bảo** (`2251172248` — `@thaibao138`) | **Dev/QA** (Planning) | `9` | `9,00` | `0,75` | `8` | **`54,00` giờ** | `47,33` | `87,65%` → **`84,56%`** |
-| 5 | **Nguyễn Quang Phố** (`2251172448` — `@quangpho09`) | **Dev/QA** | `9` | `9,00` | `0,75` | `8` | **`54,00` giờ** | `44,50` | `82,41%` → **`75,00%`** |
-| | **TỔNG TOÀN NHÓM** | **5 thành viên** | **`42`** | **`45,00`** | **`0,75`** | **`8`** | **`270,00` giờ** | **`220,33`** | **`81,60%` (Tối ưu)** |
+| 1 | **Phạm Thị Khánh Hòa** (`2451160778` — `@hoakhanh1412`) | **PM** (Nhóm trưởng) | `8` | `12,00` | `0,75` | `8` | **`72,00` giờ** | `55,67` | `77,32%` → **`80,56%`** |
+| 2 | **Nguyễn Thắng Đức An** (`2451160740` — `@Anduc2608`) | **BA** (Business Analyst) | `8` | `12,00` | `0,75` | `8` | **`72,00` giờ** | `49,32` | `68,50%` → **`81,69%`** |
+| 3 | **Tạ Minh Hiếu** (`2451160776` — `@Maiki3568`) | **Dev/QA** (Scope Control / CCB) | `8` | `12,00` | `0,75` | `8` | **`72,00` giờ** | `60,17` | `83,57%` → **`82,88%`** |
+| 4 | **Nguyễn Hữu Thái Bảo** (`2251172248` — `@thaibao138`) | **Dev/QA** (Planning) | `9` | `12,00` | `0,75` | `8` | **`72,00` giờ** | `66,83` | `92,82%` → **`83,33%`** |
+| 5 | **Nguyễn Quang Phố** (`2251172448` — `@quangpho09`) | **Dev/QA** | `9` | `12,00` | `0,75` | `8` | **`72,00` giờ** | `62,66` | `87,03%` → **`80,78%`** |
+| | **TỔNG TOÀN NHÓM** | **5 thành viên** | **`42`** | **`60,00`** | **`0,75`** | **`8`** | **`360,00` giờ** | **`294,65`** | **`81,85%` (Tối ưu)** |
 
 ### 3.2. Ma trận kỹ năng (`Skill Matrix` — thang điểm `1–5`)
 
@@ -80,7 +80,7 @@ flowchart TD
 | **Nguyễn Hữu Thái Bảo** (`Dev/QA`) | **`4`** | **`4`** | `3` | `2` | **`4`** | Phụ trách chính Hybrid Retrieval (`5.2–5.4`); backup bởi Hiếu & Phố. |
 | **Nguyễn Quang Phố** (`Dev/QA`) | `3` | `3` | **`4`** | `2` | **`4`** | Phụ trách tích hợp & UI (`5.6–5.7`, `6.3–6.5`); backup bởi Hòa & An. |
 
-*(Lưu ý: Toàn bộ `12,00` giờ đào tạo/nghiên cứu bù đắp 5 nhóm Skill Gap/SPOF đã được trích trực tiếp vào các gói `WBS-2.1`, `3.1`, `4.4`, `5.3`, `5.6`, `8.3` trong `02_bang_uoc_luong_pert_wbs.md` v2.0.)*
+*(Lưu ý: Toàn bộ `12,00` giờ đào tạo/nghiên cứu bù đắp 5 nhóm Skill Gap/SPOF đã được trích trực tiếp vào **08 gói liên quan** `WBS-2.1`, `3.1`, `4.4`, `5.3`, `5.6`, `5.7`, `7.5`, `8.3` trong `02_bang_uoc_luong_pert_wbs.md` v3.0.)*
 
 ---
 
@@ -130,16 +130,16 @@ flowchart TD
 
 Toàn bộ khoản mục dưới đây được **quy đổi nhất quán 100% sang VNĐ** (đồng bộ với `02_bang_uoc_luong_pert_wbs.md` v2.0 và `05_du_toan_chi_phi_va_ha_tang.md` v1.1), tách bạch rõ giữa **Giá trị quy đổi giả định** *(thực hành lập dự toán CNTT)* và **Thực chi tiền mặt sinh viên (`Out-of-Pocket`)**:
 
-| STT | Khoản mục ngân sách | Cơ sở tính toán (`Bottom-Up` từ PERT `220,33` giờ) | Dự toán quy đổi (VNĐ) | Thực chi sinh viên (VNĐ) |
+| STT | Khoản mục ngân sách | Cơ sở tính toán (`Bottom-Up` từ PERT `294,65` giờ) | Dự toán quy đổi (VNĐ) | Thực chi sinh viên (VNĐ) |
 | :-: | :--- | :--- | :---: | :---: |
-| 1 | **Nhân công quy đổi giả định** (`42/42` gói WBS) | - PM (`@hoakhanh1412`): `42,18h × 120.000 VNĐ/h = 5.061.600 VNĐ`<br>- BA (`@Anduc2608`): `42,65h × 100.000 VNĐ/h = 4.265.000 VNĐ`<br>- Dev/QA (`@Maiki3568` `43,67h` + `@thaibao138` `47,33h` + `@quangpho09` `44,50h`): `135,50h × 100.000 VNĐ/h = 13.550.000 VNĐ` | **`22.876.600`** | `0` *(Đồ án sinh viên)* |
+| 1 | **Nhân công quy đổi giả định** (`42/42` gói WBS) | - PM (`@hoakhanh1412`): `55,67h × 120.000 VNĐ/h = 6.680.400 VNĐ`<br>- BA (`@Anduc2608`): `49,32h × 100.000 VNĐ/h = 4.932.000 VNĐ`<br>- Dev/QA (`@Maiki3568` `60,17h` + `@thaibao138` `66,83h` + `@quangpho09` `62,66h`): `189,66h × 100.000 VNĐ/h = 18.966.000 VNĐ` | **`30.578.400`** | `0` *(Đồ án sinh viên)* |
 | 2 | **Điện năng, Internet & khấu hao thiết bị** | `50.000 VNĐ/máy/tháng × 05 máy × 02 tháng` | `500.000` | `0` *(Sẵn có)* |
 | 3 | **Cloud (`Colab Free`), Hosting (`qoder.website`), Dữ liệu & Phần mềm** | `100%` gói miễn phí / mã nguồn mở / tự tổng hợp hợp pháp | `0` | `0` |
 | 4 | **Dự trù API LLM thử nghiệm (nếu phát sinh)** | Mặc định `0 VNĐ` (chạy cục bộ); trần dự trù `< 500.000 token` nếu test bổ sung | `200.000` | `0 – 200.000` |
 | 5 | **In ấn báo cáo NCKH, đóng quyển & văn phòng phẩm bảo vệ** | `60.000 VNĐ/thành viên × 05 thành viên` | `300.000` | `300.000` |
-| **A** | **Tổng chi phí cơ sở (`Base Cost = 1 + 2 + 3 + 4 + 5`)** | **Trước dự phòng (`220,33` giờ công PERT)** | **`23.876.600`** | **`500.000`** *(tối đa)* |
-| **B** | **Khoản dự phòng ngân sách (`Contingency Reserve — 15% × A`)** | **Tách dòng riêng** (`15%` nằm trong chuẩn `10%–20%`; tương ứng **`33,05` giờ công** dự phòng). Chỉ sử dụng khi có phê duyệt của PM / CCB. | **`3.581.490`** | **`75.000`** |
-| **C** | **TỔNG NGÂN SÁCH DỰ KIẾN (`BAC = A + B`)** | **Tổng kế hoạch = `253,38` giờ công (`< 270,00` giờ khả dụng)** | **`27.458.090`** | **`575.000`** *(~`115.000`/SV)* |
+| **A** | **Tổng chi phí cơ sở (`Base Cost = 1 + 2 + 3 + 4 + 5`)** | **Trước dự phòng (`294,65` giờ công PERT)** | **`31.578.400`** | **`500.000`** *(tối đa)* |
+| **B** | **Khoản dự phòng ngân sách (`Contingency Reserve — 15% × A`)** | **Tách dòng riêng** (`15%` nằm trong chuẩn `10%–20%`; tương ứng **`44,20` giờ công** dự phòng). Chỉ sử dụng khi có phê duyệt của PM / CCB. | **`4.736.760`** | **`75.000`** |
+| **C** | **TỔNG NGÂN SÁCH DỰ KIẾN (`BAC = A + B`)** | **Tổng kế hoạch = `338,85` giờ công (`< 360,00` giờ khả dụng)** | **`36.315.160`** | **`575.000`** *(~`115.000`/SV)* |
 
 ---
 
@@ -160,7 +160,7 @@ Mọi tài nguyên giá **`0 VNĐ`** được liệt kê rõ **giới hạn hạ
 
 ### 8.1. Những điểm sai / thiếu ở các bản Task 03 cũ đã được chỉnh lại chuẩn trong tệp này
 
-1. **Khắc phục triệt để số liệu cũ (`202`h / `25.300.000 VNĐ` / `O/P = M ± 20%`):** Cập nhật đồng bộ 100% theo **PERT v2.0** (`220,33` giờ công cơ sở, `33,05` giờ dự phòng `15%`, tổng kế hoạch `253,38` giờ `< 270,00` giờ khả dụng; `BAC = 27.458.090 VNĐ`).
+1. **Khắc phục triệt để số liệu cũ (`202`h / `220,33`h biên dưới / `O/P = M ± 20%`):** Cập nhật đồng bộ 100% theo **PERT v3.0** (`294,65` giờ công cơ sở — vùng chuẩn Loại B `280–550h`, `44,20` giờ dự phòng `15%`, tổng kế hoạch `338,85` giờ `< 360,00` giờ khả dụng; `BAC = 36.315.160 VNĐ`).
 2. **Bổ sung đầy đủ username GitHub thật của cả 5/5 thành viên & 42/42 mã Issue thật:** Không còn bất kỳ placeholder `@<github-...>` hay `[#id]` nào (`@hoakhanh1412`, `@Anduc2608`, `@Maiki3568`, `@thaibao138`, `@quangpho09`; `#3`–`#46`).
 3. **Bổ sung đầy đủ các tiểu mục bị thiếu trong slide RBS:**
    - Tách riêng mục **Hệ quản trị cơ sở dữ liệu và lưu trữ** (JSON/CSV + JSON Schema + Git/GitHub, giải trình rõ vì sao không cần DBMS nặng cho 44 lỗi).

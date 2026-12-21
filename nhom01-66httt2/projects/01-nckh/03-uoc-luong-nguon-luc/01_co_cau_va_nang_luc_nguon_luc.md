@@ -11,8 +11,8 @@
 - **Tài liệu đầu vào & tham chiếu đồng bộ:**
   - **Task 01 (`01-pham-vi-du-an/`):** `01_tong_quan_va_muc_tieu.md`, `02_tuyen_bo_pham_vi.md` (09 hạng mục Out-of-Scope, ràng buộc NDA & an toàn), `03_wbs_phan_ra_cong_viec.md` (08 hạng mục WBS Cấp 2, **42 gói công việc** `1.1`–`8.5`), `04_raci_va_kiem_soat_pham_vi.md` (RACI), `05_kiem_soat_thay_doi_pham_vi.md` (5 Ranh giới đỏ, `CR-001`–`CR-003`) và `../../../danhsachnhom.md`.
   - **Task 02 (`02-github-projects/`):** `01_cau_hinh_github_project.md` (8 Milestones, 11 Labels, Custom Fields, 3 Views), `02_bang_anh_xa_wbs_issues.md` (Ma trận 42 Issues In-Scope, tổng nỗ lực cơ sở **202 giờ công**) và `03_phan_cong_va_can_bang_tai.md` (gồm xử lý `[CR-01]` Issue `#36`).
-  - **Task 03 (`03-uoc-luong-nguon-luc/`):** `03_danh_gia_va_can_bang_nguon_luc.md` & `05_du_toan_chi_phi_va_ha_tang.md` (Đồng bộ `Available Hours = 270,0` giờ và dự toán VNĐ).
-- **Ngày cập nhật:** 14/12/2026 — **Phiên bản:** v1.2
+  - **Task 03 (`03-uoc-luong-nguon-luc/`):** `02_bang_uoc_luong_pert_wbs.md` (v3.0 — `294,65` giờ PERT), `03_danh_gia_va_can_bang_nguon_luc.md` & `05_du_toan_chi_phi_va_ha_tang.md` (Đồng bộ `Available Hours = 360,00` giờ và dự toán VNĐ).
+- **Ngày cập nhật:** 21/12/2026 — **Phiên bản:** v1.3 *(đồng bộ Hướng A: `12,00h/tuần`, `360,00h` khả dụng, `294,65h` PERT)*
 
 ### 1.1. Bảng đối chiếu chuẩn hóa đầu vào từ Task 01 & Task 02
 
@@ -21,12 +21,12 @@
 | **Task 01** (`03_wbs...`, `04_raci...`) | Số gói công việc hợp lệ (**In-Scope**) | **08** hạng mục Cấp 2 (`1.0`–`8.0`) / **42** gói công việc (`1.1`–`8.5`) | 100% 42 gói có mặt trong RBS, Skill Matrix & bảng ước lượng PERT. |
 | **Task 01** (`02_tuyen_bo...`, `05_kiem_soat...`) | Hạng mục **Out-of-Scope** & Ranh giới đỏ | **09** hạng mục Out-of-Scope + **05** Ranh giới đỏ (không nạp Phân hệ 3 Aftermarket) | **Tuyệt đối không** đưa vào bảng ước lượng nhân lực/chi phí (đáp ứng `C03`). |
 | **Task 02** (`01_cau_hinh...`) | Hạ tầng GitHub Project Public | `https://github.com/users/hoakhanh1412/projects/3` (3 Views: Table, Board, Roadmap) | Khai báo trực tiếp trong RBS Nhóm 3 & bảng hạ tầng Mục 5. |
-| **Task 02** (`02_bang_anh_xa...`, `03_phan_cong...`) | Phân bổ Issues, nỗ lực cơ sở & lịch trình | **42** Issues (`202` giờ công nền: Hòa `40h`, An `40h`, Hiếu `40h`, Bảo `41h`, Phố `41h`) trong **08 tuần** (`02/11`–`27/12/2026`); `[CR-01]` `#36` đã đóng `Close as not planned` | Đối chiếu trực tiếp với `Available Hours = 270,00` giờ công (`54,00h`/người) để đánh giá `Utilization %` và cân bằng tải. |
+| **Task 02** (`02_bang_anh_xa...`, `03_phan_cong...`) | Phân bổ Issues, nỗ lực cơ sở & lịch trình | **42** Issues (`202` giờ công nền sơ bộ: Hòa `40h`, An `40h`, Hiếu `40h`, Bảo `41h`, Phố `41h`) trong **08 tuần** (`02/11`–`27/12/2026`); `[CR-01]` `#36` đã đóng `Close as not planned` | Đối chiếu trực tiếp với `Available Hours = 360,00` giờ công (`72,00h`/người) để đánh giá `Utilization %` và cân bằng tải. |
 
 ### 1.2. Quy ước đơn vị đo và quy tắc làm tròn (Bước 1 — Mục 7)
 
 - **Đơn vị đo thống nhất:** Nhân lực tính theo **giờ công (`person-hours`)**; toàn bộ chi phí tài chính quy đổi nhất quán sang **VNĐ** (không trộn đơn vị tiền tệ).
-- **Quy tắc chữ số thập phân & làm tròn:** Các bảng tính trung gian (`Available Hours`, giá trị kỳ vọng PERT `E`, độ lệch chuẩn `sigma`, `Utilization %`) giữ **02 chữ số thập phân** (ví dụ `54,00` giờ, `270,00` giờ); khi cập nhật trường `Estimate` (kiểu `Number`) lên GitHub Project, làm tròn có kiểm soát về số nguyên giờ gần nhất (`round(E)`) và vẫn giữ nguyên giá trị `E` chính xác ở bảng PERT (`02_bang_uoc_luong_pert_wbs.md`).
+- **Quy tắc chữ số thập phân & làm tròn:** Các bảng tính trung gian (`Available Hours`, giá trị kỳ vọng PERT `E`, độ lệch chuẩn `sigma`, `Utilization %`) giữ **02 chữ số thập phân** (ví dụ `72,00` giờ, `360,00` giờ); khi cập nhật trường `Estimate` (kiểu `Number`) lên GitHub Project, làm tròn có kiểm soát về số nguyên giờ gần nhất (`round(E)`) và vẫn giữ nguyên giá trị `E` chính xác ở bảng PERT (`02_bang_uoc_luong_pert_wbs.md`).
 
 ---
 
@@ -44,17 +44,17 @@ flowchart TD
     R1 --> R1A["5 thành viên 66HTTT2<br/>(PM, BA, 3 Dev/QA)<br/>Focus Factor = 0,75"]
     R2 --> R2A["05 Laptop cá nhân, ĐT/Tablet,<br/>Colab/Kaggle Free, Web Demo Hosting"]
     R3 --> R3A["VS Code, Git/GitHub, Python >= 3.10,<br/>44 lỗi JSON/CSV, 100 câu Gold Set"]
-    R4 --> R4A["Nhân công quy đổi: 22.876.600 VNĐ<br/>Phi nhân sự: 1.000.000 VNĐ<br/>Contingency Reserve 15%: 3.581.490 VNĐ"]
+    R4 --> R4A["Nhân công quy đổi: 30.578.400 VNĐ<br/>Phi nhân sự: 1.000.000 VNĐ<br/>Contingency Reserve 15%: 4.736.760 VNĐ"]
 ```
 
 ### Bảng tổng hợp 4 nhóm RBS chuẩn
 
 | Nhóm RBS | Thành phần bắt buộc trong dự án DENSO Việt Nam | Định lượng / Quy mô hiện có | Chi phí quy đổi (VNĐ) & Giới hạn / Rủi ro |
 | :--- | :--- | :--- | :--- |
-| **1. Nhân lực** | 05 thành viên (`Hòa` PM, `An` BA, `Hiếu` Dev/QA, `Bảo` Dev/QA, `Phố` Dev/QA); chấm năng lực thang 1–5; quỹ giờ rảnh `9,0 giờ/tuần` × `8 tuần`; `Focus Factor = 0,75`. | **05 thành viên**<br>Tổng quỹ khả dụng: **`270,00` giờ công** (`54,00` giờ/người) | Nhân công quy đổi giả định: **`22.876.600 VNĐ`** *(42,18h PM × 120.000 VNĐ + 178,15h BA/Dev/QA × 100.000 VNĐ theo PERT `220,33h`)*; Thực chi: `0 VNĐ`. |
+| **1. Nhân lực** | 05 thành viên (`Hòa` PM, `An` BA, `Hiếu` Dev/QA, `Bảo` Dev/QA, `Phố` Dev/QA); chấm năng lực thang 1–5; quỹ giờ rảnh `12,00 giờ/tuần` × `8 tuần`; `Focus Factor = 0,75`. | **05 thành viên**<br>Tổng quỹ khả dụng: **`360,00` giờ công** (`72,00` giờ/người) | Nhân công quy đổi giả định: **`30.578.400 VNĐ`** *(55,67h PM × 120.000 VNĐ + 238,98h BA/Dev/QA × 100.000 VNĐ theo PERT `294,65h`)*; Thực chi: `0 VNĐ`. |
 | **2. Hạ tầng, thiết bị** | - **Máy cá nhân:** 05 laptop của 5 thành viên (CPU Core i5/Ryzen 5+, RAM 8–16 GB, SSD trống ≥ 10 GB), không có GPU rời chuyên dụng.<br>- **ĐT/Tablet:** 02–03 thiết bị kiểm thử Responsive.<br>- **Colab/Kaggle:** Gói Free Tier (GPU T4 / 12–16 GB RAM) dự phòng.<br>- **Hosting Demo Web:** Nền tảng `qoder.website` (`factory-knowledge-ai-cj2gurs9hod.qoder.website`). | - **05 máy** × 2 tháng (10 máy-tháng)<br>- **02–03** thiết bị di động<br>- Tối đa **20 giờ GPU** Colab/Kaggle Free<br>- **01 gói** Web Demo (02 tháng) | Điện năng/Internet/khấu hao quy đổi: **`500.000 VNĐ`** (thực chi: `0 VNĐ`).<br>*Rủi ro hết hạn mức:* Colab/Kaggle giới hạn phiên (~12h) và quota GPU ngày; Demo miễn phí phụ thuộc uptime nền tảng. |
 | **3. Phần mềm, API, dữ liệu** | - **IDE & QLDA:** VS Code, Git/GitHub (`hoakhanh1412/project-qldacnttt`), GitHub Projects (Public), Mermaid, Excel.<br>- **Thư viện:** Python ≥ 3.10, `jsonschema`, `BM25/TF-IDF`, `Semantic Embedding` mã nguồn mở.<br>- **API (tùy chọn):** API LLM Free Tier (< 500K token kiểm thử, không bắt buộc).<br>- **Dataset:** `ban-ghi-loi.schema.json` (16 trường), `kho_tri_thuc_day_chuyen_denso_44_loi.json`/`.csv` (44 lỗi), `bo_cau_hoi_dap_an_chuan_100_cau.json` (100 câu), `bang_danh_gia_hieu_nang_truy_xuat_100_cau.csv`. | - **05 tài khoản** GitHub & VS Code<br>- **44 bản ghi lỗi** (< 5 MB, 13 nhóm thiết bị)<br>- **100 câu Gold Set** (< 2 MB: 84 nghiệp vụ + 16 bẫy)<br>- Phân hệ 2 đối chứng (< 10 MB); Phân hệ 3 tách biệt | Phần mềm/dữ liệu công khai: **`0 VNĐ`**.<br>API LLM dự trù tối đa: **`200.000 VNĐ`** (Free Tier `0 VNĐ`).<br>*Giới hạn:* API miễn phí giới hạn RPM/TPM/token và cấm gửi dữ liệu mật NDA. |
-| **4. Ngân sách, dự phòng** | - **Chi phí trực tiếp:** In ấn báo cáo/bảo vệ (~60.000 VNĐ × 5) + dự phòng API.<br>- **Nhân công quy đổi giả định:** Thực hành dự toán theo vai trò.<br>- **Contingency Reserve (15%):** Tách thành dòng riêng theo chuẩn `10%–20%`. | - Base Cost quy đổi: **`23.876.600 VNĐ`**<br>- Dự phòng **15%**: **`3.581.490 VNĐ`** (`33,05` giờ công)<br>- Thực chi tối đa: **`575.000 VNĐ`** | Tổng ngân sách dự kiến (`BAC`): **`27.458.090 VNĐ`** *(thực chi sinh viên tối đa `575.000 VNĐ` ≈ `115.000 VNĐ/người`)* — đồng bộ 100% với `02_` và `05_du_toan_chi_phi_va_ha_tang.md`. |
+| **4. Ngân sách, dự phòng** | - **Chi phí trực tiếp:** In ấn báo cáo/bảo vệ (~60.000 VNĐ × 5) + dự phòng API.<br>- **Nhân công quy đổi giả định:** Thực hành dự toán theo vai trò.<br>- **Contingency Reserve (15%):** Tách thành dòng riêng theo chuẩn `10%–20%`. | - Base Cost quy đổi: **`31.578.400 VNĐ`**<br>- Dự phòng **15%**: **`4.736.760 VNĐ`** (`44,20` giờ công)<br>- Thực chi tối đa: **`575.000 VNĐ`** | Tổng ngân sách dự kiến (`BAC`): **`36.315.160 VNĐ`** *(thực chi sinh viên tối đa `575.000 VNĐ` ≈ `115.000 VNĐ/người`)* — đồng bộ 100% với `02_` và `05_du_toan_chi_phi_va_ha_tang.md`. |
 
 ---
 
@@ -63,7 +63,7 @@ flowchart TD
 ### 3.1. Công thức và tham số tính
 
 - **Thời gian thực hiện kế hoạch:** `8` tuần (`02/11/2026` – `27/12/2026`).
-- **Giờ rảnh/tuần:** `9,0` giờ/tuần cho mỗi thành viên — **đã trừ** lịch học chính khóa trên lớp, lịch thi giữa kỳ/cuối kỳ và lịch bận cá nhân tại Trường Đại học Thủy Lợi (đáp ứng Checklist `C09`).
+- **Giờ rảnh/tuần:** `12,00` giờ/tuần cho mỗi thành viên — **đã trừ** lịch học chính khóa trên lớp, lịch thi giữa kỳ/cuối kỳ và lịch bận cá nhân tại Trường Đại học Thủy Lợi (đáp ứng Checklist `C09`).
 - **Focus Factor:** **`0,75`** (nằm trong khoảng `0,70 – 0,80`, khấu trừ `25%` thời gian họp, chuyển ngữ cảnh, xử lý lỗi môi trường).
 - **Công thức mỗi dòng:**
   $$\text{Available Hours} = \text{Giờ rảnh/tuần} \times \text{Focus Factor} \times \text{Số tuần}$$
@@ -72,14 +72,14 @@ flowchart TD
 
 | Thành viên | Vai trò | Giờ rảnh/tuần | Focus Factor | Số tuần | Available Hours |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| **Phạm Thị Khánh Hòa** (`2451160778` — `@hoakhanh1412`) | `PM` (Nhóm trưởng) | `9,00` | `0,75` | `8` | **`54,00` giờ** |
-| **Nguyễn Thắng Đức An** (`2451160740` — `@Anduc2608`) | `BA` (Business Analyst) | `9,00` | `0,75` | `8` | **`54,00` giờ** |
-| **Tạ Minh Hiếu** (`2451160776` — `@Maiki3568`) | `Dev/QA` (Scope Control) | `9,00` | `0,75` | `8` | **`54,00` giờ** |
-| **Nguyễn Hữu Thái Bảo** (`2251172248` — `@thaibao138`) | `Dev/QA` (Planning) | `9,00` | `0,75` | `8` | **`54,00` giờ** |
-| **Nguyễn Quang Phố** (`2251172448` — `@quangpho09`) | `Dev/QA` | `9,00` | `0,75` | `8` | **`54,00` giờ** |
-| **TỔNG CỘNG TOÀN NHÓM** | **5 thành viên** | **45,00** | **0,75** | **8** | **`270,00` giờ** |
+| **Phạm Thị Khánh Hòa** (`2451160778` — `@hoakhanh1412`) | `PM` (Nhóm trưởng) | `12,00` | `0,75` | `8` | **`72,00` giờ** |
+| **Nguyễn Thắng Đức An** (`2451160740` — `@Anduc2608`) | `BA` (Business Analyst) | `12,00` | `0,75` | `8` | **`72,00` giờ** |
+| **Tạ Minh Hiếu** (`2451160776` — `@Maiki3568`) | `Dev/QA` (Scope Control) | `12,00` | `0,75` | `8` | **`72,00` giờ** |
+| **Nguyễn Hữu Thái Bảo** (`2251172248` — `@thaibao138`) | `Dev/QA` (Planning) | `12,00` | `0,75` | `8` | **`72,00` giờ** |
+| **Nguyễn Quang Phố** (`2251172448` — `@quangpho09`) | `Dev/QA` | `12,00` | `0,75` | `8` | **`72,00` giờ** |
+| **TỔNG CỘNG TOÀN NHÓM** | **5 thành viên** | **60,00** | **0,75** | **8** | **`360,00` giờ** |
 
-*(Kiểm chứng đồng bộ: Kết quả `54,00` giờ/người và `270,00` giờ toàn nhóm khớp 100% với Bảng Mục 2.1 trong `03_danh_gia_va_can_bang_nguon_luc.md`.)*
+*(Kiểm chứng đồng bộ: Kết quả `72,00` giờ/người và `360,00` giờ toàn nhóm khớp 100% với Bảng Mục 2.1 trong `03_danh_gia_va_can_bang_nguon_luc.md`.)*
 
 ---
 
@@ -118,7 +118,7 @@ flowchart TD
 | **GAP-03 / SPOF-02** *(Safety Gate $T_1 = 0,85$)* | Thiết kế, hiệu chỉnh ngưỡng từ vựng $T_1 = 0,85$ và kiểm thử 16 câu bẫy để bảo đảm Zero Hallucination (`WBS-4.4`, `5.5`, `7.5`) tập trung vào **Hiếu**. | Yêu cầu: `4`<br>Hiếu: `4`; Phố/Bảo/An: `3–4` | **`2,0` giờ**<br>*(Thử nghiệm chéo giữa ngưỡng `0,70` và `0,85` trên Gold Set)* | **Hiếu (`R`, mức 4) ↔ Phố (`Backup`, mức 4) ↔ An (`BA`, mức 3)**: đối chiếu chéo các ca từ chối sai/đúng trên 100 câu Gold Set trước khi chốt ngưỡng. |
 | **GAP-04 / SPOF-03** *(Hệ thống UI Demo & Tích hợp)* | Tích hợp end-to-end và xây dựng giao diện hiển thị kết quả, cảnh báo an toàn, responsive đa thiết bị (`WBS-5.6`, `5.7`, `6.3`–`6.5`) tập trung vào **Phố** (mức `4`). | Yêu cầu: `3–4`<br>Phố: `4`; Hòa/Bảo: `3` | **`2,0` giờ**<br>*(Thống nhất khung UI & hướng dẫn test DevTools)* | **Phố (`R`, mức 4) ↔ Hòa (`Backup`, mức 3) ↔ An (`BA`, mức 3)**: Hòa hỗ trợ đồng bộ trang chính (`6.1`) với kết quả/responsive (`6.3`, `6.5`); An kiểm tra câu trả lời bám nguồn (`5.6`). |
 | **GAP-05** *(BA/Tài liệu cho khối Dev)* | Kỹ năng viết báo cáo NCKH, chuẩn hóa tài liệu kỹ thuật của **Bảo** và **Phố** ở mức `2` khi tham gia `WBS-8.3`, `8.4`, `8.5`. | Yêu cầu: `4`<br>Bảo/Phố: `2`; Hòa/An: `4` | **`1,0` giờ**<br>*(Dùng template chuẩn báo cáo & slide nhóm)* | **Hòa (`PM`, mức 4) & An (`BA`, mức 4) ↔ Bảo & Phố**: Hòa/An biên tập khung báo cáo và review nội dung kỹ thuật do Bảo/Phố đóng góp. |
-| **TỔNG** | **5 nhóm Gap / SPOF đã nhận diện** | — | **`12,00` giờ đào tạo/chuẩn bị** *(được trích trực tiếp vào nỗ lực ước lượng PERT của các gói WBS `2.1`, `3.1`, `4.4`, `5.3`, `5.6`, `8.3` thay vì bỏ qua)* | **0% SPOF không có người dự phòng (`Backup`)** |
+| **TỔNG** | **5 nhóm Gap / SPOF đã nhận diện** | — | **`12,00` giờ đào tạo/chuẩn bị** *(được trích trực tiếp vào nỗ lực ước lượng PERT của 08 gói WBS `2.1`, `3.1`, `4.4`, `5.3`, `5.6`, `5.7`, `7.5`, `8.3` thay vì bỏ qua)* | **0% SPOF không có người dự phòng (`Backup`)** |
 
 ---
 
@@ -141,7 +141,7 @@ Tệp `01_co_cau_va_nang_luc_nguon_luc.md` đáp ứng trực tiếp **Tiêu ch�
 
 | Hạng mục đánh giá (DOCX TH3) | Yêu cầu bắt buộc của giảng viên | Minh chứng đối chiếu ngay trong tệp `01_` | Trạng thái |
 | :--- | :--- | :--- | :---: |
-| **Tiêu chí 1 — RBS và năng lực thực tế (`2,0 điểm`)** | Đủ 4 nhóm RBS, Skill Matrix 1–5, Available Hours trừ lịch học/thi | **Mục 2** (4 nhóm RBS quy đổi VNĐ), **Mục 3.2** (Bảng 8.1 đủ 5 thành viên = `270,00` giờ), **Mục 4.2 & 4.3** (Skill Matrix 1–5, 5 Gap/SPOF, `12,00` giờ đào tạo & Pair Work) | Đạt |
+| **Tiêu chí 1 — RBS và năng lực thực tế (`2,0 điểm`)** | Đủ 4 nhóm RBS, Skill Matrix 1–5, Available Hours trừ lịch học/thi | **Mục 2** (4 nhóm RBS quy đổi VNĐ), **Mục 3.2** (Bảng 8.1 đủ 5 thành viên = `360,00` giờ), **Mục 4.2 & 4.3** (Skill Matrix 1–5, 5 Gap/SPOF, `12,00` giờ đào tạo & Pair Work) | Đạt |
 | **Checklist `C03` & `C04`** | Không ước lượng Out-of-Scope; đủ nhân sự + 3 nhóm phi nhân sự, đơn vị thống nhất | **Mục 1.1** (loại trừ 9 Out-of-Scope & Phân hệ 3) và **Mục 2 & Mục 5** (đơn vị `person-hours` & `VNĐ`) | Đạt |
-| **Checklist `C08` & `C09`** | Focus Factor `0.70–0.80`, Contingency `10%–20%` tách riêng; Available Hours trừ lịch học/thi | **Mục 2** (`Contingency Reserve 15% = 3.581.490 VNĐ` tách dòng riêng) và **Mục 3.1–3.2** (`Focus Factor = 0,75`; `9,00h`/tuần đã trừ lịch học & thi) | Đạt |
+| **Checklist `C08` & `C09`** | Focus Factor `0.70–0.80`, Contingency `10%–20%` tách riêng; Available Hours trừ lịch học/thi | **Mục 2** (`Contingency Reserve 15% = 4.736.760 VNĐ` tách dòng riêng) và **Mục 3.1–3.2** (`Focus Factor = 0,75`; `12,00h`/tuần đã trừ lịch học & thi) | Đạt |
 | **Checklist `C11` & `C12`** | Có Skill Matrix, Skill Gap, SPOF & khắc phục; đánh giá hạ tầng/API/dataset kèm phương án dự phòng | **Mục 4.2–4.3** (Skill Matrix + `12,00h` đào tạo + Pair Work) và **Mục 5** (Bảng 8.3 đủ 4 dòng, ghi rõ giới hạn miễn phí, NDA & kiểm tra điều kiện hủy thí nghiệm) | Đạt |
