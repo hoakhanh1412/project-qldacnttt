@@ -158,7 +158,7 @@ Nhóm đã chứng minh đầy đủ tính khả thi về năng lực nhân sự
 
 | Mã | Tiêu chí kiểm tra | Trạng thái | Minh chứng / Vị trí đối chiếu |
 |---|---|---|---|
-| C13 | Estimate, Start Date và Target Date trên GitHub Projects khớp với bảng PERT sau khi cân bằng. | [~] | Đã có kế hoạch đối chiếu trong `03_` Mục 6; cần cập nhật lại trường `Estimate` các gói thay đổi theo `round(E)` mới trên `https://github.com/users/hoakhanh1412/projects/3` (xem `P10` trong `02_`). |
+| C13 | Estimate, Start Date và Target Date trên GitHub Projects khớp với bảng PERT sau khi cân bằng. | [x] | Đã cập nhật trực tiếp 34/34 cột `Estimate` trên `https://github.com/users/hoakhanh1412/projects/3` (tổng hiển thị chính xác **`295` giờ**, khớp `round(294,65h)`), đồng thời sửa `Target Date` của `#43` (`WBS-6.5`) từ `15/12/2026` về `13/12/2026` khớp `GĐ2`. |
 | C14 | 100% thành viên tự cập nhật phần việc và có ít nhất một commit với nội dung `[task03]`. | [~] | Các thành viên đã có commit `[task03]`; sau khi chuẩn hóa PERT v3.0 (Hướng A), cần đẩy commit xác nhận đồng bộ đầy đủ 5/5 thành viên. |
 | C15 | Không làm việc trên nhánh main, không sửa tệp gốc và không commit các tệp không liên quan. | [x] | Toàn bộ thay đổi thực hiện trên nhánh `nhom01-66httt2`, không chạm `main`, không sửa tệp gốc kho lưu trữ. |
 
@@ -189,8 +189,8 @@ Việc cập nhật Estimate, Start Date và Target Date cần dựa trên kết
 | A - Phạm vi và độ bao phủ | 4 | 4 | 0 | 0 |
 | B - Phương pháp và độ tin cậy | 4 | 4 | 0 | 0 |
 | C - Capacity và tính khả thi | 4 | 4 | 0 | 0 |
-| D - GitHub Projects và Git | 3 | 1 | 2 | 0 |
-| **Tổng cộng** | **15** | **13** | **2** | **0** |
+| D - GitHub Projects và Git | 3 | 2 | 1 | 0 |
+| **Tổng cộng** | **15** | **14** | **1** | **0** |
 
 
 

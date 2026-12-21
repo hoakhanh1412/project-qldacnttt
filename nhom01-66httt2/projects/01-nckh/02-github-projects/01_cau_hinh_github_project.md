@@ -42,7 +42,7 @@ Theo cấu trúc phân rã công việc tại `../01-pham-vi-du-an/03_wbs_phan_r
 | 3 | `3.0` | `GĐ2 - 3.0 Thu thập và chuẩn hóa tri thức` | `3.0 Dữ liệu & Tri thức` | `2026-11-26` | Thu thập nguồn công khai, trích xuất, làm sạch, áp dụng Schema 16 trường và chuẩn hóa 44 bản ghi sự cố (`da_duyet`). |
 | 4 | `4.0` | `GĐ2 - 4.0 Phân tích và thiết kế hệ thống` | `4.0 Thiết kế hệ thống` | `2026-12-02` | Thiết kế kiến trúc tổng thể, luồng truy xuất lai, giao diện prototype và đặc tả Safety Gate ($T_1 = 0,85$). |
 | 5 | `5.0` | `GĐ2 - 5.0 Xây dựng hệ thống truy xuất tri thức` | `5.0 Xây dựng truy xuất AI` | `2026-12-12` | Nạp dữ liệu, tìm kiếm BM25/TF-IDF, ngữ nghĩa, Hybrid Reranking, Safety Gate và tích hợp thành phần. |
-| 6 | `6.0` | `GĐ2 - 6.0 Xây dựng giao diện người dùng` | `6.0 Giao diện người dùng` | `2026-12-15` | Trang chính, ô nhập câu hỏi, hiển thị kết quả bám nguồn, cảnh báo an toàn và giao diện responsive. |
+| 6 | `6.0` | `GĐ2 - 6.0 Xây dựng giao diện người dùng` | `6.0 Giao diện người dùng` | `2026-12-13` | Trang chính, ô nhập câu hỏi, hiển thị kết quả bám nguồn, cảnh báo an toàn và giao diện responsive. |
 | 7 | `7.0` | `GĐ3 - 7.0 Kiểm thử và thực nghiệm` | `7.0 Kiểm thử & Thực nghiệm` | `2026-12-21` | Bộ Gold Set 100 câu (84 nghiệp vụ + 16 ngoài phạm vi), kiểm thử chức năng, đo `Recall@k`, `MRR` và Safety Gate. |
 | 8 | `8.0` | `GĐ3 - 8.0 Hoàn thiện và bàn giao` | `8.0 Hoàn thiện & Bàn giao` | `2026-12-27` | Tối ưu hệ thống, tài liệu kỹ thuật, báo cáo NCKH, slide/kịch bản demo và bàn giao hồ sơ. |
 
