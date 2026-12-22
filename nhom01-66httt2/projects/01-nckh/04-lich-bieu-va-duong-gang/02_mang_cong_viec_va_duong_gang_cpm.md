@@ -1,347 +1,238 @@
-# 02. MẠNG CÔNG VIỆC VÀ ĐƯỜNG GĂNG CPM
+# 02. Mạng Công Việc PDM, Đường Găng (CPM) Và Xác Suất Hoàn Thành (PERT–CPM)
 
-- **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin (`66HTTT2`)
-- **Nhóm:** `nhom01-66httt2` — **GVHD:** TS. Đỗ Oanh Cường
-- **Dự án:** `01-nckh` — Hệ thống truy xuất tri thức ứng dụng AI hỗ trợ xử lý sự cố trên dây chuyền sản xuất linh kiện ô tô (DENSO Việt Nam)
-- **Người thực hiện:** Nguyễn Hữu Thái Bảo (`@thaibao138`)
-- **Phạm vi:** 42/42 gói WBS Cấp 3 In-Scope, Issues `#3`–`#44`, kế thừa trực tiếp Duration và Predecessors từ file `01_quan_he_phu_thuoc_va_thoi_luong.md`.
-- **Phiên bản:** 1.0 — ngày 21/12/2026.
+| Thuộc tính tài liệu | Nội dung |
+| :--- | :--- |
+| **Học phần** | Quản Lý Dự Án Công Nghệ Thông Tin (`66HTTT2`) |
+| **Nhóm thực hiện** | `nhom01-66httt2` — GVHD: `TS. Đỗ Oanh Cường` |
+| **Đề tài NCKH** | Hệ thống truy xuất tri thức ứng dụng AI hỗ trợ xử lý sự cố trên dây chuyền sản xuất linh kiện ô tô (DENSO Việt Nam) |
+| **Người thực hiện (`R`)** | Nguyễn Hữu Thái Bảo (`@thaibao138`, MSV: `2251172248` — `Dev/QA & Planning`) |
+| **Người phê duyệt (`A`)** | Phạm Thị Khánh Hòa (`@hoakhanh1412`, MSV: `2451160778` — `PM`) |
+| **Phạm vi** | `42/42` gói WBS Cấp 3 In-Scope (`Issues #3–#46`), kế thừa 100% `Duration D`, `σ_D` và `Predecessors` từ [01_quan_he_phu_thuoc_va_thoi_luong.md](01_quan_he_phu_thuoc_va_thoi_luong.md) |
+| **Phiên bản** | `v2.0` — Ngày cập nhật: `22/12/2026` *(đồng bộ 100% với tệp `01_` của An và tệp `03_` của Hiếu)* |
 
 ---
 
-## 1. Mục tiêu và dữ liệu đầu vào
+## 1. Dữ Liệu Đầu Vào & Quy Ước Tính CPM
 
-Task04 sử dụng mạng PDM để mô tả quan hệ phụ thuộc giữa các công việc và phương pháp Critical Path Method (CPM) để xác định thời điểm sớm nhất, muộn nhất, độ dự trữ và đường găng.
+| Thông số đầu vào | Giá trị chuẩn hóa |
+| :--- | :---: |
+| **Ngày bắt đầu (`t = 0`)** | `2026-11-02` (Thứ Hai, Tuần 1) |
+| **Ngày kết thúc kế hoạch** | `2026-12-27` (Chủ Nhật, Tuần 8) |
+| **Thời lượng kế hoạch ($T_{\text{mục tiêu}}$)** | **`56` ngày lịch** (`8` tuần, tính cả T7/CN) |
+| **Tổng số gói WBS Cấp 3** | **`42/42` gói** (`Issues #3–#46`, `0` Out-of-Scope) |
+| **Tổng nỗ lực cơ sở (PERT v3.0)** | **`294,65` giờ công** (quy tròn GitHub Projects: **`295` giờ**) |
+| **Quỹ giờ khả dụng** | **`9,00` giờ/tuần/người** (`72,00h/người`, **`360,00h` toàn nhóm**) |
+| **Số cạnh phụ thuộc PDM** | **`61` cạnh** (`59` cạnh `FS`, `02` cạnh `SS+1d` là `2.3→2.4` và `6.4→6.5`) |
+| **Kiểm chứng đồ thị DAG** | Duyệt topo Kahn: **`42/42` đỉnh**, **`0` vòng lặp**, **`0` nút mồ côi** |
 
-| Thông số | Giá trị |
-|---|---:|
-| Ngày bắt đầu kế hoạch | 02/11/2026 |
-| Ngày kết thúc kế hoạch | 27/12/2026 |
-| Thời lượng kế hoạch | 56 ngày lịch |
-| Số gói WBS cấp 3 | 42 |
-| Quỹ khả dụng mỗi thành viên | 9 giờ/tuần |
-| Quỹ khả dụng toàn nhóm | 360 giờ trong 8 tuần |
-| Quy ước thời gian | Ngày lịch, mốc bắt đầu tại thời điểm 0 |
+### 1.1. Công thức duyệt xuôi, duyệt ngược và độ dự trữ
+- **Duyệt xuôi (Forward Pass):**
+  - Công việc khởi đầu (`WBS-1.1`): $ES = 0$, $EF = ES + D$.
+  - Quan hệ `FS`: $ES_j = \max(EF_i + \text{Lag}_{ij})$.
+  - Quan hệ `SS`: $ES_j = \max(ES_i + \text{Lag}_{ij})$.
+  - Thời lượng dự án: $T_{\text{dự án}} = \max(EF_i) = \mathbf{56}$ ngày lịch.
+- **Duyệt ngược (Backward Pass):**
+  - Công việc kết thúc (`WBS-1.4`): $LF = T_{\text{dự án}} = 56$, $LS = LF - D$.
+  - Quan hệ `FS`: $LS_i = \min(LS_j - D_i - \text{Lag}_{ij})$.
+  - Quan hệ `SS`: $LS_i = \min(LS_j - \text{Lag}_{ij})$.
+- **Độ dự trữ (Float / Slack):**
+  - $TF_i = LS_i - ES_i = LF_i - EF_i$.
+  - $FF_i = \min_{j \in \text{Succ}(i)} \bigl(\text{dư giữa } ES_j \text{ và ràng buộc cạnh } (i, j)\bigr)$ — bảo đảm $0 \le FF_i \le TF_i$.
+- **Quy ước ngày lịch Inclusive:** `Start Date = 2026-11-02 + ES`, `Target Date = 2026-11-02 + EF - 1`.
 
-**Nguồn dữ liệu:** Duration D, Predecessors, loại quan hệ FS/SS/FF và Lead/Lag được giữ nguyên theo file 01 của An. Không thêm hoặc xóa gói WBS, không đưa hạng mục Out-of-Scope vào mạng.
+---
 
-### Quy ước tính
+## 2. Bảng Tính CPM Đầy Đủ (42/42 Gói WBS Cấp 3)
 
-- **FS (Finish-to-Start):** công việc sau chỉ bắt đầu khi công việc trước kết thúc.
-- **SS (Start-to-Start):** công việc sau bắt đầu sau khi công việc trước bắt đầu một khoảng Lag.
-- **FF (Finish-to-Finish):** công việc sau phải kết thúc sau khi công việc trước kết thúc một khoảng Lag.
-- Ngày tính là ngày lịch; thời điểm bắt đầu dự án là `t = 0`. Với một công việc có `ES = 0`, `EF = 3`, công việc kéo dài 3 ngày lịch kể từ mốc bắt đầu.
+| Mã WBS | D (ngày) | $\sigma_D$ (ngày) | Predecessors | ES | EF | LS | LF | Total Float (TF) | Free Float (FF) | Găng (TF = 0)? | Start Date | Target Date |
+| :---: | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| `WBS-1.1` | 2 | 0,20 | — | 0 | 2 | 0 | 2 | **0** | 0 | **Có** | `2026-11-02` | `2026-11-03` |
+| `WBS-1.2` | 3 | 0,40 | `1.1 (FS)` | 2 | 5 | 7 | 10 | 5 | 0 | Không | `2026-11-04` | `2026-11-06` |
+| `WBS-1.3` | 44 | 0,00 | `1.2 (FS)` | 5 | 49 | 10 | 54 | 5 | 5 | Không | `2026-11-07` | `2026-12-20` |
+| `WBS-1.4` | 2 | 0,20 | `8.5 (FS)`, `1.3 (FS)` | 54 | 56 | 54 | 56 | **0** | 0 | **Có** | `2026-12-26` | `2026-12-27` |
+| `WBS-2.1` | 2 | 0,33 | `1.1 (FS)` | 2 | 4 | 2 | 4 | **0** | 0 | **Có** | `2026-11-04` | `2026-11-05` |
+| `WBS-2.2` | 2 | 0,27 | `2.1 (FS)` | 4 | 6 | 14 | 16 | 10 | 0 | Không | `2026-11-06` | `2026-11-07` |
+| `WBS-2.3` | 2 | 0,33 | `2.2 (FS)` | 6 | 8 | 16 | 18 | 10 | 0 | Không | `2026-11-08` | `2026-11-09` |
+| `WBS-2.4` | 1 | 0,19 | `2.2 (FS)`, `2.3 (SS+1d)` | 7 | 8 | 17 | 18 | 10 | 0 | Không | `2026-11-09` | `2026-11-09` |
+| `WBS-2.5` | 2 | 0,33 | `2.1 (FS)` | 4 | 6 | 4 | 6 | **0** | 0 | **Có** | `2026-11-06` | `2026-11-07` |
+| `WBS-3.1` | 3 | 0,53 | `2.5 (FS)` | 6 | 9 | 6 | 9 | **0** | 0 | **Có** | `2026-11-08` | `2026-11-10` |
+| `WBS-3.2` | 4 | 0,60 | `3.1 (FS)` | 9 | 13 | 9 | 13 | **0** | 0 | **Có** | `2026-11-11` | `2026-11-14` |
+| `WBS-3.3` | 3 | 0,40 | `3.2 (FS)` | 13 | 16 | 13 | 16 | **0** | 0 | **Có** | `2026-11-15` | `2026-11-17` |
+| `WBS-3.4` | 2 | 0,33 | `2.5 (FS)` | 6 | 8 | 14 | 16 | 8 | 8 | Không | `2026-11-08` | `2026-11-09` |
+| `WBS-3.5` | 4 | 0,57 | `3.3 (FS)`, `3.4 (FS)` | 16 | 20 | 16 | 20 | **0** | 0 | **Có** | `2026-11-18` | `2026-11-21` |
+| `WBS-3.6` | 2 | 0,24 | `3.5 (FS)` | 20 | 22 | 20 | 22 | **0** | 0 | **Có** | `2026-11-22` | `2026-11-23` |
+| `WBS-4.1` | 3 | 0,40 | `2.3 (FS)`, `2.4 (FS)` | 8 | 11 | 18 | 21 | 10 | 0 | Không | `2026-11-10` | `2026-11-12` |
+| `WBS-4.2` | 3 | 0,47 | `4.1 (FS)` | 11 | 14 | 21 | 24 | 10 | 2 | Không | `2026-11-13` | `2026-11-15` |
+| `WBS-4.3` | 2 | 0,33 | `2.3 (FS)`, `4.1 (FS)` | 11 | 13 | 27 | 29 | 16 | 0 | Không | `2026-11-13` | `2026-11-14` |
+| `WBS-4.4` | 2 | 0,33 | `3.6 (FS)`, `4.2 (FS)` | 22 | 24 | 30 | 32 | 8 | 0 | Không | `2026-11-24` | `2026-11-25` |
+| `WBS-5.1` | 2 | 0,33 | `3.6 (FS)`, `4.1 (FS)` | 22 | 24 | 22 | 24 | **0** | 0 | **Có** | `2026-11-24` | `2026-11-25` |
+| `WBS-5.2` | 3 | 0,40 | `5.1 (FS)`, `4.2 (FS)` | 24 | 27 | 26 | 29 | 2 | 2 | Không | `2026-11-26` | `2026-11-28` |
+| `WBS-5.3` | 5 | 0,80 | `5.1 (FS)`, `4.2 (FS)` | 24 | 29 | 24 | 29 | **0** | 0 | **Có** | `2026-11-26` | `2026-11-30` |
+| `WBS-5.4` | 3 | 0,60 | `5.2 (FS)`, `5.3 (FS)` | 29 | 32 | 29 | 32 | **0** | 0 | **Có** | `2026-12-01` | `2026-12-03` |
+| `WBS-5.5` | 3 | 0,43 | `4.4 (FS)`, `5.4 (FS)` | 32 | 35 | 32 | 35 | **0** | 0 | **Có** | `2026-12-04` | `2026-12-06` |
+| `WBS-5.6` | 2 | 0,29 | `5.5 (FS)` | 35 | 37 | 35 | 37 | **0** | 0 | **Có** | `2026-12-07` | `2026-12-08` |
+| `WBS-5.7` | 4 | 0,73 | `5.6 (FS)`, `6.5 (FS)` | 37 | 41 | 37 | 41 | **0** | 0 | **Có** | `2026-12-09` | `2026-12-12` |
+| `WBS-6.1` | 2 | 0,27 | `4.3 (FS)` | 13 | 15 | 29 | 31 | 16 | 0 | Không | `2026-11-15` | `2026-11-16` |
+| `WBS-6.2` | 1 | 0,19 | `6.1 (FS)` | 15 | 16 | 31 | 32 | 16 | 0 | Không | `2026-11-17` | `2026-11-17` |
+| `WBS-6.3` | 2 | 0,33 | `4.2 (FS)`, `6.2 (FS)` | 16 | 18 | 32 | 34 | 16 | 6 | Không | `2026-11-18` | `2026-11-19` |
+| `WBS-6.4` | 2 | 0,33 | `4.4 (FS)`, `6.3 (FS)` | 24 | 26 | 34 | 36 | 10 | 0 | Không | `2026-11-26` | `2026-11-27` |
+| `WBS-6.5` | 2 | 0,40 | `6.4 (SS+1d)` | 25 | 27 | 35 | 37 | 10 | 10 | Không | `2026-11-27` | `2026-11-28` |
+| `WBS-7.1` | 5 | 0,73 | `3.6 (FS)` | 22 | 27 | 36 | 41 | 14 | 14 | Không | `2026-11-24` | `2026-11-28` |
+| `WBS-7.2` | 2 | 0,29 | `5.7 (FS)` | 41 | 43 | 42 | 44 | 1 | 1 | Không | `2026-12-13` | `2026-12-14` |
+| `WBS-7.3` | 1 | 0,20 | `5.7 (FS)`, `7.1 (FS)` | 41 | 42 | 42 | 43 | 1 | 0 | Không | `2026-12-13` | `2026-12-13` |
+| `WBS-7.4` | 1 | 0,19 | `7.3 (FS)` | 42 | 43 | 43 | 44 | 1 | 1 | Không | `2026-12-14` | `2026-12-14` |
+| `WBS-7.5` | 3 | 0,40 | `5.7 (FS)`, `7.1 (FS)` | 41 | 44 | 41 | 44 | **0** | 0 | **Có** | `2026-12-13` | `2026-12-15` |
+| `WBS-7.6` | 3 | 0,40 | `7.2 (FS)`, `7.4 (FS)`, `7.5 (FS)` | 44 | 47 | 44 | 47 | **0** | 0 | **Có** | `2026-12-16` | `2026-12-18` |
+| `WBS-8.1` | 3 | 0,53 | `7.6 (FS)` | 47 | 50 | 48 | 51 | 1 | 0 | Không | `2026-12-19` | `2026-12-21` |
+| `WBS-8.2` | 2 | 0,29 | `8.1 (FS)` | 50 | 52 | 51 | 53 | 1 | 1 | Không | `2026-12-22` | `2026-12-23` |
+| `WBS-8.3` | 4 | 0,57 | `7.6 (FS)` | 47 | 51 | 47 | 51 | **0** | 0 | **Có** | `2026-12-19` | `2026-12-22` |
+| `WBS-8.4` | 2 | 0,33 | `8.1 (FS)`, `8.3 (FS)` | 51 | 53 | 51 | 53 | **0** | 0 | **Có** | `2026-12-23` | `2026-12-24` |
+| `WBS-8.5` | 1 | 0,24 | `8.2 (FS)`, `8.4 (FS)` | 53 | 54 | 53 | 54 | **0** | 0 | **Có** | `2026-12-25` | `2026-12-25` |
 
-## 2. Phương pháp tính CPM
+### 2.1. Kiểm chứng toán học CPM
+- **Độ bao phủ:** **`42/42` gói WBS** (`0` thiếu, `0` thừa, `0` Out-of-Scope).
+- **Ràng buộc `EF = ES + D` và `TF = LS - ES = LF - EF`:** Đúng **`42/42` dòng**.
+- **Ràng buộc `0 ≤ FF ≤ TF`:** Đúng **`42/42` dòng**.
+- **Thời lượng hoàn thành dự án:** **`56` ngày lịch** (`2026-11-02` → `2026-12-27`, **khớp đúng hạn 8 tuần**).
+- **Các nhánh cận găng (`TF = 1` ngày — cần theo dõi sát):** `WBS-7.2`, `WBS-7.3 → WBS-7.4`, `WBS-8.1 → WBS-8.2`.
 
-Ký hiệu:
-- `D`: Duration của công việc.
-- `ES`, `EF`: thời điểm bắt đầu/kết thúc sớm nhất.
-- `LS`, `LF`: thời điểm bắt đầu/kết thúc muộn nhất mà không làm lùi ngày hoàn thành dự án.
-- `TF`: Total Float — độ dự trữ toàn phần.
-- `FF`: Free Float — độ dự trữ tự do.
+---
 
-### 2.1. Forward Pass — tính chiều thuận
+## 3. Sơ Đồ Mạng Công Việc PDM (`Mermaid flowchart LR`)
 
-Với mỗi công việc `j`, lấy ràng buộc lớn nhất từ các công việc tiền nhiệm `i`:
-
-- FS: `ES_j ≥ ES_i + D_i + Lag`.
-- SS: `ES_j ≥ ES_i + Lag`.
-- FF: `ES_j ≥ ES_i + D_i + Lag − D_j`.
-
-Do đó `ES_j` bằng giá trị lớn nhất trong các ràng buộc tiền nhiệm; `EF_j = ES_j + D_j`.
-
-### 2.2. Backward Pass — tính chiều ngược
-
-Lấy mốc hoàn thành dự án tại `EF` của công việc tổng kết `WBS-1.4`. Tính ngược từ công việc cuối về đầu, bảo đảm mọi quan hệ phụ thuộc không bị vi phạm:
-
-- FS: `LS_i ≤ LS_j − D_i − Lag`.
-- SS: `LS_i ≤ LS_j − Lag`.
-- FF: `LS_i ≤ LS_j − D_i − Lag + D_j`.
-
-Sau đó:
-- `LF = LS + D`.
-- `TF = LS − ES = LF − EF`.
-- `FF_i` là mức dịch chuyển lớn nhất của công việc `i` mà không làm thay đổi ES của bất kỳ công việc kế tiếp nào. Với quan hệ tổng quát, tính bằng giá trị nhỏ nhất của phần dư giữa ES của công việc kế tiếp và ràng buộc cạnh tương ứng.
-
-**Quy ước với WBS-1.3:** đây là công việc giám sát song hành, có Duration 56 ngày và không phải tiền nhiệm của công việc bàn giao. Để tính Float thống nhất theo mốc kết thúc dự án, nhánh giám sát được xem là nhánh kết thúc độc lập có hạn hoàn thành tại mốc dự án. Nó không được đưa vào chuỗi đường găng bàn giao.
-
-## 3. Bảng tính CPM cho 42 gói WBS
-
-Đơn vị của Duration, ES, EF, LS, LF, TF và FF là **ngày lịch**. Giá trị ES/EF/LS/LF được tính từ mốc `t = 0`.
-
-| Mã WBS | D | Predecessors | ES | EF | LS | LF | TF | FF | Critical? |
-|---|---:|---|---:|---:|---:|---:|---:|---:|---|
-| WBS-1.1 | 3 | — | 0 | 3 | 0 | 3 | 0 | 0 | Có |
-| WBS-1.2 | 5 | WBS-1.1 (FS) | 3 | 8 | 38 | 43 | 35 | 0 | Không |
-| WBS-1.3 | 56 | WBS-1.2 (SS, lag 3d) | 6 | 62 | 41 | 97 | 35 | 35 | Không |
-| WBS-1.4 | 3 | WBS-8.5 (FS) | 94 | 97 | 94 | 97 | 0 | 0 | Có |
-| WBS-2.1 | 5 | WBS-1.1 (FS) | 3 | 8 | 3 | 8 | 0 | 0 | Có |
-| WBS-2.2 | 3 | WBS-2.1 (FS) | 8 | 11 | 8 | 11 | 0 | 0 | Có |
-| WBS-2.3 | 5 | WBS-2.2 (FS) | 11 | 16 | 11 | 16 | 0 | 0 | Có |
-| WBS-2.4 | 3 | WBS-2.2 (SS, lag 2d) | 10 | 13 | 18 | 21 | 8 | 3 | Không |
-| WBS-2.5 | 5 | WBS-2.3 (FS), WBS-2.4 (FF) | 16 | 21 | 16 | 21 | 0 | 0 | Có |
-| WBS-3.1 | 5 | WBS-2.5 (FS) | 21 | 26 | 21 | 26 | 0 | 0 | Có |
-| WBS-3.2 | 5 | WBS-3.1 (FS) | 26 | 31 | 26 | 31 | 0 | 0 | Có |
-| WBS-3.3 | 3 | WBS-3.2 (FS) | 31 | 34 | 31 | 34 | 0 | 0 | Có |
-| WBS-3.4 | 3 | WBS-2.5 (FS) | 21 | 24 | 31 | 34 | 10 | 0 | Không |
-| WBS-3.5 | 6 | WBS-3.3 (FS), WBS-3.4 (FS) | 34 | 40 | 34 | 40 | 0 | 0 | Có |
-| WBS-3.6 | 3 | WBS-3.5 (FS) | 40 | 43 | 40 | 43 | 0 | 0 | Có |
-| WBS-4.1 | 5 | WBS-2.3 (FS), WBS-2.4 (FS) | 16 | 21 | 40 | 45 | 24 | 0 | Không |
-| WBS-4.2 | 5 | WBS-3.4 (FS), WBS-4.1 (SS, lag 1d) | 24 | 29 | 41 | 46 | 17 | 17 | Không |
-| WBS-4.3 | 3 | WBS-4.1 (FS) | 21 | 24 | 58 | 61 | 37 | 0 | Không |
-| WBS-4.4 | 5 | WBS-4.1 (FS), WBS-3.6 (SS, lag 1d) | 41 | 46 | 49 | 54 | 8 | 8 | Không |
-| WBS-5.1 | 3 | WBS-3.6 (FS), WBS-3.4 (FS) | 43 | 46 | 43 | 46 | 0 | 0 | Có |
-| WBS-5.2 | 4 | WBS-5.1 (FS), WBS-4.2 (FS) | 46 | 50 | 47 | 51 | 1 | 1 | Không |
-| WBS-5.3 | 5 | WBS-5.1 (FS), WBS-4.2 (FS) | 46 | 51 | 46 | 51 | 0 | 0 | Có |
-| WBS-5.4 | 3 | WBS-5.2 (FS), WBS-5.3 (FS) | 51 | 54 | 51 | 54 | 0 | 0 | Có |
-| WBS-5.5 | 5 | WBS-4.4 (FS), WBS-5.4 (FS) | 54 | 59 | 54 | 59 | 0 | 0 | Có |
-| WBS-5.6 | 3 | WBS-5.5 (FS) | 59 | 62 | 59 | 62 | 0 | 0 | Có |
-| WBS-5.7 | 5 | WBS-5.6 (FS) | 62 | 67 | 62 | 67 | 0 | 0 | Có |
-| WBS-6.1 | 3 | WBS-4.3 (FS) | 24 | 27 | 61 | 64 | 37 | 0 | Không |
-| WBS-6.2 | 3 | WBS-6.1 (FS) | 27 | 30 | 64 | 67 | 37 | 37 | Không |
-| WBS-6.3 | 3 | WBS-5.7 (FS), WBS-6.2 (FS) | 67 | 70 | 67 | 70 | 0 | 0 | Có |
-| WBS-6.4 | 3 | WBS-5.5 (FS), WBS-6.3 (SS, lag 1d) | 68 | 71 | 68 | 71 | 0 | 0 | Có |
-| WBS-6.5 | 3 | WBS-6.3 (FS), WBS-6.4 (FS) | 71 | 74 | 71 | 74 | 0 | 0 | Có |
-| WBS-7.1 | 5 | WBS-3.6 (FS) | 43 | 48 | 72 | 77 | 29 | 29 | Không |
-| WBS-7.2 | 3 | WBS-5.7 (FS), WBS-6.5 (FS) | 74 | 77 | 74 | 77 | 0 | 0 | Có |
-| WBS-7.3 | 2 | WBS-7.1 (FS), WBS-7.2 (FS) | 77 | 79 | 78 | 80 | 1 | 1 | Không |
-| WBS-7.4 | 2 | WBS-7.1 (FS), WBS-7.2 (FS) | 77 | 79 | 78 | 80 | 1 | 1 | Không |
-| WBS-7.5 | 3 | WBS-7.1 (FS), WBS-7.2 (FS) | 77 | 80 | 77 | 80 | 0 | 0 | Có |
-| WBS-7.6 | 3 | WBS-7.3 (FS), WBS-7.4 (FS), WBS-7.5 (FS) | 80 | 83 | 80 | 83 | 0 | 0 | Có |
-| WBS-8.1 | 3 | WBS-7.6 (FS) | 83 | 86 | 83 | 86 | 0 | 0 | Có |
-| WBS-8.2 | 3 | WBS-7.6 (FS) | 83 | 86 | 83 | 86 | 0 | 0 | Có |
-| WBS-8.3 | 5 | WBS-8.1 (FS), WBS-8.2 (FS) | 86 | 91 | 86 | 91 | 0 | 0 | Có |
-| WBS-8.4 | 4 | WBS-8.1 (FS) | 86 | 90 | 87 | 91 | 1 | 1 | Không |
-| WBS-8.5 | 3 | WBS-8.2 (FS), WBS-8.3 (FS), WBS-8.4 (FS) | 91 | 94 | 91 | 94 | 0 | 0 | Có |
-
-### 3.1. Kiểm tra kết quả
-
-- Đã tính đủ **42/42** gói WBS có trong nguồn.
-- Mỗi công việc có ES không âm và `EF = ES + D`.
-- Với mọi cạnh phụ thuộc, thời điểm sớm của công việc kế tiếp thỏa mãn ràng buộc FS/SS/FF tương ứng.
-- Backward Pass được tính ngược từ mốc hoàn thành `WBS-1.4`.
-- Kết quả kiểm tra: **FF ≤ TF đối với toàn bộ 42 gói**.
-- Các công việc có `TF = 0` được đánh dấu Critical; công việc có `TF > 0` có thể dịch chuyển trong phạm vi Float mà không làm lùi mốc hoàn thành mạng.
-
-## 4. Sơ đồ mạng PDM (Mermaid)
-
-Sơ đồ dưới đây thể hiện đầy đủ 42 nút và các quan hệ phụ thuộc được ghi trong file 01. Cạnh có nhãn thể hiện loại quan hệ; `+1d`, `+2d`, `+3d` là Lag. Các nút màu đỏ là nút có `TF = 0`.
+*(Nút và mũi tên màu **đỏ đậm** là **Đường găng — `20/42` gói `TF = 0`**; mũi tên nét đứt là quan hệ `SS+1d`.)*
 
 ```mermaid
 flowchart LR
-  WBS-1_1["WBS-1.1<br/>Khởi động đề tài (3d)"]
-  WBS-1_2["WBS-1.2<br/>Lập kế hoạch (5d)"]
-  WBS-1_3["WBS-1.3<br/>Theo dõi và kiểm soát (56d)"]
-  WBS-1_4["WBS-1.4<br/>Tổng kết (3d)"]
-  WBS-2_1["WBS-2.1<br/>Khảo sát bài toán (5d)"]
-  WBS-2_2["WBS-2.2<br/>Xác định người dùng (3d)"]
-  WBS-2_3["WBS-2.3<br/>Phân tích yêu cầu chức năng (5d)"]
-  WBS-2_4["WBS-2.4<br/>Phân tích yêu cầu phi chức năng (3d)"]
-  WBS-2_5["WBS-2.5<br/>Xác định phạm vi dữ liệu (5d)"]
-  WBS-3_1["WBS-3.1<br/>Thu thập tài liệu nguồn (5d)"]
-  WBS-3_2["WBS-3.2<br/>Trích xuất thông tin sự cố (5d)"]
-  WBS-3_3["WBS-3.3<br/>Làm sạch dữ liệu (3d)"]
-  WBS-3_4["WBS-3.4<br/>Thiết kế cấu trúc dữ liệu (3d)"]
-  WBS-3_5["WBS-3.5<br/>Chuẩn hóa 44 sự cố (6d)"]
-  WBS-3_6["WBS-3.6<br/>Kiểm tra và duyệt dữ liệu (3d)"]
-  WBS-4_1["WBS-4.1<br/>Thiết kế kiến trúc tổng thể (5d)"]
-  WBS-4_2["WBS-4.2<br/>Thiết kế quy trình truy xuất (5d)"]
-  WBS-4_3["WBS-4.3<br/>Thiết kế giao diện (3d)"]
-  WBS-4_4["WBS-4.4<br/>Thiết kế cơ chế kiểm soát (5d)"]
-  WBS-5_1["WBS-5.1<br/>Xây dựng chức năng nạp dữ liệu (3d)"]
-  WBS-5_2["WBS-5.2<br/>Xây dựng tìm kiếm từ khóa (4d)"]
-  WBS-5_3["WBS-5.3<br/>Xây dựng tìm kiếm ngữ nghĩa (5d)"]
-  WBS-5_4["WBS-5.4<br/>Kết hợp và xếp hạng kết quả (3d)"]
-  WBS-5_5["WBS-5.5<br/>Xây dựng Safety Gate (5d)"]
-  WBS-5_6["WBS-5.6<br/>Xây dựng chức năng trả lời (3d)"]
-  WBS-5_7["WBS-5.7<br/>Tích hợp các thành phần (5d)"]
-  WBS-6_1["WBS-6.1<br/>Thiết kế trang chính (3d)"]
-  WBS-6_2["WBS-6.2<br/>Xây dựng ô nhập câu hỏi (3d)"]
-  WBS-6_3["WBS-6.3<br/>Hiển thị kết quả (3d)"]
-  WBS-6_4["WBS-6.4<br/>Hiển thị cảnh báo (3d)"]
-  WBS-6_5["WBS-6.5<br/>Tối ưu hiển thị đa thiết bị (3d)"]
-  WBS-7_1["WBS-7.1<br/>Xây dựng Gold Set (5d)"]
-  WBS-7_2["WBS-7.2<br/>Kiểm thử chức năng (3d)"]
-  WBS-7_3["WBS-7.3<br/>Đo lường Recall@k (2d)"]
-  WBS-7_4["WBS-7.4<br/>Đo lường MRR (2d)"]
-  WBS-7_5["WBS-7.5<br/>Kiểm thử Safety Gate (3d)"]
-  WBS-7_6["WBS-7.6<br/>Phân tích kết quả (3d)"]
-  WBS-8_1["WBS-8.1<br/>Sửa lỗi và tối ưu (3d)"]
-  WBS-8_2["WBS-8.2<br/>Hoàn thiện tài liệu kỹ thuật (3d)"]
-  WBS-8_3["WBS-8.3<br/>Viết báo cáo nghiên cứu (5d)"]
-  WBS-8_4["WBS-8.4<br/>Chuẩn bị bảo vệ (4d)"]
-  WBS-8_5["WBS-8.5<br/>Bàn giao sản phẩm (3d)"]
-  WBS-1_1 |FS| WBS-1_2
-  WBS-1_2 |SS+3d| WBS-1_3
-  WBS-8_5 |FS| WBS-1_4
-  WBS-1_1 |FS| WBS-2_1
-  WBS-2_1 |FS| WBS-2_2
-  WBS-2_2 |FS| WBS-2_3
-  WBS-2_2 |SS+2d| WBS-2_4
-  WBS-2_3 |FS| WBS-2_5
-  WBS-2_4 |FF| WBS-2_5
-  WBS-2_5 |FS| WBS-3_1
-  WBS-3_1 |FS| WBS-3_2
-  WBS-3_2 |FS| WBS-3_3
-  WBS-2_5 |FS| WBS-3_4
-  WBS-3_3 |FS| WBS-3_5
-  WBS-3_4 |FS| WBS-3_5
-  WBS-3_5 |FS| WBS-3_6
-  WBS-2_3 |FS| WBS-4_1
-  WBS-2_4 |FS| WBS-4_1
-  WBS-3_4 |FS| WBS-4_2
-  WBS-4_1 |SS+1d| WBS-4_2
-  WBS-4_1 |FS| WBS-4_3
-  WBS-4_1 |FS| WBS-4_4
-  WBS-3_6 |SS+1d| WBS-4_4
-  WBS-3_6 |FS| WBS-5_1
-  WBS-3_4 |FS| WBS-5_1
-  WBS-5_1 |FS| WBS-5_2
-  WBS-4_2 |FS| WBS-5_2
-  WBS-5_1 |FS| WBS-5_3
-  WBS-4_2 |FS| WBS-5_3
-  WBS-5_2 |FS| WBS-5_4
-  WBS-5_3 |FS| WBS-5_4
-  WBS-4_4 |FS| WBS-5_5
-  WBS-5_4 |FS| WBS-5_5
-  WBS-5_5 |FS| WBS-5_6
-  WBS-5_6 |FS| WBS-5_7
-  WBS-4_3 |FS| WBS-6_1
-  WBS-6_1 |FS| WBS-6_2
-  WBS-5_7 |FS| WBS-6_3
-  WBS-6_2 |FS| WBS-6_3
-  WBS-5_5 |FS| WBS-6_4
-  WBS-6_3 |SS+1d| WBS-6_4
-  WBS-6_3 |FS| WBS-6_5
-  WBS-6_4 |FS| WBS-6_5
-  WBS-3_6 |FS| WBS-7_1
-  WBS-5_7 |FS| WBS-7_2
-  WBS-6_5 |FS| WBS-7_2
-  WBS-7_1 |FS| WBS-7_3
-  WBS-7_2 |FS| WBS-7_3
-  WBS-7_1 |FS| WBS-7_4
-  WBS-7_2 |FS| WBS-7_4
-  WBS-7_1 |FS| WBS-7_5
-  WBS-7_2 |FS| WBS-7_5
-  WBS-7_3 |FS| WBS-7_6
-  WBS-7_4 |FS| WBS-7_6
-  WBS-7_5 |FS| WBS-7_6
-  WBS-7_6 |FS| WBS-8_1
-  WBS-7_6 |FS| WBS-8_2
-  WBS-8_1 |FS| WBS-8_3
-  WBS-8_2 |FS| WBS-8_3
-  WBS-8_1 |FS| WBS-8_4
-  WBS-8_2 |FS| WBS-8_5
-  WBS-8_3 |FS| WBS-8_5
-  WBS-8_4 |FS| WBS-8_5
-  classDef critical fill:#ffe0e0,stroke:#c62828,stroke-width:2px,color:#111;
-  class WBS-1_1,WBS-1_4,WBS-2_1,WBS-2_2,WBS-2_3,WBS-2_5,WBS-3_1,WBS-3_2,WBS-3_3,WBS-3_5,WBS-3_6,WBS-5_1,WBS-5_3,WBS-5_4,WBS-5_5,WBS-5_6,WBS-5_7,WBS-6_3,WBS-6_4,WBS-6_5,WBS-7_2,WBS-7_5,WBS-7_6,WBS-8_1,WBS-8_2,WBS-8_3,WBS-8_5 critical;
+  W1_1["WBS-1.1 (2d)<br/>Khoi dong"]
+  W1_2["WBS-1.2 (3d)<br/>Lap ke hoach"]
+  W1_3["WBS-1.3 (44d)<br/>Theo doi & KS"]
+  W1_4["WBS-1.4 (2d)<br/>Tong ket"]
+  W2_1["WBS-2.1 (2d)<br/>Khao sat"]
+  W2_2["WBS-2.2 (2d)<br/>Nguoi dung"]
+  W2_3["WBS-2.3 (2d)<br/>YC chuc nang"]
+  W2_4["WBS-2.4 (1d)<br/>YC phi CN"]
+  W2_5["WBS-2.5 (2d)<br/>Pham vi DL"]
+  W3_1["WBS-3.1 (3d)<br/>Thu thap nguon"]
+  W3_2["WBS-3.2 (4d)<br/>Trich xuat loi"]
+  W3_3["WBS-3.3 (3d)<br/>Lam sach DL"]
+  W3_4["WBS-3.4 (2d)<br/>JSON Schema"]
+  W3_5["WBS-3.5 (4d)<br/>Chuan hoa 44 loi"]
+  W3_6["WBS-3.6 (2d)<br/>Duyet du lieu"]
+  W4_1["WBS-4.1 (3d)<br/>Kien truc"]
+  W4_2["WBS-4.2 (3d)<br/>QT truy xuat"]
+  W4_3["WBS-4.3 (2d)<br/>TK giao dien"]
+  W4_4["WBS-4.4 (2d)<br/>TK kiem soat"]
+  W5_1["WBS-5.1 (2d)<br/>Nap du lieu"]
+  W5_2["WBS-5.2 (3d)<br/>BM25"]
+  W5_3["WBS-5.3 (5d)<br/>Ngu nghia"]
+  W5_4["WBS-5.4 (3d)<br/>Xep hang lai"]
+  W5_5["WBS-5.5 (3d)<br/>Safety Gate"]
+  W5_6["WBS-5.6 (2d)<br/>Tra loi bam nguon"]
+  W5_7["WBS-5.7 (4d)<br/>Tich hop E2E"]
+  W6_1["WBS-6.1 (2d)<br/>Trang chinh"]
+  W6_2["WBS-6.2 (1d)<br/>O nhap cau hoi"]
+  W6_3["WBS-6.3 (2d)<br/>Hien ket qua"]
+  W6_4["WBS-6.4 (2d)<br/>Hien canh bao"]
+  W6_5["WBS-6.5 (2d)<br/>Responsive"]
+  W7_1["WBS-7.1 (5d)<br/>Gold Set 100"]
+  W7_2["WBS-7.2 (2d)<br/>Test chuc nang"]
+  W7_3["WBS-7.3 (1d)<br/>Do Recall@k"]
+  W7_4["WBS-7.4 (1d)<br/>Do MRR"]
+  W7_5["WBS-7.5 (3d)<br/>Test Safety Gate"]
+  W7_6["WBS-7.6 (3d)<br/>Phan tich KQ"]
+  W8_1["WBS-8.1 (3d)<br/>Sua loi & toi uu"]
+  W8_2["WBS-8.2 (2d)<br/>TL ky thuat"]
+  W8_3["WBS-8.3 (4d)<br/>Bao cao NCKH"]
+  W8_4["WBS-8.4 (2d)<br/>Slide & Demo"]
+  W8_5["WBS-8.5 (1d)<br/>Ban giao"]
+
+  %% Duong gang chinh (Critical Path - 20 nut)
+  W1_1 ==> W2_1 ==> W2_5 ==> W3_1 ==> W3_2 ==> W3_3 ==> W3_5 ==> W3_6 ==> W5_1 ==> W5_3 ==> W5_4 ==> W5_5 ==> W5_6 ==> W5_7 ==> W7_5 ==> W7_6 ==> W8_3 ==> W8_4 ==> W8_5 ==> W1_4
+
+  %% Cac nhanh phu
+  W1_1 --> W1_2 --> W1_3 --> W1_4
+  W2_1 --> W2_2 --> W2_3
+  W2_2 --> W2_4
+  W2_3 -.->|SS+1d| W2_4
+  W2_5 --> W3_4 --> W3_5
+  W2_3 --> W4_1
+  W2_4 --> W4_1 --> W4_2
+  W2_3 --> W4_3
+  W4_1 --> W4_3
+  W4_1 --> W5_1
+  W3_6 --> W4_4
+  W4_2 --> W4_4 --> W5_5
+  W5_1 --> W5_2
+  W4_2 --> W5_2 --> W5_4
+  W4_2 --> W5_3
+  W4_3 --> W6_1 --> W6_2 --> W6_3
+  W4_2 --> W6_3
+  W4_4 --> W6_4
+  W6_3 --> W6_4
+  W6_4 -.->|SS+1d| W6_5 --> W5_7
+  W3_6 --> W7_1
+  W7_1 --> W7_3
+  W7_1 --> W7_5
+  W5_7 --> W7_2 --> W7_6
+  W5_7 --> W7_3 --> W7_4 --> W7_6
+  W7_6 --> W8_1 --> W8_2 --> W8_5
+  W8_1 --> W8_4
+
+  classDef crit fill:#ffe0e0,stroke:#b60205,stroke-width:2.5px,color:#111;
+  classDef norm fill:#f0f6ff,stroke:#2b6cb0,stroke-width:1px,color:#111;
+  class W1_1,W2_1,W2_5,W3_1,W3_2,W3_3,W3_5,W3_6,W5_1,W5_3,W5_4,W5_5,W5_6,W5_7,W7_5,W7_6,W8_3,W8_4,W8_5,W1_4 crit;
+  class W1_2,W1_3,W2_2,W2_3,W2_4,W3_4,W4_1,W4_2,W4_3,W4_4,W5_2,W6_1,W6_2,W6_3,W6_4,W6_5,W7_1,W7_2,W7_3,W7_4,W8_1,W8_2 norm;
 ```
-
-## 5. Kết quả đường găng CPM
-
-### 5.1. Kết quả tổng thời lượng
-
-- **Thời lượng đường găng/mạng bàn giao:** **97 ngày lịch**.
-- **Thời điểm kết thúc sớm nhất:** `t = 97`, tương ứng ngày **07/02/2027** nếu lấy 02/11/2026 làm mốc `t = 0`.
-- **Mốc kết thúc kế hoạch:** 27/12/2026 (56 ngày lịch).
-- **Chênh lệch:** mạng phụ thuộc hiện tại kết thúc muộn hơn mốc 27/12/2026 **42 ngày lịch** (từ 27/12/2026 đến 07/02/2027). Kế hoạch ghi 56 ngày lịch theo cách tính bao gồm cả ngày đầu và ngày cuối; trong CPM, mốc 27/12 tương ứng `t = 55` khi ngày bắt đầu là `t = 0`.
-
-### 5.2. Các nút găng
-
-Các nút có `TF = 0`:
-`WBS-1.1`, `WBS-1.4`, `WBS-2.1`, `WBS-2.2`, `WBS-2.3`, `WBS-2.5`, `WBS-3.1`, `WBS-3.2`, `WBS-3.3`, `WBS-3.5`, `WBS-3.6`, `WBS-5.1`, `WBS-5.3`, `WBS-5.4`, `WBS-5.5`, `WBS-5.6`, `WBS-5.7`, `WBS-6.3`, `WBS-6.4`, `WBS-6.5`, `WBS-7.2`, `WBS-7.5`, `WBS-7.6`, `WBS-8.1`, `WBS-8.2`, `WBS-8.3`, `WBS-8.5`.
-
-Đây là **mạng đường găng có nhánh hội tụ**, không phải một chuỗi đơn duy nhất. Các cạnh ràng buộc đang quyết định thời điểm hoàn thành gồm:
-
-- `WBS-8.5` → `WBS-1.4` (FS)
-- `WBS-1.1` → `WBS-2.1` (FS)
-- `WBS-2.1` → `WBS-2.2` (FS)
-- `WBS-2.2` → `WBS-2.3` (FS)
-- `WBS-2.3` → `WBS-2.5` (FS)
-- `WBS-2.5` → `WBS-3.1` (FS)
-- `WBS-3.1` → `WBS-3.2` (FS)
-- `WBS-3.2` → `WBS-3.3` (FS)
-- `WBS-3.3` → `WBS-3.5` (FS)
-- `WBS-3.5` → `WBS-3.6` (FS)
-- `WBS-3.6` → `WBS-5.1` (FS)
-- `WBS-5.1` → `WBS-5.3` (FS)
-- `WBS-5.3` → `WBS-5.4` (FS)
-- `WBS-5.4` → `WBS-5.5` (FS)
-- `WBS-5.5` → `WBS-5.6` (FS)
-- `WBS-5.6` → `WBS-5.7` (FS)
-- `WBS-5.7` → `WBS-6.3` (FS)
-- `WBS-6.3` → `WBS-6.4` (SS, Lag +1 ngày)
-- `WBS-6.4` → `WBS-6.5` (FS)
-- `WBS-6.5` → `WBS-7.2` (FS)
-- `WBS-7.2` → `WBS-7.5` (FS)
-- `WBS-7.5` → `WBS-7.6` (FS)
-- `WBS-7.6` → `WBS-8.1` (FS)
-- `WBS-7.6` → `WBS-8.2` (FS)
-- `WBS-8.1` → `WBS-8.3` (FS)
-- `WBS-8.2` → `WBS-8.3` (FS)
-- `WBS-8.3` → `WBS-8.5` (FS)
-
-Những gói WBS có Float dương, ví dụ thiết kế giao diện `WBS-4.3`, thiết kế trang chính `WBS-6.1`, ô nhập câu hỏi `WBS-6.2` và Gold Set `WBS-7.1`, có thể được cân nhắc điều phối nguồn lực trong giới hạn TF/FF của bảng CPM. Không được tự ý thay đổi phạm vi hoặc quan hệ kỹ thuật chỉ để làm đẹp kết quả.
-
-## 6. Đánh giá khả năng đáp ứng mốc 27/12/2026
-
-Theo CPM hiện tại, mốc kết thúc sớm nhất là 07/02/2027, muộn hơn mốc kế hoạch. Vì vậy:
-
-1. **Baseline hiện tại không đáp ứng mốc 27/12/2026.**
-2. Các công việc có `TF = 0` cần được ưu tiên theo dõi hằng ngày/tuần; chậm một ngày ở nút găng có thể làm chậm ngày bàn giao.
-3. Ở Chặng 3, nhóm cần lập phương án rút ngắn tiến độ (*schedule compression*), tập trung vào các gói găng có thể tăng nhân lực, chia nhỏ công việc hoặc thực hiện song song mà không vi phạm đầu vào kỹ thuật.
-4. Trước khi rút ngắn, phải rà soát tính đúng đắn của Duration và các quan hệ SS/FF. Đặc biệt, các quan hệ có Lag và các nhánh song hành cần được xác nhận với người lập file 01.
-5. Resource Leveling phải kiểm tra giới hạn 9 giờ khả dụng/tuần/người. Tổng effort không thể được xem là thời lượng dự án; nhiều công việc có thể chạy song song nhưng còn phụ thuộc nguồn lực cùng một thành viên.
-
-## 7. Phân tích PERT–CPM và xác suất hoàn thành
-
-### 7.1. Công thức PERT
-
-Nếu có ba ước lượng cho từng công việc:
-- `O`: thời lượng lạc quan.
-- `M`: thời lượng có khả năng nhất.
-- `P`: thời lượng bi quan.
-
-Thời lượng kỳ vọng và phương sai:
-- `TE = (O + 4M + P) / 6`.
-- `σ_i = (P − O) / 6`.
-- `Var_i = σ_i²`.
-
-Với đường găng xác định:
-- `D_CP = Σ TE_i`.
-- `σ_CP = √(Σ σ_i²)`.
-- `Z = (T_target − D_CP) / σ_CP`.
-- `P(T ≤ T_target) = Φ(Z)`.
-
-### 7.2. Dữ liệu còn thiếu và giới hạn kết luận
-
-File 01 cung cấp Duration D cố định và Effort E, nhưng **không cung cấp đủ O/M/P hoặc σ cho từng công việc găng**. Vì vậy, không thể tính hợp lệ `σ_CP`, Z-score hoặc xác suất hoàn thành theo PERT từ riêng file 01. Không được tự đặt độ lệch chuẩn hay công bố một tỷ lệ xác suất không có dữ liệu.
-
-Tài liệu đầu vào cũng có sai khác tổng effort cần nhóm xác nhận:
-- File 01 ghi chú Effort E của bảng ánh xạ có tổng 202,00h ở bản v1.2.
-- Cùng tài liệu đề cập đường cơ sở PERT v3.0 là 294,65h (làm tròn 295h trên GitHub).
-- Phân công Task04 sử dụng mốc PERT v3.0 294,65h.
-
-Do đó, báo cáo này **giữ nguyên Duration D và quan hệ phụ thuộc của file 01 để tính CPM**, không tự phân bổ lại effort hoặc sửa Duration nhằm ép tổng thành 294,65h. Nhóm cần đối chiếu bảng PERT v3.0 theo Issue #3–#44 và cung cấp O/M/P hoặc σ trước khi chốt xác suất PERT.
-
-### 7.3. Kết luận PERT–CPM
-
-- Kết quả CPM xác định được mốc hoàn thành sớm nhất của mạng phụ thuộc hiện tại: **07/02/2027**.
-- Chưa đủ dữ liệu xác suất để kết luận xác suất hoàn thành trước 27/12/2026 có đạt ngưỡng 85% hay không.
-- Chặng 3 cần bổ sung dữ liệu PERT cho các công việc găng, sau đó mới tính xác suất và quyết định mức nén tiến độ.
-
-## 8. Bàn giao cho Chặng 3
-
-1. Dùng bảng CPM này làm đầu vào lập Gantt và kiểm tra mốc.
-2. Ưu tiên các WBS có `TF = 0`; theo dõi riêng các nhánh hội tụ vào `WBS-8.5` và `WBS-1.4`.
-3. Đối chiếu lại Duration D và quan hệ SS/FF có Lag với An trước khi cập nhật GitHub Project.
-4. Hiếu sử dụng danh sách công việc găng để đề xuất tối ưu lịch; Hòa cập nhật Roadmap và nhãn `critical-path`.
-5. Bổ sung O/M/P hoặc σ cho các gói găng để hoàn tất xác suất PERT–CPM.
 
 ---
 
-## 9. Kết luận
+## 4. Xác Định Đường Găng & Xác Suất Hoàn Thành Đúng Hạn (`PERT–CPM`, `Z-score`)
 
-Mạng PDM gồm 42 gói WBS đã được chuyển thành bảng CPM với ES, EF, LS, LF, TF và FF. Kết quả cho thấy mạng hiện tại có thời lượng 97 ngày lịch, vượt khung kế hoạch 56 ngày. Do đó, nhóm cần thực hiện kiểm tra dữ liệu và tối ưu tiến độ ở Chặng 3. Phần xác suất PERT được để ở trạng thái chưa đủ dữ liệu, thay vì sử dụng giả định không có căn cứ.
+### 4.1. Chuỗi đường găng duy nhất (`20/42` gói, `TF = 0`)
+
+```text
+WBS-1.1 → WBS-2.1 → WBS-2.5 → WBS-3.1 → WBS-3.2 → WBS-3.3 → WBS-3.5 → WBS-3.6
+        → WBS-5.1 → WBS-5.3 → WBS-5.4 → WBS-5.5 → WBS-5.6 → WBS-5.7
+        → WBS-7.5 → WBS-7.6 → WBS-8.3 → WBS-8.4 → WBS-8.5 → WBS-1.4
+```
+
+| Mã WBS trên đường găng | `D_i` (ngày) | $\sigma_{D,i}$ (ngày) | Phương sai $\sigma_{D,i}^2$ ($\text{ngày}^2$) |
+| :---: | :---: | :---: | :---: |
+| `WBS-1.1` | 2 | 0,20 | 0,0400 |
+| `WBS-2.1` | 2 | 0,33 | 0,1089 |
+| `WBS-2.5` | 2 | 0,33 | 0,1089 |
+| `WBS-3.1` | 3 | 0,53 | 0,2809 |
+| `WBS-3.2` | 4 | 0,60 | 0,3600 |
+| `WBS-3.3` | 3 | 0,40 | 0,1600 |
+| `WBS-3.5` | 4 | 0,57 | 0,3249 |
+| `WBS-3.6` | 2 | 0,24 | 0,0576 |
+| `WBS-5.1` | 2 | 0,33 | 0,1089 |
+| **`WBS-5.3`** *(lớn nhất)* | **5** | **0,80** | **0,6400** |
+| `WBS-5.4` | 3 | 0,60 | 0,3600 |
+| `WBS-5.5` | 3 | 0,43 | 0,1849 |
+| `WBS-5.6` | 2 | 0,29 | 0,0841 |
+| `WBS-5.7` | 4 | 0,73 | 0,5329 |
+| `WBS-7.5` | 3 | 0,40 | 0,1600 |
+| `WBS-7.6` | 3 | 0,40 | 0,1600 |
+| `WBS-8.3` | 4 | 0,57 | 0,3249 |
+| `WBS-8.4` | 2 | 0,33 | 0,1089 |
+| `WBS-8.5` | 1 | 0,24 | 0,0576 |
+| `WBS-1.4` | 2 | 0,20 | 0,0400 |
+| **TỔNG ĐƯỜNG GĂNG (`20` gói)** | **$D_{CP} = 56$ ngày** | **$\sigma_{CP} = \sqrt{4,2034} = \mathbf{2,05}$ ngày** | **$\sum \sigma_{D,i}^2 = \mathbf{4,2034}$** |
+
+### 4.2. Tính `Z-score` và xác suất hoàn thành đúng hạn $P(X \le T_{\text{mục tiêu}})$
+
+Công thức chuẩn:
+$$Z = \frac{T_{\text{mục tiêu}} - D_{CP}}{\sigma_{CP}} = \frac{T_{\text{mục tiêu}} - 56}{2,05}$$
+
+| Mốc thời hạn kiểm tra ($T_{\text{mục tiêu}}$) | Số ngày đệm | `Z-score` | Xác suất đúng hạn $P(X \le T)$ | Nhận xét quản trị |
+| :--- | :---: | :---: | :---: | :--- |
+| **`56` ngày** (`2026-12-27` — hạn chính thức) | `0` ngày | **`0,00`** | **`50,00%`** | **`< 85%` — Rủi ro trễ hạn cao nếu không có phương án nén/dự phòng!** |
+| `58` ngày (`2026-12-29`) | `+2` ngày | `+0,98` | `83,53%` | Gần đạt ngưỡng khuyến nghị `85%`. |
+| `59` ngày (`2026-12-30`) | `+3` ngày | `+1,46` | `92,83%` | Đạt mức tin cậy khá cao. |
+| `60` ngày (`2026-12-31`) | `+4` ngày | `+1,95` | `97,44%` | Đạt và vượt mức tin cậy `95%` (`T_95% = 56 + 1,645 × 2,05 = 59,37` ngày). |
+
+### 4.3. Kết luận & bàn giao cho Chặng 3 (`03_bieu_do_gantt_va_toi_uu_tien_do.md`)
+- Đường găng hiện tại khớp chính xác **`56` ngày lịch** (`2026-11-02` → `2026-12-27`), tuy nhiên vì xác suất nền đúng hạn chỉ đạt **`50,00% < 85%`** nên nhóm **bắt buộc xây dựng kế hoạch nén tiến độ** ở tệp `03_bieu_do_gantt_va_toi_uu_tien_do.md` (tập trung vào gói rủi ro lớn nhất trên đường găng là **`WBS-5.3`**, $\sigma_D = 0,80$ ngày, và **`WBS-5.7`**, $\sigma_D = 0,73$ ngày).
+- **20/42 Issues** nằm trên đường găng (`TF = 0`) được bàn giao cho PM (`@hoakhanh1412`) để gắn label **`critical-path` (`#B60205`)** và đồng bộ `Start Date` / `Target Date` lên **GitHub Projects Roadmap**.
