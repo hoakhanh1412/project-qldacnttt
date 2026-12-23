@@ -53,8 +53,8 @@ gantt
 
     section MS 4.0 Phan tich va thiet ke he thong
     WBS-4.1 Thiet ke kien truc        :w4_1, 2026-11-09, 3d
-    WBS-4.2 Thiet ke quy trinh        :w4_2, 2026-11-10, 3d
-    WBS-4.3 Thiet ke giao dien        :w4_3, 2026-11-10, 5d
+    WBS-4.2 Thiet ke quy trinh        :w4_2, 2026-11-14, 3d
+    WBS-4.3 Thiet ke giao dien        :w4_3, 2026-11-17, 5d
     WBS-4.4 Thiet ke co che kiem soat :w4_4, 2026-11-18, 3d
     MS 4.0 Hoan thanh Thiet ke        :milestone, m4, 2026-12-02, 0d
 
@@ -69,11 +69,11 @@ gantt
     MS 5.0 Hoan thanh He thong AI     :crit, milestone, m5, 2026-12-12, 0d
 
     section MS 6.0 Xay dung giao dien nguoi dung
-    WBS-6.1 Thiet ke trang chinh      :w6_1, 2026-11-15, 4d
-    WBS-6.2 Xay dung o nhap cau hoi   :w6_2, 2026-11-16, 2d
-    WBS-6.3 Hien thi ket qua          :w6_3, 2026-11-18, 5d
-    WBS-6.4 Hien thi canh bao         :w6_4, 2026-11-21, 5d
-    WBS-6.5 Toi uu da thiet bi        :w6_5, 2026-11-23, 5d
+    WBS-6.1 Thiet ke trang chinh      :w6_1, 2026-11-22, 4d
+    WBS-6.2 Xay dung o nhap cau hoi   :w6_2, 2026-11-23, 2d
+    WBS-6.3 Hien thi ket qua          :w6_3, 2026-11-25, 5d
+    WBS-6.4 Hien thi canh bao         :w6_4, 2026-11-27, 5d
+    WBS-6.5 Toi uu da thiet bi        :w6_5, 2026-11-29, 5d
     MS 6.0 Hoan thanh Giao dien       :milestone, m6, 2026-12-13, 0d
 
     section MS 7.0 Kiem thu va thuc nghiem
@@ -117,9 +117,9 @@ gantt
 | `1.0` | Quản lý đề tài | 4 | `2026-11-02` | `2026-12-27` | `2026-12-27` | `0d` | **Khớp** *(găng)* |
 | `2.0` | Khảo sát và phân tích yêu cầu | 5 | `2026-11-04` | `2026-11-08` | `2026-11-15` | `+7d` | **Khớp** |
 | `3.0` | Thu thập và chuẩn hóa tri thức | 6 | `2026-11-08` | `2026-11-19` | `2026-11-26` | `+7d` | **Khớp** |
-| `4.0` | Phân tích và thiết kế hệ thống | 4 | `2026-11-09` | `2026-11-20` | `2026-12-02` | `+12d` | **Khớp** |
+| `4.0` | Phân tích và thiết kế hệ thống | 4 | `2026-11-09` | `2026-11-21` | `2026-12-02` | `+11d` | **Khớp** |
 | `5.0` | Xây dựng hệ thống truy xuất | 7 | `2026-11-20` | `2026-12-08` | `2026-12-12` | `+4d` | **Khớp** |
-| `6.0` | Xây dựng giao diện người dùng | 5 | `2026-11-15` | `2026-11-27` | `2026-12-13` | `+16d` | **Khớp** |
+| `6.0` | Xây dựng giao diện người dùng | 5 | `2026-11-22` | `2026-12-03` | `2026-12-13` | `+10d` | **Khớp** |
 | `7.0` | Kiểm thử và thực nghiệm | 6 | `2026-11-20` | `2026-12-16` | `2026-12-21` | `+5d` | **Khớp** |
 | `8.0` | Hoàn thiện và bàn giao | 5 | `2026-12-17` | `2026-12-25` | `2026-12-27` | `+2d` | **Khớp** |
 

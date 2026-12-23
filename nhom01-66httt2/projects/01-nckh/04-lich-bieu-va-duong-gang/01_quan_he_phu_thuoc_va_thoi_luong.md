@@ -62,8 +62,8 @@ $$\text{Duration (ngày lịch)} = \left\lceil \text{Duration (tuần)} \times 7
 | `WBS-3.5` | `#21` | `3.0` | Chuẩn hóa 44 sự cố | `@thaibao138` | 14,67 | 2,00 | `T` (27) | **4** | 0,52 | `3.3 (FS)`, `3.4 (FS)` | Bảo + An + Hiếu chia lô chuẩn hóa `704` trường. |
 | `WBS-3.6` | `#6` | `3.0` | Kiểm tra và duyệt dữ liệu | `@Maiki3568` | 6,17 | 0,83 | `P` (18) | **3** | 0,32 | `3.5 (SS+2d)` | Hiếu & Hòa kiểm định Schema theo từng lô `da_duyet`. |
 | `WBS-4.1` | `#28` | `4.0` | Thiết kế kiến trúc tổng thể | `@hoakhanh1412` | 7,33 | 1,00 | `P` (18) | **3** | 0,39 | `2.3 (FS)`, `2.4 (FS)` | Chốt kiến trúc 4 lớp khi xong YC chức năng & phi CN. |
-| `WBS-4.2` | `#16` | `4.0` | Thiết kế quy trình truy xuất | `@Anduc2608` | 6,50 | 1,17 | `P` (18) | **3** | 0,46 | `4.1 (SS+1d)` | Vẽ luồng 5 bước theo khung kiến trúc `4.1`. |
-| `WBS-4.3` | `#38` | `4.0` | Thiết kế giao diện | `@quangpho09` | 5,17 | 0,83 | `S` (9) | **5** | 0,65 | `2.3 (FS)`, `4.1 (SS+1d)` | Phác thảo mockup 4 màn hình song song `4.2`. |
+| `WBS-4.2` | `#16` | `4.0` | Thiết kế quy trình truy xuất | `@Anduc2608` | 6,50 | 1,17 | `P` (18) | **3** | 0,46 | `4.1 (FS)`, `3.2 (FS)` | Xếp tuần tự sau khi trích xuất sự cố `3.2` & chốt kiến trúc `4.1`. |
+| `WBS-4.3` | `#38` | `4.0` | Thiết kế giao diện | `@quangpho09` | 5,17 | 0,83 | `S` (9) | **5** | 0,65 | `2.3 (FS)`, `4.2 (FS)` | Xếp tuần tự sau khi chốt luồng truy xuất `4.2` (không chạy song song `3.2`/`4.2`). |
 | `WBS-4.4` | `#3` | `4.0` | Thiết kế cơ chế kiểm soát | `@Maiki3568` | 7,50 | 1,17 | `P` (18) | **3** | 0,46 | `3.6 (SS+1d)`, `4.2 (FS)` | Hiếu & An đặc tả Safety Gate $T_1 = 0,85$. |
 | `WBS-5.1` | `#32` | `5.0` | Xây dựng chức năng nạp dữ liệu | `@Maiki3568` | 5,17 | 0,83 | `S` (9) | **5** | 0,65 | `3.6 (FS)`, `4.1 (FS)` | Module nạp JSON/CSV 44 lỗi, lọc `da_duyet`. |
 | `WBS-5.2` | `#22` | `5.0` | Xây dựng tìm kiếm từ khóa | `@thaibao138` | 6,33 | 1,00 | `S` (9) | **5** | 0,78 | `5.1 (SS+2d)`, `4.2 (FS)` | Cài đặt `rank-bm25` trên schema nạp dữ liệu `5.1`. |
